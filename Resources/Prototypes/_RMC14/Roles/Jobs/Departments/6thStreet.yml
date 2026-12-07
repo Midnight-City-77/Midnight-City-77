@@ -1,0 +1,16 @@
+- type: department
+  parent: CMDepartmentBase
+  id: MC_6thStreet
+  name: department-MC6thStreet
+  description: cm-department-MC_6thStreet-description
+  color: "#334E6D"
+  roles:
+  - MCCaptain 
+  - MCLieutenant
+  - MCCorporal
+  - MCPrivate
+  
+  primary: false
+  departmentRadio: 6thStreet
+  headOfDepartment: MCCaptain
+  hidden: true
