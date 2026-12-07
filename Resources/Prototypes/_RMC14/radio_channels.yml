@@ -137,6 +137,69 @@
   longRange: true
   tower: true
 
+- type: radioChannel
+  id: Arasaka
+  name: chat-radio-Arasaka
+  keycode: "g" #g in cm13
+  frequency: 850
+  color: "#c23c07"
+  longRange: true
+  tower: true
+
+- type: radioChannel
+  id: Militech
+  name: chat-radio-Militech
+  keycode: "h" #h in cm13
+  frequency: 851
+  color: "#c23c07"
+  longRange: true
+  tower: true
+
+- type: radioChannel
+  id: RCPD
+  name: chat-radio-RCPD
+  keycode: "q" #q in cm13
+  frequency: 852
+  color: "#c23c07"
+  longRange: true
+  tower: true
+
+- type: radioChannel
+  id: TraumaTeam
+  name: chat-radio-TraumaTeam
+  keycode: "b" #b in cm13
+  frequency: 853
+  color: "#c23c07"
+  longRange: true
+  tower: true
+
+- type: radioChannel
+  id: 6thStreet
+  name: chat-radio-6thStreet
+  keycode: "w" #w in cm13
+  frequency: 854
+  color: "#c23c07"
+  longRange: true
+  tower: true
+
+- type: radioChannel
+  id: TygerClaws
+  name: chat-radio-TygerClaws
+  keycode: "e" #e in cm13
+  frequency: 855
+  color: "#c23c07"
+  longRange: true
+  tower: true
+
+- type: radioChannel
+  id: Maelstrom
+  name: chat-radio-Maelstrom
+  keycode: "r" #r in cm13
+  frequency: 854
+  color: "#c23c07"
+  longRange: true
+  tower: true
+
 #- type: radioChannel
 #  id: RoyalMarine
 #  name: chat-radio-royal-marine
