@@ -1,20 +1,20 @@
 - type: department
   parent: CMDepartmentBase
   id: MC_Militech
-  name: department-MC_Arasaka
-  description: cm-department-MC_Arasaka-description
+  name: department-MC_Militech
+  description: cm-department-MC_Militech-description
   color: "#334E6D"
   roles:
-  - MCArasakaSecurityBoardMember
-  - MCArasakaCorporateSecurityLeader
-  - MCArasakaCorporateSecurityAgent
-  - MCArasakaMedicalDoctor
-  - MCArasakaRepresentative
-  - MCArasakaCorporateSecurityOverwatch
-  - MCArasakaTechnician
-  - MCArasakaScientist
-  - MCArasakaCounterIntelAgent
+  - MCMilitechRegionalOperationsManager
+  - MCMilitechLieutenant
+  - MCMilitechSergeant
+  - MCMilitechSoldier
+  - MCMilitechMedic
+  - MCMilitechRepresentative
+  - MCMilitechCombatWarden
+  - MCMilitechTechnicalEngineer
+  - MCMilitechMedicalEngineer
   primary: false
-  departmentRadio: Arasaka
-  headOfDepartment: MCArasakaSecurityBoardMember
+  departmentRadio: Militech
+  headOfDepartment: MCMilitechRegionalOperationsManager
   hidden: true
