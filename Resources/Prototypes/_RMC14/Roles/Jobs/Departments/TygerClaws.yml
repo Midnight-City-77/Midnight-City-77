@@ -2,15 +2,15 @@
   parent: CMDepartmentBase
   id: MC_TygerClaws
   name: department-MC_TygerClaws
-  description: cm-department-MC_6thStreet-description
+  description: cm-department-MC_TygerClaws-description
   color: "#334E6D"
   roles:
-  - MCCaptain 
-  - MCLieutenant
-  - MCCorporal
-  - MCPrivate
+  - MCTygerBoss
+  - MCTygerClawLieutenant
+  - MCTygerClaw
+  - MCTygerClawsRecruit
   
   primary: false
-  departmentRadio: 6thStreet
-  headOfDepartment: MCCaptain
+  departmentRadio: TygerClaws
+  headOfDepartment: MCTygerBoss
   hidden: true
