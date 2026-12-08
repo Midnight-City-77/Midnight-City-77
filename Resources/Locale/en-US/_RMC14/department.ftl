@@ -37,3 +37,31 @@ cm-department-Survivor-description = Survive whenever possible by yourself or wi
 # human
 department-CMHuman = Human
 cm-department-Human-description = All human roles.
+
+# Arasaka
+department-MC_Arasaka = MC_Arasaka
+cm-department-MC_Arasaka-description = Megacorp Arasaka
+
+#Militech
+department-MC_Militech = MC_Militech
+cm-department-MC_Militech-description = Megacorp Militech
+
+#RCPD
+department-MC_RCPD = MC_RCPD
+cm-department-MC_RCPD-description = Reno City Police Department
+
+#Trauma Team
+department-MC_TraumaTeam = MC_TraumaTeam
+cm-department-MC_TraumaTeam-description = Trauma Team
+
+#6th Street
+department-MC_6thStreet = MC_6thStreet
+cm-department-MC_6thStreet-description = 6th Street Gang
+
+#Tyger Claws
+department-MC_TygerClaws = MC_TygerClaws
+cm-department-MC_TygerClaws-description = Tyger Claws Gang
+
+#Maelstrom
+department-MC_Maelstrom = MC_Maelstrom
+cm-department-MC_Maelstrom-description = Maelstrom Gang

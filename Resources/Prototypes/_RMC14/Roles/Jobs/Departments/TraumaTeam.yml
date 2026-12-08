@@ -1,0 +1,16 @@
+- type: department
+  parent: CMDepartmentBase
+  id: MC_TraumaTeam
+  name: department-MCTraumaTeam
+  description: ccm-department-MC_TraumaTeam-description
+  color: "#334E6D"
+  roles:
+  - MCTraumaTeamDispatcher 
+  - MCTraumaTeamCommander
+  - MCTraumaTeamSecurity
+  - MCTraumaTeamMedic
+  
+  primary: false
+  departmentRadio: TraumaTeam
+  headOfDepartment: MCTraumaTeamCommander
+  hidden: true

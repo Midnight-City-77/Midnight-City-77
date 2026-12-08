@@ -1,0 +1,16 @@
+- type: department
+  parent: CMDepartmentBase
+  id: MC_TygerClaws
+  name: department-MC_TygerClaws
+  description: cm-department-MC_TygerClaws-description
+  color: "#334E6D"
+  roles:
+  - MCTygerBoss
+  - MCTygerClawLieutenant
+  - MCTygerClaw
+  - MCTygerClawsRecruit
+  
+  primary: false
+  departmentRadio: TygerClaws
+  headOfDepartment: MCTygerBoss
+  hidden: true

@@ -1,0 +1,18 @@
+- type: department
+  parent: CMDepartmentBase
+  id: MC_Maelstrom
+  name: department-MC_Maelstrom
+  description: cm-department-MC_Maelstrom-description
+  color: "#334E6D"
+  roles:
+  - MCCrewBoss
+  - MCHands
+  - MCFanatics
+  - MCPsychos
+  - MCCogs
+  - MCGonks
+  
+  primary: false
+  departmentRadio: Maelstrom
+  headOfDepartment: MCCrewBoss
+  hidden: true

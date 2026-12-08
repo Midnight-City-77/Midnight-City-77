@@ -1,0 +1,76 @@
+- type: job
+  parent: CMJobBase
+  id: MCArasakaSecurityBoardMember
+  name: mc-job-name-asbm
+  description: mc-job-description-asbm
+  setPreference: true
+  playTimeTracker: MCJobArasakaSecurityBoardMember
+  requirements:
+  - !type:DepartmentTimeRequirement
+    department: MC_Arasaka
+    time: 18000 # 5 hours
+  weight: 5
+  startingGear: MCGearASBM
+  icon: "CMJobIconASO"
+  requireAdminNotify: false
+  joinNotifyCrew: true
+  roleWeight: 0.25
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 2
+        RMCSkillEndurance: 1
+        RMCSkillEngineer: 2
+        RMCSkillFirearms: 2
+        RMCSkillFireman: 1
+        RMCSkillIntel: 2
+        RMCSkillJtac: 3
+        RMCSkillLeadership: 3
+        RMCSkillMedical: 2
+        RMCSkillNavigations: 1
+        RMCSkillOverwatch: 1
+        RMCSkillPilot: 2
+        RMCSkillResearch: 1
+        RMCSkillPolice: 1
+        RMCSkillPowerLoader: 2
+        RMCSkillSurgery: 1
+        RMCSkillVehicles: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-asbm
+
+- type: startingGear
+  id: MCGearASBM
+  equipment:
+    jumpsuit: CMJumpsuitBO
+    outerClothing: CMCoatASO
+    shoes: CMBootsBlack
+    id: CMIDCardASO
+    ears: CMHeadsetSeniorCommand
+    pocket1: RMCPouchGeneralLarge
+    pocket2: RMCPouchGeneralLarge
+  storage:
+    pocket1:
+    - RMCRangefinder
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCArasakaSecBoardSpawn
+  name: Arasaka Security Board Member Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCArasakaSecurityBoardMember
+  - type: Sprite # TODO: Replace with landmark sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: auxiliary_support_officer
+
+
+
+- type: playTimeTracker
+  id: MCJobArasakaSecurityBoardMember
+  isHumanoid: true

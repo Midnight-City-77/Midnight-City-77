@@ -1,0 +1,20 @@
+- type: department
+  parent: CMDepartmentBase
+  id: MC_Militech
+  name: department-MC_Militech
+  description: cm-department-MC_Militech-description
+  color: "#334E6D"
+  roles:
+  - MCMilitechRegionalOperationsManager
+  - MCMilitechLieutenant
+  - MCMilitechSergeant
+  - MCMilitechSoldier
+  - MCMilitechMedic
+  - MCMilitechRepresentative
+  - MCMilitechCombatWarden
+  - MCMilitechTechnicalEngineer
+  - MCMilitechMedicalEngineer
+  primary: false
+  departmentRadio: Militech
+  headOfDepartment: MCMilitechRegionalOperationsManager
+  hidden: true
