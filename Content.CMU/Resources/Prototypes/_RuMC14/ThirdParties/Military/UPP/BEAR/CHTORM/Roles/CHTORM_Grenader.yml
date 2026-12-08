@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: RuMCUPPBEARGrenader
+  setPreference: false
   roundSide: ThirdParty
   roundForce: BEAR
   roundRole: RuMCUPPBEARGrenader
@@ -96,7 +97,7 @@
   accessGroups:
   - AU14GovforCommand
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: RuMCBaseMobSpeciesOrganicUPPBEAR

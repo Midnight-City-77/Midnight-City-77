@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUPPLineSynthetic
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UPPLine
   roundRole: UPPLineSynthetic
@@ -50,7 +51,7 @@
   supervisors: cmu-uppline-leader
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: CMUBaseMobSpeciesUPPLine

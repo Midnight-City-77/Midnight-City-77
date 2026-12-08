@@ -1,6 +1,7 @@
 - type: job
   parent: AU14JobFORECONSpotterBase
   id: AU14FORECONKillTeamSpotter
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

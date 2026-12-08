@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14FORECONSynth
+  setPreference: false
   whitelisted: true
   whitelistParent: CMUJobSyntheticWhitelist
   isSynthetic: true
@@ -105,7 +106,7 @@
   supervisors: rmc-job-name-forecon-commander
   accessGroups:
   - AU14GovforCommand
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicFORECON

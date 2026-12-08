@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: RMCSPPLeader
+  setPreference: false
   name: rmc-job-name-spp-leader
   description: rmc-job-description-spp-leader
   playTimeTracker: CMJobSPPLeader

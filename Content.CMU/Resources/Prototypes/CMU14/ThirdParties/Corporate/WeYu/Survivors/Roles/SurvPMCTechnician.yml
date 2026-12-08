@@ -1,6 +1,7 @@
 - type: job
   parent: AU14JobWYPMCPartyContractorBase
   id: AU14JobWYSurvEngineer
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: WYSurvEngineer
@@ -30,7 +31,7 @@
   accessGroups:
   - CMUWYSecurity
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

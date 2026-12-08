@@ -1,5 +1,7 @@
 - type: job
   id: TramDriver
+  setPreference: false
+  hidden: true
   name: job-name-tram-driver
   description: job-description-tram-driver
   playTimeTracker: JobTramDriver

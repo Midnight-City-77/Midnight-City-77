@@ -1,6 +1,8 @@
 - type: job
   parent: AU14UPPGROMMarksman
   id: AU14UPPGROMRRUMarksman
+  setPreference: false
+  hidden: true
   description: au14-uppgrom-rru-description
   spawnMenuRoleName: UPP GROM Marksman (Rapid Response Unit)
   startingGear: AU14GearUPPGROMRRUMarksman

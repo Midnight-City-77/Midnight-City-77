@@ -122,8 +122,8 @@
 - type: job
   parent: AU14JobVehicleCommanderBase
   id: AU14JobGOVFORVehicleCommander
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: startingGear
@@ -160,6 +160,8 @@
 - type: job
   parent: AU14JobVehicleCommanderBase
   id: AU14JobOPFORVehicleCommander
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORTankCommander"

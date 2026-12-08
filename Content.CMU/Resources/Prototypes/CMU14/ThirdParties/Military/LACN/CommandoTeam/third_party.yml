@@ -4,6 +4,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobLACNCommandoTeamLeader
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -128,6 +129,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobLACNCommandoPointman
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -253,6 +255,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobLACNCommandoScout
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -375,6 +378,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobLACNCommandoAutomaticRifleman
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -493,6 +497,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobLACNCommandoRifleman
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

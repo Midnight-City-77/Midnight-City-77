@@ -5,6 +5,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYBioLeader
+  setPreference: false
   chevrons:
     CMURankWYPMCTeamLeader:
       entity: CMUChevronWYPMCTeamLeader
@@ -52,7 +53,7 @@
   access:
   - CMUAccessWYResearch
   - CMUAccessWYArmory
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobWYBioLeader
@@ -80,6 +81,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYBioSterilizer
+  setPreference: false
   chevrons:
     CMURankWYPMCWeaponSpecialist:
       entity: CMUChevronWYPMCWeaponSpecialist
@@ -122,7 +124,7 @@
   - AUPrisonStaff
   access:
   - CMUAccessWYResearch
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobWYBioSterilizer
@@ -150,6 +152,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYBioTechnician
+  setPreference: false
   chevrons:
     CMURankWYPMCTechnician:
       entity: CMUChevronWYPMCTechnician
@@ -195,7 +198,7 @@
   - AUPrisonStaff
   access:
   - CMUAccessWYResearch
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobWYBioTechnician
@@ -223,6 +226,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYBioMedic
+  setPreference: false
   chevrons:
     CMURankWYPMCMedicalSpecialist:
       entity: CMUChevronWYPMCMedicalSpecialist
@@ -267,7 +271,7 @@
   - AUPrisonStaff
   access:
   - CMUAccessWYResearch
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobWYBioMedic

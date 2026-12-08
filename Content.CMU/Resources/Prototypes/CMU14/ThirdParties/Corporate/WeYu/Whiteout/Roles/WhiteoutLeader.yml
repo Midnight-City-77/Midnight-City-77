@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobPMCWhiteoutLeader
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: PMCWhiteoutLeader
@@ -76,7 +77,7 @@
   supervisors: cmu-whiteout-supervisors-directorate
   accessGroups:
   - CMUWYCommand
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

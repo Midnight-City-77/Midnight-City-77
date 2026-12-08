@@ -47,6 +47,8 @@
 - type: job
   parent: AU14JobGOVFORWorkingJoeBase
   id: AU14JobGOVFORWorkingJoe
+  setPreference: false
+  hidden: true
   requirements:
   - !type:TraitsRequirement
     inverted: true
@@ -81,6 +83,7 @@
 - type: job
   parent: AU14JobOPFORWorkingJoeBase
   id: AU14JobOPFORWorkingJoe
+  setPreference: false
   hidden: true
   requirements:
   - !type:RoleTimeRequirement

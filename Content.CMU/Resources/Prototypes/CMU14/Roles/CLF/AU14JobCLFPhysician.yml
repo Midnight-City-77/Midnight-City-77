@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCLFPhysician
+  hidden: true
   roundSide: ThirdParty
   roundForce: CLF
   roundRole: CLFPhysician
@@ -39,7 +40,7 @@
 
   name: au14-job-name-clfphysician
   description: au14-job-description-clfphysician
-  setPreference: true
+  setPreference: false
   ignoreAllegiance: true
   playTimeTracker: AU14JobCLFPhysician
   requirements:

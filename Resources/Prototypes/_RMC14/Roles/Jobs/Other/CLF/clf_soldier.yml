@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: RMCCLFSoldier
+  setPreference: false
   name: rmc-clf-soldier
   description: rmc-ghost-role-information-clf-description
   playTimeTracker: CMJobCLFSoldier

@@ -1,5 +1,7 @@
 - type: job
   id: Warden
+  setPreference: false
+  hidden: true
   name: job-name-warden
   description: job-description-warden
   playTimeTracker: JobWarden

@@ -34,7 +34,7 @@
   roleWeight: 0.25
   ranks:
     RMCRankCivilian: []
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicMisc

@@ -2,6 +2,7 @@
   parent: CMJobBase
   displayWeight: 10
   id: AU14JobWYPMCPartyContractorBase
+  setPreference: false
   name: au14-job-name-wypmc-contractor
   description: au14-pmcparty-description
   playTimeTracker: AU14JobWYPMCPartyContractor
@@ -11,6 +12,7 @@
 - type: job
   parent: AU14JobWYPMCPartyContractorBase
   id: AU14JobWYPMCPartyContractor #m41a/2
+  setPreference: false
   chevrons:
     CMURankWYPMCOperator:
       entity: CMUChevronWYPMCOperator
@@ -49,11 +51,12 @@
   accessGroups:
   - CMUWYSecurity
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: job
   parent: AU14JobWYPMCPartyContractorBase
   id: AU14JobWYPMCPartyContractorM39B2
+  setPreference: false
   chevrons:
     CMURankWYPMCOperator:
       entity: CMUChevronWYPMCOperator
@@ -94,11 +97,12 @@
   accessGroups:
   - CMUWYSecurity
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: job
   parent: AU14JobWYPMCPartyContractorBase
   id: AU14JobWYPMCPartyContractorNSG23
+  setPreference: false
   chevrons:
     CMURankWYPMCOperator:
       entity: CMUChevronWYPMCOperator
@@ -139,11 +143,12 @@
   accessGroups:
   - CMUWYSecurity
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: job
   parent: AU14JobWYPMCPartyContractorBase
   id: AU14JobWYPMCPartyContractorM42A # m42a
+  setPreference: false
   chevrons:
     CMURankWYPMCWeaponSpecialist:
       entity: CMUChevronWYPMCWeaponSpecialist
@@ -185,7 +190,7 @@
   accessGroups:
   - CMUWYSecurity
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

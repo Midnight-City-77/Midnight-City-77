@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorCMBDeputy
   id: CMSurvivorSolarisCMBDeputy
+  setPreference: false
+  hidden: true
   startingGear: RMCGearSurvivorSolarisCMBDeputy
   spawnMenuRoleName: CMB Deputy (Solaris Survivor)
 

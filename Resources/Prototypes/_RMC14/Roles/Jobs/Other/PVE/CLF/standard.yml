@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: RMCCLFStandardPVE
+  setPreference: false
   name: rmc-job-name-clf-pve-standard
   description: rmc-ghost-role-information-clf-pve-description
   playTimeTracker: CMJobCLFStandardPVE

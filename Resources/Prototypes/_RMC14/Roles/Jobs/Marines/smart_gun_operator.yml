@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobSquadBase
   id: CMSmartGunOperator
+  hidden: true
   name: cm-job-name-smart-gun-operator
   description: cm-job-description-smart-gun-operator
   setPreference: false

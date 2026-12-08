@@ -1,5 +1,7 @@
 - type: job
   id: Clown
+  setPreference: false
+  hidden: true
   name: job-name-clown
   description: job-description-clown
   playTimeTracker: JobClown

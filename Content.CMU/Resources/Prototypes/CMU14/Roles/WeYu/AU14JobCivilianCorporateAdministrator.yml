@@ -2,6 +2,7 @@
   parent: AU14JobCivilianColonyAdministrator
   displayWeight: 24
   id: AU14JobCivilianCorporateAdministrator
+  hidden: true
   roundSide: Civilian
   roundForce: WY
   roundProfiles:

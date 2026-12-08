@@ -3,6 +3,8 @@
 - type: job
   parent: CMUJobIntelBase
   id: CMUJobIntelCaseOfficer
+  setPreference: false
+  hidden: true
   displayWeight: 28
   roundRole: IntelCaseOfficer
   roundComponents:

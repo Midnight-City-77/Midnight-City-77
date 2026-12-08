@@ -1,6 +1,7 @@
 - type: job
   parent: AU14JobUACGRiflemanBase
   id: AU14UACGAmmobearer
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UACG
   roundRole: AU14UACGAmmobearer
@@ -42,7 +43,7 @@
   supervisors: au-14-job-name-uacg-squadleader
   accessGroups:
   - AU14GovforFTL
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicUACG

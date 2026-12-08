@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: CMFreelancerLeader
+  setPreference: false
   name: rmc-job-name-freelancer-leader
   description: rmc-ghost-role-information-freelancer-friendly-description
   playTimeTracker: RMCJobFreelancerLeader

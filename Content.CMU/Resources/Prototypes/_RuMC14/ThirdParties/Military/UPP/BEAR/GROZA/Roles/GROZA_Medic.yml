@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: RuMCUPPBEARMedicGROZA
+  setPreference: false
   roundSide: ThirdParty
   roundForce: BEAR
   roundRole: RuMCUPPBEARMedicGROZA
@@ -97,7 +98,7 @@
   - AU14GovforCommand
   - AU14GovforCorpsman
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: RuMCBaseMobSpeciesOrganicUPPBEAR

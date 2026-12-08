@@ -4,6 +4,7 @@
 - type: job
   parent: AU14JobNSPAInvestigationPartyJobConstableSMGArmor
   id: CMUJobNSPATacticalLeader
+  setPreference: false
   name: cmu-job-title-nspa-tactical-leader
   description: cmu-job-description-nspa-tactical
   startingGear: CMUGearNSPATacticalLeader
@@ -36,6 +37,7 @@
 - type: job
   parent: AU14JobNSPAInvestigationPartyJobConstableSMGArmor
   id: CMUJobNSPATacticalOfficer
+  setPreference: false
   name: cmu-job-title-nspa-tactical-officer
   description: cmu-job-description-nspa-tactical
   startingGear: CMUGearNSPATacticalOfficer
@@ -68,6 +70,7 @@
 - type: job
   parent: AU14JobNSPAInvestigationPartyJobConstableSMGArmor
   id: CMUJobNSPATacticalOfficerShotgun
+  setPreference: false
   name: cmu-job-title-nspa-tactical-officer
   description: cmu-job-description-nspa-tactical
   startingGear: CMUGearNSPATacticalOfficerShotgun

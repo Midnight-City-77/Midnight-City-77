@@ -24,6 +24,8 @@
 - type: job
   parent: AU14Jobk9handlerBase
   id: CMUJobUSASFK9Handler
+  setPreference: false
+  hidden: true
   roundForce: USASF
   name: cmu-job-name-usasf-k9handler
   description: cmu-job-description-usasf-k9handler

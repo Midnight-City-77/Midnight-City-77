@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWeYuDivisionManager
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: WeYuDivisionManager
@@ -37,7 +38,7 @@
   supervisors: cmu-weyuexec-supervisors-chiefexecutive
   accessGroups:
   - CMUWYCommand
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

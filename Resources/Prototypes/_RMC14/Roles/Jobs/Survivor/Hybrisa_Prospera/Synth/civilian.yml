@@ -1,6 +1,8 @@
 - type: job
   parent: RMCSurvivorForeconSynth
   id: RMCSyntheticColonyHybrisaCivilian
+  setPreference: false
+  hidden: true
   startingGear: RMCGearSyntheticColonistHybrisaCivilian
   spawnMenuRoleName: Civilian Synth (Hybrisa Survivor)
   special:

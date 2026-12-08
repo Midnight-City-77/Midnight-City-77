@@ -4,13 +4,7 @@
   name: department-CMAuxiliarySupport
   description: cm-department-AuxiliarySupport-description
   color: "#C38312"
-  roles:
-  - CMAuxiliarySupportOfficer
-  - CMPilotDropship
-  - CMPilotGunship
-  - CMDropshipCrewChief
-  - CMIntelOfficer
-  - CMSeniorEnlistedAdvisor
+  roles: []
   departmentRadio: MarineJTAC
   headOfDepartment: CMAuxiliarySupportOfficer
   hidden: true

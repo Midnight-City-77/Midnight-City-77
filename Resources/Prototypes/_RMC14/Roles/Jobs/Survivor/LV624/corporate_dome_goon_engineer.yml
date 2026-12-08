@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorSecurity
   id: CMSurvivorLV624CorporateDomeGoonEngineer
+  setPreference: false
+  hidden: true
   name: rmc-job-name-pmc-corporate-goon-engi
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorEngineer

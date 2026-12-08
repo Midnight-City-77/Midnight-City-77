@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobColonyMinistryDoctor # Hope's Retreat: Chief Physician
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: ColonyMinistryDoctor
@@ -18,7 +19,7 @@
       state: colonist
   name: cmu-colony-name-ministry-doctor
   description: cmu-colony-description-ministry-doctor
-  setPreference: true
+  setPreference: false
   playTimeTracker: CMUJobColonyMinistryDoctor
   ranks:
     RMCRankCivilian: []

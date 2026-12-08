@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14UPPGROMPointman
+  setPreference: false
   roundSide: ThirdParty
   roundForce: GROM
   roundRole: AU14UPPGROMPointman
@@ -64,7 +65,7 @@
   supervisors: au-14-job-name-uppgrom-squadleader
   accessGroups:
   - AU14GovforCommand
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicUPPGROM

@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivor
   id: RMCSurvivorPMCCommandoShivas
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-shivas-weya-commando
   description: rmc-job-description-survivor
   ranks:

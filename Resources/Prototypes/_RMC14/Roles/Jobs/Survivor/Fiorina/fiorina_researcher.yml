@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorScientist
   id: CMSurvivorFiorinaResearcher
+  setPreference: false
+  hidden: true
   name: cm-job-name-survivor-fiorina-researcher
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorScientist

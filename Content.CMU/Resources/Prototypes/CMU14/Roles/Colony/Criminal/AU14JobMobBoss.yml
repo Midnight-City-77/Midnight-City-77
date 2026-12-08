@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobMobBoss
+  hidden: true
   displayWeight: 10
   roundSide: ThirdParty
   roundForce: MOB
@@ -23,7 +24,7 @@
 
   name: au14-job-name-mobboss
   description: au14-job-description-mobboss
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobMobBoss
   requirements:
   - !type:DepartmentTimeRequirement

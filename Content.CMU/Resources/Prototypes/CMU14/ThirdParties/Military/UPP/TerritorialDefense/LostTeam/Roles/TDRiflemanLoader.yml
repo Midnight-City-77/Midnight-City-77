@@ -1,6 +1,7 @@
 - type: job
   parent: AU14JobTDRiflemanBase
   id: AU14UPPTerritorialDefenseLoader
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UPP_TD
   roundRole: AU14UPPTerritorialDefenseLoader
@@ -54,7 +55,7 @@
   supervisors: au-14-job-name-upptd-squadleader
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicTDThirdparty

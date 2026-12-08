@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14BiomorphSpider
+  setPreference: false
   name: au14-job-name-biomorph-spider
   playTimeTracker: AU14JobBiomorphSpider
   joinNotifyCrew: false
@@ -14,6 +15,7 @@
 - type: job
   parent: CMJobBase
   id: AU14BiomorphGrunt
+  setPreference: false
   name: au14-job-name-biomorph-grunt
   playTimeTracker: AU14JobBiomorphGrunt
   joinNotifyCrew: false
@@ -27,6 +29,7 @@
 - type: job
   parent: CMJobBase
   id: AU14BiomorphSkitter
+  setPreference: false
   name: au14-job-name-biomorph-skitter
   playTimeTracker: AU14JobBiomorphSkitter
   joinNotifyCrew: false
@@ -40,6 +43,7 @@
 - type: job
   parent: CMJobBase
   id: AU14BiomorphMimic
+  setPreference: false
   name: au14-job-name-biomorph-mimic
   playTimeTracker: AU14JobBiomorphMimic
   joinNotifyCrew: false

@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUPPKommissar
+  setPreference: false
   chevrons:
     UPP_Commissar:
       entity: AU14ChevronUPPNICommisar
@@ -48,7 +49,7 @@
   supervisors: cmu-upp-kommissar-supervisors
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: CMUBaseMobSpeciesUPPLine

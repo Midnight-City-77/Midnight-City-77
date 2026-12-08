@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14VAITeamLeaderBase
+  setPreference: false
   roundSide: ThirdParty
   roundForce: VAI
   roundRole: AU14VAITeamLeaderBase

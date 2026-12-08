@@ -1,5 +1,7 @@
 - type: job
   id: CargoTechnician
+  setPreference: false
+  hidden: true
   name: job-name-cargotech
   description: job-description-cargotech
   playTimeTracker: JobCargoTechnician

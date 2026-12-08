@@ -1,5 +1,7 @@
 ﻿- type: job
   id: TechnicalAssistant
+  setPreference: false
+  hidden: true
   name: job-name-technical-assistant
   description: job-description-technical-assistant
   playTimeTracker: JobTechnicalAssistant

@@ -10,6 +10,7 @@
 - type: job
   parent: CMU14JobCivilianProdigyLiaisonBase
   id: CMU14JobCivilianProdigyLiaison
+  hidden: true
   requirements:
   - !type:TraitsRequirement
     inverted: true
@@ -47,7 +48,7 @@
 
   name: au14-job-name-civiliancorporateliaison
   description: au14-job-description-civiliancorporateliaison
-  setPreference: true
+  setPreference: false
   ranks:
     CMU14RankProdigyAssistantManager:
     - !type:RoleTimeRequirement

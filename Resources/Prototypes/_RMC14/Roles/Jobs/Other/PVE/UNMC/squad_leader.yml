@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobSquadBase
   id: CMPVESquadLeader
+  setPreference: false
   name: cm-job-name-squad-leader
   description: cm-job-description-fireteam-leader
   playTimeTracker: CMJobPVESquadLeader

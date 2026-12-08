@@ -1,6 +1,7 @@
 # Leader
 - type: job
   id: ERTLeader
+  hidden: true
   name: job-name-ertleader
   description: job-description-ertleader
   playTimeTracker: JobERTLeader
@@ -99,6 +100,7 @@
 # Chaplain
 - type: job
   id: ERTChaplain
+  hidden: true
   name: job-name-ertchaplain
   description: job-description-ertchaplain
   playTimeTracker: JobERTChaplain
@@ -175,6 +177,7 @@
 # Engineer
 - type: job
   id: ERTEngineer
+  hidden: true
   name: job-name-ertengineer
   description: job-description-ertengineer
   playTimeTracker: JobERTEngineer
@@ -268,6 +271,7 @@
 # Security
 - type: job
   id: ERTSecurity
+  hidden: true
   name: job-name-ertsecurity
   description: job-description-ertsecurity
   playTimeTracker: JobERTSecurity
@@ -454,6 +458,7 @@
 # Medical
 - type: job
   id: ERTMedical
+  hidden: true
   name: job-name-ertmedic
   description: job-description-ertmedic
   playTimeTracker: JobERTMedical
@@ -553,6 +558,7 @@
 # Janitor
 - type: job
   id: ERTJanitor
+  hidden: true
   name: job-name-ertjanitor
   description: job-description-ertjanitor
   playTimeTracker: JobERTJanitor

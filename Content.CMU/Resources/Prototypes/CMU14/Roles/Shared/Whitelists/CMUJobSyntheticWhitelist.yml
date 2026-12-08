@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobSyntheticWhitelist
+  setPreference: false
   playTimeTracker: CMUJobSyntheticWhitelist
   whitelisted: true
   hidden: true

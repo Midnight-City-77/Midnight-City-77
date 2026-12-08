@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYWithdrawalSecurity
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: WYWithdrawalSecurity
@@ -39,7 +40,7 @@
   supervisors: cmu-wy-withdrawal-supervisors-security
   accessGroups:
   - CMUWYSecurity
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

@@ -1,6 +1,7 @@
 - type: job
   parent: AU14VAIMachinegunnerBase
   id: AU14VAISOMachinegunner
+  setPreference: false
   roundSide: ThirdParty
   roundForce: VAI
   roundRole: AU14VAISOMachinegunner
@@ -38,7 +39,7 @@
   - auadmin
   - Colonist
   - CMCargoTech
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicVAI

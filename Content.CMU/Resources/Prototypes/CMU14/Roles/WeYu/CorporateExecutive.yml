@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobCorporateExecutive
+  hidden: true
   # Playtime awards are name badges, not service medals, for office and science staff.
   medals:
     Bronze: RMCMedalBronzeNametagService
@@ -31,7 +32,7 @@
     squad: CMUSquadWYCorporate
   name: cmu-job-name-corporate-executive
   description: cmu-job-description-corporate-executive
-  setPreference: true
+  setPreference: false
   playTimeTracker: CMUJobCorporateExecutive
   requirements:
   - !type:TraitsRequirement

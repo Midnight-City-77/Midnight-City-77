@@ -9,6 +9,8 @@
 - type: job
   parent: AU14JobPARTYPartyContractorBase
   id: AU14JobPARTYPartyContractor
+  setPreference: false
+  hidden: true
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

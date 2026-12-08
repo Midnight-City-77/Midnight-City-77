@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14PAPThirdpartySeniorInvestigator
+  setPreference: false
   roundSide: ThirdParty
   roundForce: PAP
   roundRole: AU14PAPThirdpartySeniorInvestigator
@@ -51,7 +52,7 @@
   accessGroups:
   - aucmb
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicPAPThirdparty

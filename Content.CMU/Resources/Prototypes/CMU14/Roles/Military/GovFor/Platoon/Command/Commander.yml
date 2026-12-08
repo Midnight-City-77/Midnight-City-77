@@ -113,13 +113,15 @@
 - type: job
   parent: AU14JobPlatCoBase
   id: AU14JobGOVFORPlatCo
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: job
   parent: AU14JobPlatCoBase
   id: AU14JobOPFORPlatCo
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORPlatCo"
@@ -216,6 +218,8 @@
 - type: job
   parent: AU14JobPlatCoBase
   id: AU14JobGOVFORPlatCoCMBCIU
+  setPreference: false
+  hidden: true
   roundForce: CMBCIU
   name: Commanding Officer
   spawnMenuRoleName: Commanding Officer (CMBCIU)
@@ -225,6 +229,8 @@
 - type: job
   parent: AU14JobPlatCoBase
   id: AU14JobGOVFORPlatCoRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   name: au14-job-name-govforplatcoRMC
   description: au14-job-description-govforplatco
@@ -233,6 +239,8 @@
 - type: job
   parent: AU14JobPlatCoBase
   id: AU14JobGOVFORPlatCoUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   requirements: []
   name: Commanding Officer
@@ -251,6 +259,8 @@
 - type: job
   parent: AU14JobPlatCoBase
   id: AU14JobGOVFORPlatCoWYPMC
+  setPreference: false
+  hidden: true
   roundForce: WYPMC
   requirements: []
   name: PMC Operations Director

@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorSecurity
   id: CMSurvivorLV624SecurityGuard
+  setPreference: false
+  hidden: true
   name: rmc-job-name-pmc-corporate-goon-secguard
   startingGear: RMCGearSurvivorLV624SecurityGuard
   hasIcon: true

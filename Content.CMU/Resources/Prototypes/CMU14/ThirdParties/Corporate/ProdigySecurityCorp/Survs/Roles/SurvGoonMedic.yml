@@ -1,6 +1,7 @@
 - type: job
   parent: CMU14JobCivilianProdigyGuardBase
   id: CMU14JobCivilianProdigyGuardMedicSurv
+  hidden: true
   chevrons:
     AU14RankPrDEnforcer:
       entity: AU14ChevronPrDEnforcer
@@ -41,7 +42,7 @@
 
   name: cmu-job-name-combat-medic
   description: au14-job-description-wyguard
-  setPreference: true
+  setPreference: false
   ranks:
     AU14RankPrDEnforcerSenior:
     - !type:RoleTimeRequirement

@@ -1,6 +1,8 @@
 - type: job
   parent: RMCSurvivorPMCBase
   id: RMCSurvivorSolarisPMCCommander
+  setPreference: false
+  hidden: true
   name: rmc-job-name-pmc-field-operations-leader
   whitelistParent: CMCommandingOfficer
   ranks:

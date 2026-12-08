@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYDirectorateProtectionCoordinator
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: WYDirectorateProtectionCoordinator
@@ -43,7 +44,7 @@
   supervisors: cmu-directorate-protection-supervisors-directorate
   accessGroups:
   - CMUWYCommand
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

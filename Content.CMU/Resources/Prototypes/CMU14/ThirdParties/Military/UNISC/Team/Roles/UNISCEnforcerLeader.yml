@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobUNISCEnforcerLeader
+  setPreference: false
   icon: AU14JobIconGovCMP
   roundSide: ThirdParty
   roundForce: UNISC
@@ -59,7 +60,7 @@
   accessGroups:
   - AU14GovforSquad
   - AU14GovforCommand
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicUNISC

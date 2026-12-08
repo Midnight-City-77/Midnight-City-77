@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivor
   id: RMCSurvivorHybrisaWeyamartEmployee
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-hybrisa-weyamart-employee
   description: cm-job-description-survivor
   startingGear: RMCGearSurvivorHybrisaWeyamartEmployee

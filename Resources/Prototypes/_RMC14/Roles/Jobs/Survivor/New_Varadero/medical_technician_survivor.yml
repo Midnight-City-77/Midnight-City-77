@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorDoctor
   id: CMSurvivorMedicalTechnician
+  setPreference: false
+  hidden: true
   name: cm-job-name-survivor-medical-technician
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorDoctor

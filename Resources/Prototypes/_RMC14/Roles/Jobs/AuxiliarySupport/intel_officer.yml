@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: CMIntelOfficer
+  hidden: true
   name: cm-job-name-intel
   description: cm-job-description-intel
   setPreference: false

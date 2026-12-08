@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivor
   id: RMCSurvivorShivasPanicRoomCivilian
+  setPreference: false
+  hidden: true
   name: cm-job-name-survivor
   spawnMenuRoleName: Civilian (Shivas Panic Room Special Survivor)
   playTimeTracker: CMJobSurvivor

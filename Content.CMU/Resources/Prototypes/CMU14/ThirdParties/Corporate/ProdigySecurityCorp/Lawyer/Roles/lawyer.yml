@@ -10,6 +10,7 @@
 - type: job
   parent: CMU14JobCivilianProdigyLawyerBase
   id: CMU14JobCivilianProdigyLawyer
+  hidden: true
   roundSide: Civilian
   roundForce: PSC
   roundRole: CivilianProdigyLawyer
@@ -38,7 +39,7 @@
 
   name: cmu14-job-name-lawyer
   description: cmu14-job-description-lawyer
-  setPreference: true
+  setPreference: false
   ranks:
     CMU14RankProdigyLegalSpecialist: []
   startingGear: CMU14GearCivilianProdigyLawyer

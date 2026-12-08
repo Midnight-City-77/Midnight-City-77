@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorDoctor
   id: RMCSurvivorShivasDoctor
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-shivas-doctor
   playTimeTracker: CMJobSurvivorDoctor
   startingGear: RMCGearSurvivorShivasDoctor

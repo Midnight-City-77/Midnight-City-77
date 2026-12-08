@@ -6,6 +6,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobTribalLeader
+  hidden: true
   roundSide: Threat
   roundForce: TRIBE
   roundRole: TribalLeader

@@ -213,6 +213,8 @@
 - type: job
   parent: AU14JobTribalShaman
   id: CMUJobYautjaHuntTribalShaman
+  setPreference: false
+  hidden: true
   startingGear: CMUGearYautjaHuntTribalShaman
 
 - type: entity

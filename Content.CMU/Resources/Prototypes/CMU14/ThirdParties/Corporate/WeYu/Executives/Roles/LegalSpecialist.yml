@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWeYuLegalSpecialist
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: WeYuLegalSpecialist
@@ -34,7 +35,7 @@
   supervisors: cmu-weyuexec-supervisors-director
   accessGroups:
   - CMUWYExecutive
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivor
   id: RMCSurvivorHybrisaMaterialReprocessingTechnician
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-material-reprocessing-technician
   description: cm-job-description-survivor
   startingGear: RMCGearSurvivorHybrisaMaterialReprocessingTechnician

@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14FORECONSupportTechBase
+  setPreference: false
   name: rmc-job-name-forecon-support-tech
   description: au14-job-description-govforadvisor
   playTimeTracker: AU14JobFORECONSupportTech
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14FORECONSupportTechBase
   id: AU14FORECONSupportTech
+  setPreference: false
   roundSide: ThirdParty
   roundForce: FORECON
   roundRole: AU14FORECONSupportTech

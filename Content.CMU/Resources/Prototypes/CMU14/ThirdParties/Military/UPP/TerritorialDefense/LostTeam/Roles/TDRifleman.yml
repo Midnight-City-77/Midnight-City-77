@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobTDRiflemanBase
+  setPreference: false
   name: au-14-job-name-upptd-rifleman
   description: au14-upptd-description
   playTimeTracker: AU14JobUPPTerritorialDefenseRifleman
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14JobTDRiflemanBase
   id: AU14UPPTerritorialDefenseRifleman
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UPP_TD
   roundRole: AU14UPPTerritorialDefenseRifleman
@@ -63,7 +65,7 @@
   supervisors: au-14-job-name-upptd-squadleader
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicTDThirdparty

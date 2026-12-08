@@ -2,6 +2,7 @@
   parent: CMJobBase
   displayWeight: 12
   id: AU14JobCivilianEmergencyResponseOfficer
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: CivilianEmergencyResponseOfficer
@@ -26,7 +27,7 @@
 
   name: au14-job-name-colonyemergencyresponseofficer
   description: au14-job-description-colonyemergencyresponseofficer
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianEmergencyResponseOfficer
   requirements:
   - !type:TotalJobsTimeRequirement

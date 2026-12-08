@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMSeniorEnlistedAdvisor
+  hidden: true
   name: cm-job-name-senior-enlisted-advisor
   description: cm-job-description-senior-enlisted-advisor
   setPreference: false

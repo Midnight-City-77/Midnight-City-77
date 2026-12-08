@@ -2,6 +2,7 @@
   parent: AU14JobLEOBase
   displayWeight: 14
   id: AU14JobCivilianColonySecurityOfficer
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY_SECURITY
   roundRole: CivilianColonySecurityOfficer

@@ -1,6 +1,7 @@
 - type: job
   parent: AU14JobCivilianCorporateLiaisonBase
   id: AU14JobWYHTCorporateLiaison
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: WYHTCorporateLiaison
@@ -45,7 +46,7 @@
   - auadmin
   - AUPrisonStaff
   - CMUWYExecutive
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

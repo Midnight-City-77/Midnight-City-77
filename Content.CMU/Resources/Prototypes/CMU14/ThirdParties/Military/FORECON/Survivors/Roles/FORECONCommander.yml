@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14FORECONCommander
+  setPreference: false
   roundSide: ThirdParty
   roundForce: FORECON
   roundRole: AU14FORECONCommander
@@ -60,7 +61,7 @@
   supervisors: au14-job-supervisors-govfor
   accessGroups:
   - AU14GovforCommand
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicFORECON

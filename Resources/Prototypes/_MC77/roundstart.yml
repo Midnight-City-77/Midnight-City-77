@@ -1,0 +1,66 @@
+# Midnight City 77: round-start roster.
+#
+# Every MC77 role opens its slots on the round's planet station. CMU/RMC job tables are
+# emptied and their departments carry no roles, so this rule is the only source of slots;
+# gamemodes reference it from game_presets.yml. No shipFaction, so the rule adds to the
+# planet station (AddJobsRuleSystem's planet branch) instead of a govfor/opfor ship.
+- type: entity
+  id: MC77AddRoster
+  parent: BaseGameRule
+  name: Midnight City Roster
+  components:
+  - type: AddJobsRule
+    jobs:
+      # Arasaka
+      MCArasakaSecurityBoardMember: 1
+      MCArasakaCorporateSecurityLeader: 1
+      MCArasakaCorporateSecurityAgent: 2
+      MCArasakaCorporateSecurityOverwatch: 1
+      MCArasakaCounterIntelAgent: 1
+      MCArasakaMedicalDoctor: 1
+      MCArasakaScientist: 1
+      MCArasakaTechnician: 1
+      MCArasakaRepresentative: 1
+      # Militech
+      MCMilitechRegionalOperationsManager: 1
+      MCMilitechLieutenant: 1
+      MCMilitechSergeant: 1
+      MCMilitechSoldier: 4
+      MCMilitechMedic: 2
+      MCMilitechCombatWarden: 1
+      MCMilitechTechnicalEngineer: 1
+      MCMilitechMedicalEngineer: 1
+      MCMilitechRepresentative: 1
+      # RCPD
+      MCStateMarshall: 1
+      MCStateCaptain: 1
+      MCChiefRanger: 1
+      MCStateRanger: 2
+      MCStateOfficer: 3
+      MCStateDetective: 1
+      MCDispatcher: 1
+      # Trauma Team
+      MCTraumaTeamCommander: 1
+      MCTraumaTeamSecurity: 2
+      MCTraumaTeamMedic: 2
+      MCTraumaTeamDispatcher: 1
+      # 6th Street
+      MCCaptain: 1
+      MCLieutenant: 1
+      MCCorporal: 2
+      MCPrivate: 4
+      # Tyger Claws
+      MCTygerBoss: 1
+      MCTygerClawLieutenant: 1
+      MCTygerClaw: 2
+      MCTygerClawsRecruit: 3
+      # Maelstrom
+      MCCrewBoss: 1
+      MCHands: 1
+      MCWireheads: 1
+      MCFanatics: 1
+      MCPsychos: 1
+      MCCogs: 3
+      MCGonks: 3
+      # Civilians
+      MCCivilian: 10

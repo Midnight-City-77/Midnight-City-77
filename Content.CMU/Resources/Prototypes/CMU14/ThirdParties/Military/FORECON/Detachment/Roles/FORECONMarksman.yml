@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14FORECONMarksmanDetachment
+  setPreference: false
   roundSide: ThirdParty
   roundForce: FORECON
   roundRole: AU14FORECONMarksmanDetachment
@@ -42,7 +43,7 @@
   supervisors: au14-job-supervisors-platco
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicFORECON

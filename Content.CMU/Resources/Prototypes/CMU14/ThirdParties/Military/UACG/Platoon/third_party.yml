@@ -36,6 +36,8 @@
 - type: job
   parent: CMUJobUACGPatrolSquadLeader
   id: CMUJobUACGPlatoonSquadLeader
+  setPreference: false
+  hidden: true
   startingGear: CMUGearUACGPlatoonSquadLeader
   spawnMenuRoleName: Colonial Guard Squad Leader (Platoon)
 
@@ -50,6 +52,8 @@
 - type: job
   parent: CMUJobUACGPatrolRifleman
   id: CMUJobUACGPlatoonRifleman
+  setPreference: false
+  hidden: true
   startingGear: CMUGearUACGPlatoonRifleman
   spawnMenuRoleName: Colonial Guard Rifleman (Platoon)
 
@@ -64,6 +68,8 @@
 - type: job
   parent: CMUJobUACGPatrolRifleman
   id: CMUJobUACGPlatoonRiflemanVisor
+  setPreference: false
+  hidden: true
   startingGear: CMUGearUACGPlatoonRiflemanVisor
   spawnMenuRoleName: Colonial Guard Rifleman (Platoon, Riot Visor, M20A2)
 
@@ -155,6 +161,8 @@
 - type: job
   parent: CMUJobUACGPatrolRifleman
   id: CMUJobUACGPlatoonRiflemanXM24
+  setPreference: false
+  hidden: true
   startingGear: CMUGearUACGPlatoonRiflemanXM24
   spawnMenuRoleName: Colonial Guard Rifleman (Platoon, XM24A)
 

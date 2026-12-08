@@ -2,6 +2,7 @@
   parent: RMCJobRibbonBase
   displayWeight: 8
   id: AU14JobCivilianNurse
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: CivilianNurse
@@ -23,7 +24,7 @@
 
   name: au14-job-name-civiliannurse
   description: au14-job-description-civiliannurse
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianNurse
   ranks:
     RMCRankCivilianNurse: []

@@ -1,6 +1,8 @@
 - type: job
   parent: AU14UPPGROMPointman
   id: AU14UPPGROMRRUPointman
+  setPreference: false
+  hidden: true
   description: au14-uppgrom-rru-description
   spawnMenuRoleName: UPP GROM Pointman (Rapid Response Unit)
   startingGear: AU14GearUPPGROMRRUPointman

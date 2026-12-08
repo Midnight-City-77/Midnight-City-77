@@ -4,6 +4,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobProdigyGuardDetailLead
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -68,6 +69,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobProdigyGuardDetail
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

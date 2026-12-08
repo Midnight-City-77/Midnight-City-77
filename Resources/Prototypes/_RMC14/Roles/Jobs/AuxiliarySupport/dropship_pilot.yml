@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: CMPilotDropship
+  hidden: true
   name: cm-job-name-dropship-pilot
   description: cm-job-description-dropship-pilot
   setPreference: false

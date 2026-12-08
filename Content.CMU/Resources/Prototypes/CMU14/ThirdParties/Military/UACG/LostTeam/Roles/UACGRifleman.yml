@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobUACGRiflemanBase
+  setPreference: false
   name: cmu-job-title-uacg-rifleman
   description: au14-uacg-description
   playTimeTracker: AU14JobUACGRifleman
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14JobUACGRiflemanBase
   id: AU14UACGRifleman
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UACG
   roundRole: AU14UACGRifleman
@@ -51,7 +53,7 @@
   supervisors: au-14-job-name-uacg-squadleader
   accessGroups:
   - AU14GovforFTL
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicUACG

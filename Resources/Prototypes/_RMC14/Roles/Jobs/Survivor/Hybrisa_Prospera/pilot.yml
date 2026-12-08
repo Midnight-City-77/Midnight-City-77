@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorCorporate
   id: RMCSurvivorHybrisaCommercialPilot
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-commercial-pilot
   description: cm-job-description-survivor
   spawnMenuRoleName: Commercial Pilot (Hybrisa Survivor)

@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobMSSInformalCollaborator
+  setPreference: false
   name: au-14-job-name-mssthirdparty-informal-collaborator
   description: au14-job-description-informalmsscollaborator
   playTimeTracker: AU14JobMSSInformalCollaborator
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14JobMSSInformalCollaborator
   id: AU14MSSInformalCollaborator
+  setPreference: false
   roundSide: ThirdParty
   roundForce: MSS
   roundRole: AU14MSSInformalCollaborator

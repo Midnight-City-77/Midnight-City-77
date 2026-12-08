@@ -26,7 +26,7 @@
 
   name: cmu-job-name-wandering-missionary 
   description: You have been sent by your church to do missionary work on the frontier. Provide community serivce and humanitarian aid where needed and preach the good word to the hungry souls out here.
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobReturningColonist
   ranks:
     RMCRankCivilian: []
@@ -39,7 +39,7 @@
   accessGroups:
   - Colonist
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicMisc

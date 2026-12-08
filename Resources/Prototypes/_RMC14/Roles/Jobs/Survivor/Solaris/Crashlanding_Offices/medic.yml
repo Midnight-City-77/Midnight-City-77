@@ -1,6 +1,8 @@
 - type: job
   parent: RMCSurvivorPMCBase
   id: RMCSurvivorSolarisPMCMedic
+  setPreference: false
+  hidden: true
   name: rmc-job-name-pmc-medic
   ranks:
     RMCRankWeYaMedicalSpecialist: []

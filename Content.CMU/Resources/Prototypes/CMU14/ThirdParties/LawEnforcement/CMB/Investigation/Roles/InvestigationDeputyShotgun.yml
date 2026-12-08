@@ -48,7 +48,7 @@
   - Colonist
   - AUPrisonStaff
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: startingGear
   parent: AU14GearCMBDeputyInvestigation

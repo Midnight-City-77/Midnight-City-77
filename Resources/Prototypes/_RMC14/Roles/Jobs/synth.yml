@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: RMCJobSynthetic
+  setPreference: false
   name: rmc-job-name-synth
   description: rmc-job-description-synth
   playTimeTracker: RMCJobSynthetic

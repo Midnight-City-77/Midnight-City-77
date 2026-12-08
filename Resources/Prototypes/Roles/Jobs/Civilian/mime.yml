@@ -1,5 +1,7 @@
 - type: job
   id: Mime
+  setPreference: false
+  hidden: true
   name: job-name-mime
   description: job-description-mime
   playTimeTracker: JobMime

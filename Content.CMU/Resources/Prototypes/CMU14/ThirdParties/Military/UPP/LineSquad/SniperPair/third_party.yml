@@ -3,6 +3,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUPPLineSniper
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -78,6 +79,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUPPLineSpotter
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

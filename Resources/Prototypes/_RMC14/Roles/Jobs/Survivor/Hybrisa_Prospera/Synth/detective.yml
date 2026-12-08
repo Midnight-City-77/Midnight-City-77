@@ -1,6 +1,8 @@
 - type: job
   parent: RMCSurvivorForeconSynth
   id: RMCSyntheticColonyHybrisaDetective
+  setPreference: false
+  hidden: true
   startingGear: RMCGearSyntheticColonistHybrisaDetective
   spawnMenuRoleName: Detective Synth (Hybrisa Survivor)
   special:

@@ -2,6 +2,7 @@
   parent: CMJobBase
   displayWeight: 10
   id: AU14JobWYPMCPartySmartgunner
+  setPreference: false
   chevrons:
     CMURankWYPMCWeaponSpecialist:
       entity: CMUChevronWYPMCWeaponSpecialist
@@ -46,7 +47,7 @@
   accessGroups:
   - CMUWYSecurity
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

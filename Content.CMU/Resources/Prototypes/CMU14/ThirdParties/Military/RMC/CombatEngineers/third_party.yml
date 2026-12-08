@@ -4,6 +4,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobRMCEngineerLead
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -69,6 +70,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobRMCEngineer
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

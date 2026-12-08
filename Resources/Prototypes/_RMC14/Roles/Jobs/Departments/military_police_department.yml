@@ -4,10 +4,7 @@
   name: department-CMMilitaryPolice
   description: cm-department-MilitaryPolice-description
   color: "#DE3A3A"
-  roles:
-  - CMChiefMP
-  - CMMilitaryWarden
-  - CMMilitaryPolice
+  roles: []
   departmentRadio: MarineMilitaryPolice
   headOfDepartment: CMChiefMP
   hidden: true

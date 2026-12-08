@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobHRTPartyEngineer
+  setPreference: false
   chevrons:
     AU14RankPrDEnforcer:
       entity: AU14ChevronPrDEnforcer
@@ -32,7 +33,7 @@
   accessGroups:
   - auprodigy
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicProdigy

@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorCorporate
   id: CMSurvivorSolarisCorporateLiaison
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-solaris-corporate-liaison
   description: cm-job-description-survivor
   spawnMenuRoleName: Corporate Liaison (Solaris Survivor)

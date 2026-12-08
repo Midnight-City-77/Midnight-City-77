@@ -119,8 +119,8 @@
 - type: job
   parent: AU14JobAuxTechBase
   id: AU14JobGOVFORAuxTech
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: roleLoadout
@@ -141,6 +141,8 @@
 - type: job
   parent: AU14JobAuxTechBase
   id: AU14JobOPFORAuxTech
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORAuxTech"

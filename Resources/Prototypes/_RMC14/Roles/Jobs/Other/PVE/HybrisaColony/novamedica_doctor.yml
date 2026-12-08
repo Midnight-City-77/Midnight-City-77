@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: RMCPVENovaMedicaDoctor
+  setPreference: false
   name: rmc-job-name-novamed-doctor
   description: rmc-job-description-novamed-doctor
   playTimeTracker: RMCJobPVENovaMedicaDoctor

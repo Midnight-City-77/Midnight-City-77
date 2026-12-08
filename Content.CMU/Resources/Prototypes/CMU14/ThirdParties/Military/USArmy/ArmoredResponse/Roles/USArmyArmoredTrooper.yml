@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14USArmyTrooperBase
+  setPreference: false
   name: au14-job-name-usarmy-trooper
   description: au14-job-description-usarmy
   playTimeTracker: AU14JobUSArmyTrooper
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14USArmyTrooperBase
   id: AU14JobUSArmyTrooperArmored
+  setPreference: false
   roundSide: ThirdParty
   roundForce: USARMY
   roundRole: USArmyTrooperArmored

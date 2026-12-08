@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobColonyXenobiologist
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: ColonyXenobiologist
@@ -18,7 +19,7 @@
       state: colonist
   name: cmu-colony-name-xenobiologist
   description: cmu-colony-description-xenobiologist
-  setPreference: true
+  setPreference: false
   playTimeTracker: CMUJobColonyXenobiologist
   ranks:
     RMCRankCivilian: []

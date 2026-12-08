@@ -38,6 +38,8 @@
 - type: job
   parent: AU14JobCivilianNewsCrewBase
   id: AU14JobCivilianNewsReporter
+  setPreference: false
+  hidden: true
   roundComponents:
   - type: EquipEntityPreset
     preset: AU14NewsCrewReporterOutfit
@@ -50,6 +52,8 @@
 - type: job
   parent: AU14JobCivilianNewsCrewBase
   id: AU14JobCivilianNewsCameraOperator
+  setPreference: false
+  hidden: true
   roundComponents:
   - type: EquipEntityPreset
     preset: AU14NewsCrewCameraOperatorOutfit
@@ -62,6 +66,8 @@
 - type: job
   parent: AU14JobCivilianNewsCrewBase
   id: AU14JobCivilianNewsSoundTechnician
+  setPreference: false
+  hidden: true
   roundComponents:
   - type: EquipEntityPreset
     preset: AU14NewsCrewSoundTechnicianOutfit

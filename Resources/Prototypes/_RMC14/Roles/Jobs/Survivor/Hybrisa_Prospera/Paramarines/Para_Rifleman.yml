@@ -1,6 +1,7 @@
 - type: job
   parent: RMCSurvivorParaBase
   id: RMCSurvivorParamarine
+  setPreference: false
   name: rmc-job-name-rcm-pve-rifleman
   icon: RMCJobIconParamarine
   spawnMenuRoleName: Royal Paramarine Rifleman (Survivor)

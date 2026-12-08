@@ -2,6 +2,7 @@
   parent: CMJobBase
   displayWeight: 23
   id: AU14JobCivilianCorporateAdminAssistant
+  hidden: true
   requirements:
   - !type:TraitsRequirement
     inverted: true

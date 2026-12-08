@@ -1,6 +1,7 @@
 - type: job
   parent: AU14VAIMedicBase
   id: AU14VAIMedic
+  setPreference: false
   spawnMenuRoleName: VAIPO Medic
   playTimeTracker: AU14VAIMedic
   icon: "CMJobIconEmpty"
@@ -11,7 +12,7 @@
   - auadmin
   - Colonist
   - CMCargoTech
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicVAI
@@ -34,6 +35,7 @@
 - type: job
   parent: AU14VAIMedicBase
   id: AU14VAISPMedic
+  setPreference: false
   spawnMenuRoleName: VAISP Medic
   playTimeTracker: AU14VAISPMedic
   icon: "CMJobIconEmpty"
@@ -44,7 +46,7 @@
   - auadmin
   - Colonist
   - CMCargoTech
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicVAI

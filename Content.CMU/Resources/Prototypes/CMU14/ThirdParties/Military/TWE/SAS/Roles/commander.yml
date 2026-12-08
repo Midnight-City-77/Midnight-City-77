@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobSASCommander
+  setPreference: false
   roundSide: ThirdParty
   roundForce: CMUSAS
   roundRole: SASCommander
@@ -55,7 +56,7 @@
   supervisors: au14-job-name-civilianambassadortwe
   accessGroups:
   - ColonistAllAccessNoArmory
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: CMUBaseMobSpeciesSAS

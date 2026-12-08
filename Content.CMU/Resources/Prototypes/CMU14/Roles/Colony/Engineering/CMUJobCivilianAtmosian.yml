@@ -2,12 +2,13 @@
   parent: RMCJobRibbonBase
   displayWeight: 12
   id: CMUJobCivilianAtmosian
+  hidden: true
   name: cmu-colony-name-atmosian
   description: cmu-colony-description-atmosian
   roundSide: Civilian
   roundForce: COLONY
   roundRole: CivilianAtmosian
-  setPreference: true
+  setPreference: false
   startingGear: CMUGearCivilianAtmosian
   icon: "AU14JobIconColonyEngineer"
   supervisors: au14-job-supervisors-colonyadministrator

@@ -1,6 +1,8 @@
 - type: job
   parent: RMCSurvivorPMCBase
   id: RMCSurvivorSolarisPMCEngineer
+  setPreference: false
+  hidden: true
   name: rmc-job-name-pmc-engineer
   ranks:
     RMCRankWeYaCorporateTechnician: []

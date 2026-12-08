@@ -1,6 +1,7 @@
 - type: job
   parent: AU14FORECONSquadleaderBase
   id: AU14FORECONFirstReconSquadleader
+  setPreference: false
   roundSide: ThirdParty
   roundForce: FORECON
   roundRole: AU14FORECONFirstReconSquadleader

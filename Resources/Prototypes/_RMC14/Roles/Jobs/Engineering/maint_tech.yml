@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: CMMaintTech
+  hidden: true
   name: cm-job-name-maint-tech
   description: cm-job-description-maint-tech
   setPreference: false

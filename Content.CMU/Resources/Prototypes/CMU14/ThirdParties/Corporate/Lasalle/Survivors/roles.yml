@@ -4,6 +4,8 @@
 - type: job
   parent: CMUJobLasalleSurvivorBase
   id: CMUJobLasalleSurvColonist
+  setPreference: false
+  hidden: true
   roundRole: LasalleSurvColonist
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff
@@ -40,6 +42,8 @@
 - type: job
   parent: CMUJobLasalleSurvivorBase
   id: CMUJobLasalleSurvMedicalTechnician
+  setPreference: false
+  hidden: true
   roundRole: LasalleSurvMedicalTechnician
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff
@@ -72,6 +76,8 @@
 - type: job
   parent: CMUJobLasalleSurvivorBase
   id: CMUJobLasalleSurvXenoarchaeologist
+  setPreference: false
+  hidden: true
   roundRole: LasalleSurvXenoarchaeologist
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff
@@ -111,6 +117,8 @@
 - type: job
   parent: CMUJobLasalleSurvivorBase
   id: CMUJobLasalleSurvXenobiologist
+  setPreference: false
+  hidden: true
   roundRole: LasalleSurvXenobiologist
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff
@@ -150,6 +158,8 @@
 - type: job
   parent: CMUJobLasalleSurvivorBase
   id: CMUJobLasalleSurvXenofloraSpecialist
+  setPreference: false
+  hidden: true
   roundRole: LasalleSurvXenofloraSpecialist
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff
@@ -189,6 +199,8 @@
 - type: job
   parent: CMUJobLasalleSurvivorBase
   id: CMUJobLasalleSurvIndustrialTechnician
+  setPreference: false
+  hidden: true
   roundRole: LasalleSurvIndustrialTechnician
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff
@@ -221,6 +233,8 @@
 - type: job
   parent: CMUJobLasalleSurvivorBase
   id: CMUJobLasalleSurvLiaison
+  setPreference: false
+  hidden: true
   roundRole: LasalleSurvLiaison
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff
@@ -271,6 +285,8 @@
 - type: job
   parent: CMUJobLasalleSurvivorBase
   id: CMUJobLasalleSurvSecurity
+  setPreference: false
+  hidden: true
   roundRole: LasalleSurvSecurity
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff
@@ -307,6 +323,8 @@
 - type: job
   parent: CMUJobLasalleSurvivorBase
   id: CMUJobLasalleSurvSynthetic
+  setPreference: false
+  hidden: true
   roundRole: LasalleSurvSynthetic
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff

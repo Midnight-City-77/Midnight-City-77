@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: CMCorporateExecutiveSupervisorLegal
+  setPreference: false
   name: rmc-job-name-corp-exec-supervisor-legal
   description: rmc-ghost-role-information-corp-exec-description
   playTimeTracker: RMCJobCorporateLegalSupervisor
@@ -78,6 +79,7 @@
 - type: job
   parent: CMJobBase
   id: CMCorporateExecutiveSpecialistLegal
+  setPreference: false
   name: rmc-job-name-corp-exec-specialist-legal
   description: rmc-ghost-role-information-corp-exec-description
   playTimeTracker: RMCJobCorporateExecutiveSpecialist
@@ -157,6 +159,7 @@
 - type: job
   parent: CMJobBase
   id: CMCorporateExecutiveSupervisor
+  setPreference: false
   name: rmc-job-name-corp-exec-supervisor
   description: rmc-ghost-role-information-corp-exec-description
   playTimeTracker: RMCJobCorporateExecutiveSupervisor
@@ -228,6 +231,7 @@
 - type: job
   parent: CMJobBase
   id: CMCorporateAssistantManager
+  setPreference: false
   name: rmc-job-name-corp-exec-ass-man
   description: rmc-ghost-role-information-corp-exec-description
   playTimeTracker: RMCJobCorporateAssistantManager
@@ -309,6 +313,7 @@
 - type: job
   parent: CMJobBase
   id: CMCorporateDivisionManager
+  setPreference: false
   name: rmc-job-name-corp-exec-div-man
   description: rmc-ghost-role-information-corp-exec-description
   playTimeTracker: RMCJobCorporateDivisionManager
@@ -378,6 +383,7 @@
 - type: job
   parent: CMJobBase
   id: CMCorporateChiefExecutive
+  setPreference: false
   name: rmc-job-name-corp-exec-chief
   description: rmc-ghost-role-information-corp-exec-description
   playTimeTracker: RMCJobCorporateChiefExecutive
@@ -447,6 +453,7 @@
 - type: job
   parent: CMJobBase
   id: CMCorporateDeputyDirector
+  setPreference: false
   name: rmc-job-name-corp-dep-director
   description: rmc-ghost-role-information-corp-exec-description
   playTimeTracker: RMCJobCorporateDeputyDirector
@@ -531,6 +538,7 @@
 - type: job
   parent: CMJobBase
   id: CMCorporateDirector
+  setPreference: false
   name: rmc-job-name-corp-director
   description: rmc-ghost-role-information-corp-exec-description
   playTimeTracker: RMCJobCorporateDirector

@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUPPLineRifleman
+  setPreference: false
   chevrons:
     UPP_Gefreiter:
       entity: AU14ChevronUPPNIGefreiter
@@ -43,7 +44,7 @@
   supervisors: cmu-uppline-leader
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: CMUBaseMobSpeciesUPPLine

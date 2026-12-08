@@ -1,0 +1,393 @@
+# Midnight City: Militech
+# Tier: Major
+
+# Regional Operations Manager
+- type: job
+  parent: CMJobBase
+  id: MCMilitechRegionalOperationsManager
+  name: mc-job-name-militech-regional-operations-manager
+  description: mc-job-description-militech-regional-operations-manager
+  setPreference: true
+  playTimeTracker: MCJobMilitechRegionalOperationsManager
+  weight: 5
+  startingGear: MCGearMilitechRegionalOperationsManager
+  icon: "CMJobIconCommandingOfficer"
+  joinNotifyCrew: true
+  supervisors: cm-job-supervisors-mc-militech
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 1
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 2
+        RMCSkillIntel: 2
+        RMCSkillJtac: 3
+        RMCSkillLeadership: 3
+        RMCSkillMedical: 1
+        RMCSkillNavigations: 1
+        RMCSkillOverwatch: 2
+        RMCSkillPilot: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-militech-regional-operations-manager
+
+# Militech Lieutenant
+- type: job
+  parent: CMJobBase
+  id: MCMilitechLieutenant
+  name: mc-job-name-militech-lieutenant
+  description: mc-job-description-militech-lieutenant
+  setPreference: true
+  playTimeTracker: MCJobMilitechLieutenant
+  weight: 4
+  startingGear: MCGearMilitechLieutenant
+  icon: "CMJobIconExecutiveOfficer"
+  supervisors: cm-job-supervisors-mc-militech
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 1
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 2
+        RMCSkillJtac: 2
+        RMCSkillLeadership: 3
+        RMCSkillMedical: 1
+        RMCSkillOverwatch: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-militech-lieutenant
+
+# Militech Sergeant
+- type: job
+  parent: CMJobBase
+  id: MCMilitechSergeant
+  name: mc-job-name-militech-sergeant
+  description: mc-job-description-militech-sergeant
+  setPreference: true
+  playTimeTracker: MCJobMilitechSergeant
+  weight: 3
+  startingGear: MCGearMilitechSergeant
+  icon: "CMJobIconSquadLeader"
+  supervisors: cm-job-supervisors-mc-militech
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 2
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 2
+        RMCSkillFireman: 1
+        RMCSkillJtac: 1
+        RMCSkillLeadership: 2
+        RMCSkillMedical: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-militech-sergeant
+
+# Militech Soldier
+- type: job
+  parent: CMJobBase
+  id: MCMilitechSoldier
+  name: mc-job-name-militech-soldier
+  description: mc-job-description-militech-soldier
+  setPreference: true
+  playTimeTracker: MCJobMilitechSoldier
+  weight: 2
+  startingGear: MCGearMilitechSoldier
+  icon: "RMCJobIconRifleman"
+  supervisors: cm-job-supervisors-mc-militech
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 1
+        RMCSkillCqc: 1
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 2
+        RMCSkillFireman: 1
+        RMCSkillMedical: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-militech-soldier
+
+# Militech Medic
+- type: job
+  parent: CMJobBase
+  id: MCMilitechMedic
+  name: mc-job-name-militech-medic
+  description: mc-job-description-militech-medic
+  setPreference: true
+  playTimeTracker: MCJobMilitechMedic
+  weight: 3
+  startingGear: MCGearMilitechMedic
+  icon: "CMJobIconHospitalCorpsman"
+  supervisors: cm-job-supervisors-mc-militech
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 1
+        RMCSkillFireman: 2
+        RMCSkillMedical: 3
+        RMCSkillSurgery: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-militech-medic
+
+# Militech Representative
+- type: job
+  parent: CMJobBase
+  id: MCMilitechRepresentative
+  name: mc-job-name-militech-representative
+  description: mc-job-description-militech-representative
+  setPreference: true
+  playTimeTracker: MCJobMilitechRepresentative
+  weight: 3
+  startingGear: MCGearMilitechRepresentative
+  icon: "CMJobIconLiaison"
+  joinNotifyCrew: true
+  supervisors: cm-job-supervisors-mc-militech
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillEndurance: 1
+        RMCSkillFirearms: 1
+        RMCSkillIntel: 2
+        RMCSkillLeadership: 2
+        RMCSkillMedical: 1
+        RMCSkillPolice: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-militech-representative
+
+# Militech Combat Warden
+- type: job
+  parent: CMJobBase
+  id: MCMilitechCombatWarden
+  name: mc-job-name-militech-combat-warden
+  description: mc-job-description-militech-combat-warden
+  setPreference: true
+  playTimeTracker: MCJobMilitechCombatWarden
+  weight: 2
+  startingGear: MCGearMilitechCombatWarden
+  icon: "CMJobIconWeaponsSpecialist"
+  supervisors: cm-job-supervisors-mc-militech
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 2
+        RMCSkillCqc: 2
+        RMCSkillEndurance: 3
+        RMCSkillFirearms: 3
+        RMCSkillFireman: 2
+        RMCSkillLeadership: 1
+        RMCSkillMedical: 1
+        RMCSkillMeleeWeapons: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-militech-combat-warden
+
+# Militech Technical Engineer
+- type: job
+  parent: CMJobBase
+  id: MCMilitechTechnicalEngineer
+  name: mc-job-name-militech-technical-engineer
+  description: mc-job-description-militech-technical-engineer
+  setPreference: true
+  playTimeTracker: MCJobMilitechTechnicalEngineer
+  weight: 2
+  startingGear: MCGearMilitechTechnicalEngineer
+  icon: "CMJobIconCombatTech"
+  supervisors: cm-job-supervisors-mc-militech
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 3
+        RMCSkillEndurance: 1
+        RMCSkillEngineer: 3
+        RMCSkillFirearms: 1
+        RMCSkillPowerLoader: 2
+        RMCSkillVehicles: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-militech-technical-engineer
+
+# Militech Medical Engineer
+- type: job
+  parent: CMJobBase
+  id: MCMilitechMedicalEngineer
+  name: mc-job-name-militech-medical-engineer
+  description: mc-job-description-militech-medical-engineer
+  setPreference: true
+  playTimeTracker: MCJobMilitechMedicalEngineer
+  weight: 2
+  startingGear: MCGearMilitechMedicalEngineer
+  icon: "CMJobIconFieldDoctor"
+  supervisors: cm-job-supervisors-mc-militech
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillEndurance: 1
+        RMCSkillEngineer: 2
+        RMCSkillFirearms: 1
+        RMCSkillMedical: 2
+        RMCSkillResearch: 2
+        RMCSkillSurgery: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-militech-medical-engineer
+
+- type: startingGear
+  id: MCGearMilitechRegionalOperationsManager
+  equipment:
+    jumpsuit: CMJumpsuitLiaisonCharcoal
+    outerClothing: CMArmorM4PMCCorporate
+    head: RMCArmorHelmetPMCDark
+    gloves: CMHandsBlackMarine
+    shoes: CMBootsBlack
+    ears: CMHeadsetSeniorCommand
+    id: CMIDCardPMCExecutive
+    pocket1: RMCPouchGeneralLarge
+
+- type: startingGear
+  id: MCGearMilitechLieutenant
+  equipment:
+    jumpsuit: CMJumpsuitMarineFormal
+    outerClothing: CMArmorM4PMCLight
+    head: RMCArmorHelmetPMCBlack
+    gloves: CMHandsBlackMarine
+    shoes: CMBootsBlack
+    ears: CMHeadsetSeniorCommand
+    id: CMIDCardPMC
+    pocket1: RMCPouchGeneralLarge
+
+- type: startingGear
+  id: MCGearMilitechSergeant
+  equipment:
+    jumpsuit: CMJumpsuitMarineFormal
+    outerClothing: CMArmorM4PMCLight
+    head: RMCArmorHelmetPMCTactical
+    gloves: CMHandsBlackMarine
+    shoes: CMBootsBlack
+    ears: CMHeadset
+    id: CMIDCardPMC
+    pocket1: RMCPouchGeneralLarge
+
+- type: startingGear
+  id: MCGearMilitechSoldier
+  equipment:
+    jumpsuit: CMJumpsuitMarineFormal
+    outerClothing: CMArmorM4PMCLight
+    head: RMCArmorHelmetPMCTactical
+    gloves: CMHandsBlackMarine
+    shoes: CMBootsBlack
+    ears: CMHeadset
+    id: CMIDCardPMC
+    pocket1: RMCPouchGeneralLarge
+
+- type: startingGear
+  id: MCGearMilitechMedic
+  equipment:
+    jumpsuit: CMJumpsuitMarineMedic
+    outerClothing: CMArmorM4PMCLight
+    head: CMArmorHelmetM10Medic
+    gloves: CMHandsLatex
+    shoes: CMBootsBlack
+    ears: CMHeadsetMedical
+    id: CMIDCardDoctor
+
+- type: startingGear
+  id: MCGearMilitechRepresentative
+  equipment:
+    jumpsuit: CMJumpsuitLiaisonCorporateFormal
+    gloves: CMHandsCaptain
+    shoes: CMBootsBlack
+    ears: CMHeadsetSeniorCommand
+    id: CMIDCardLiaison
+
+- type: startingGear
+  id: MCGearMilitechCombatWarden
+  equipment:
+    jumpsuit: CMJumpsuitMarineFormal
+    outerClothing: CMArmorM3Medium
+    head: RMCArmorHelmetPMCBlack
+    gloves: CMHandsBlackMarine
+    shoes: CMBootsBlack
+    ears: CMHeadset
+    id: CMIDCardPMC
+    pocket1: RMCPouchGeneralLarge
+    pocket2: RMCPouchGeneralLarge
+
+- type: startingGear
+  id: MCGearMilitechTechnicalEngineer
+  equipment:
+    jumpsuit: CMJumpsuitMarineEngineer
+    outerClothing: CMArmorM4PMCLight
+    head: CMArmorHelmetM10Tech
+    gloves: CMHandsInsulated
+    shoes: CMBootsBlack
+    ears: CMHeadsetEngineer
+    id: CMIDCardPMC
+
+- type: startingGear
+  id: MCGearMilitechMedicalEngineer
+  equipment:
+    jumpsuit: CMJumpsuitMarineMedic
+    outerClothing: CMArmorM4PMCLight
+    head: CMArmorHelmetM10Medic
+    gloves: CMHandsLatex
+    shoes: CMBootsBlack
+    ears: CMHeadsetMedical
+    id: CMIDCardDoctor
+
+- type: playTimeTracker
+  id: MCJobMilitechRegionalOperationsManager
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMilitechLieutenant
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMilitechSergeant
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMilitechSoldier
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMilitechMedic
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMilitechRepresentative
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMilitechCombatWarden
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMilitechTechnicalEngineer
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMilitechMedicalEngineer
+  isHumanoid: true

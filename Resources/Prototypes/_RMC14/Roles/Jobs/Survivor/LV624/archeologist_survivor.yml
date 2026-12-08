@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorScientist
   id: CMSurvivorLV624Archeologist
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-lv624-archeologist
   description: cm-job-description-survivor
   startingGear: RMCGearSurvivorLV624Archeologist

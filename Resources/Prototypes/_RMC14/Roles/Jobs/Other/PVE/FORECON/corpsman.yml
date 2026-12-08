@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: RMCFORECONPVECorpsman
+  setPreference: false
   name: rmc-job-name-pve-forecon-corpsman
   description: cm-job-description-corpsman
   playTimeTracker: CMJobFORECONPVECorpsman

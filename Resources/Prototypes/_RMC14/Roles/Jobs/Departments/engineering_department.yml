@@ -4,10 +4,7 @@
   name: department-CMEngineering
   description: cm-department-Engineering-description
   color: "#A66300"
-  roles:
-  - CMChiefEngineer
-  - CMOrdnanceTech
-  - CMMaintTech
+  roles: []
   departmentRadio: MarineEngineer
   headOfDepartment: CMChiefEngineer
   hidden: true

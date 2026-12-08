@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: RMCCLFSpecialist
+  setPreference: false
   name: rmc-clf-specialist
   description: rmc-ghost-role-information-clf-description
   playTimeTracker: RMCJobCLFSpecialist

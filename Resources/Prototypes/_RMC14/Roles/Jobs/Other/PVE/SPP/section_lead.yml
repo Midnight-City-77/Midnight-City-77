@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: RMCSPPSectionLeadPVE
+  setPreference: false
   name: rmc-job-name-spp-sectionsergeant
   description: rmc-ghost-role-information-spp-pve-description
   playTimeTracker: RMCJobSPPSectionLeadPVE

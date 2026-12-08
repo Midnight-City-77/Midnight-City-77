@@ -222,11 +222,15 @@
 - type: job
   parent: CMUJobBosenmoriColonist
   id: CMUJobBosenmoriHunter
+  setPreference: false
+  hidden: true
   startingGear: CMUGearBosenmoriHunter
 
 - type: job
   parent: CMUJobBosenmoriColonist
   id: CMUJobBosenmoriHoldout
+  setPreference: false
+  hidden: true
   startingGear: CMUGearBosenmoriHoldout
   roundComponents:
   - type: Skills
@@ -246,6 +250,8 @@
 - type: job
   parent: CMUJobBosenmoriColonist
   id: CMUJobBosenmoriSurgeon
+  setPreference: false
+  hidden: true
   name: cmu-job-name-bosenmori-surgeon
   startingGear: CMUGearBosenmoriSurgeon
   roundComponents:
@@ -268,6 +274,8 @@
 - type: job
   parent: CMUJobBosenmoriColonist
   id: CMUJobBosenmoriEngineer
+  setPreference: false
+  hidden: true
   name: cmu-job-name-bosenmori-engineer
   startingGear: CMUGearBosenmoriEngineer
   roundComponents:
@@ -290,6 +298,8 @@
 - type: job
   parent: CMUJobBosenmoriEngineer
   id: CMUJobBosenmoriAtmosEngineer
+  setPreference: false
+  hidden: true
   startingGear: CMUGearBosenmoriAtmosEngineer
   roundComponents:
   - type: Skills
@@ -311,6 +321,8 @@
 - type: job
   parent: CMUJobBosenmoriColonist
   id: CMUJobBosenmoriNSPAConstable
+  setPreference: false
+  hidden: true
   name: cmu-job-name-bosenmori-nspa
   startingGear: CMUGearBosenmoriNSPAConstable
   roundComponents:

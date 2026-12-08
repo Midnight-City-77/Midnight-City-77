@@ -2,6 +2,7 @@
   parent: CMJobBase
   displayWeight: 14
   id: AU14JobCivilianPaPOfficer
+  hidden: true
   roundSide: Civilian
   roundForce: PAP
   roundRole: CivilianPaPOfficer

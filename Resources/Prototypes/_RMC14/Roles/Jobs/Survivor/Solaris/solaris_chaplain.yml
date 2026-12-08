@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMSurvivorPriest
   id: CMSurvivorSolarisChaplain
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-solaris-chaplain
   description: cm-job-description-survivor
   startingGear: RMCGearSurvivorSolarisChaplain

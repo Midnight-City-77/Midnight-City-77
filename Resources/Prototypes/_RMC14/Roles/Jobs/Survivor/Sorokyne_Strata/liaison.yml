@@ -1,6 +1,8 @@
 - type: job
   parent: [ RMCJobRibbonBase, CMSurvivorCorporate ] # Halcyon CL shouldn't spawn with WY badges
   id: CMJobSurvivorHalcyonDynamicsLiaison
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-halcyon-dynamics-liaison
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorCorporate

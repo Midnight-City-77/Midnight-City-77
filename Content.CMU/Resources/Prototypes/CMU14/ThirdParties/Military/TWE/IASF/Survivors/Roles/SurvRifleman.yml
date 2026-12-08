@@ -1,6 +1,7 @@
 - type: job
   parent: AU14IASFRiflemanBase
   id: AU14IASFSurvRifleman
+  setPreference: false
   startingGear: AU14RMCGearIASFRifle
   spawnMenuRoleName: IASF Survivor
   playTimeTracker: AU14IASFRifleman
@@ -13,6 +14,7 @@
 - type: job
   parent: AU14IASFRiflemanBase
   id: AU14IASFSurvRiflemanAmmo
+  setPreference: false
   startingGear: AU14RMCGearIASFAmmobackpack
   spawnMenuRoleName: IASF Survivor
   playTimeTracker: AU14IASFRifleman

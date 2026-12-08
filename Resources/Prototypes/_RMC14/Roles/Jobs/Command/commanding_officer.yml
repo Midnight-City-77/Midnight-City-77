@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: CMCommandingOfficer
+  hidden: true
   name: cm-job-name-commanding-officer
   description: cm-job-description-commanding-officer
   setPreference: false

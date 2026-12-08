@@ -150,8 +150,8 @@
 - type: job
   parent: AU14JobSquadRiflemanBase
   id: AU14JobGOVFORSquadRifleman
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: roleLoadout
@@ -171,6 +171,8 @@
 - type: job
   parent: AU14JobSquadRiflemanBase
   id: AU14JobOPFORSquadRifleman
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORRifleman"
@@ -211,6 +213,8 @@
 - type: job
   parent: AU14JobSquadRiflemanBase
   id: AU14JobGOVFORSquadRiflemanCMBCIU
+  setPreference: false
+  hidden: true
   roundForce: CMBCIU
   name: Tactical Officer
   ranks:
@@ -228,6 +232,8 @@
 - type: job
   parent: AU14JobSquadRiflemanBase
   id: AU14JobGOVFORSquadRiflemanRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   name: au14-job-name-govforsquadriflemanRMC
   spawnMenuRoleName: Rifleman (TWE RMC)
@@ -247,6 +253,8 @@
 - type: job
   parent: AU14JobSquadRiflemanBase
   id: AU14JobGOVFORSquadRiflemanUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   name: Rifleman
   spawnMenuRoleName: Rifleman (UPP)
@@ -260,6 +268,8 @@
 - type: job
   parent: AU14JobSquadRiflemanBase
   id: AU14JobGOVFORSquadRiflemanWYPMC
+  setPreference: false
+  hidden: true
   roundForce: WYPMC
   name: au14-job-name-wypmc-contractor
   spawnMenuRoleName: Rifleman (WYPMC)

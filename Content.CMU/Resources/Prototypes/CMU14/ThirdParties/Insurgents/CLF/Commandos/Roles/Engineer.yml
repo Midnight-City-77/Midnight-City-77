@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobCLFCommandoEngineer
+  setPreference: false
   roundSide: ThirdParty
   roundForce: CLF
   roundRole: CLFEngineer
@@ -45,7 +46,7 @@
   accessGroups:
   - Colonist
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicCLF

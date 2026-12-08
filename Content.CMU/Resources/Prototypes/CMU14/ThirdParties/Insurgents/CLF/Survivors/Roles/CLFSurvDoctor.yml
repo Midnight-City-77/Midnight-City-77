@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobCLFSurvSurgeon
+  setPreference: false
   roundSide: ThirdParty
   roundForce: CLF
   roundRole: CLFSurvSurgeon
@@ -44,7 +45,7 @@
     RMCRankCivilian: []
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicCLF

@@ -3,6 +3,7 @@
 - type: job
   parent: AU14IASFTeamLeadBase
   id: CMUIASFReinforcementTeamLead
+  setPreference: false
   startingGear: CMUGearIASFReinforcementTeamLead
   spawnMenuRoleName: IASF Team Leader (Reinforcements)
   playTimeTracker: AU14IASFTeamLead
@@ -34,6 +35,7 @@
 - type: job
   parent: AU14IASFRiflemanBase
   id: CMUIASFReinforcementRifleman
+  setPreference: false
   startingGear: CMUGearIASFReinforcementRifleman
   spawnMenuRoleName: IASF Rifleman (Reinforcements)
   playTimeTracker: AU14IASFRifleman
@@ -65,6 +67,7 @@
 - type: job
   parent: AU14IASFRiflemanBase
   id: CMUIASFReinforcementRiflemanAmmo
+  setPreference: false
   startingGear: CMUGearIASFReinforcementAmmo
   spawnMenuRoleName: IASF Ammocarrier (Reinforcements)
   playTimeTracker: AU14IASFRifleman
@@ -96,6 +99,7 @@
 - type: job
   parent: AU14IASFMedicalTechnicianBase
   id: CMUIASFReinforcementMedicalTechnician
+  setPreference: false
   startingGear: CMUGearIASFReinforcementMedic
   spawnMenuRoleName: IASF Medical Technician (Reinforcements)
   playTimeTracker: AU14IASFCombatMedicalTechnician
@@ -127,6 +131,7 @@
 - type: job
   parent: AU14IASFCombatEngineerBase
   id: CMUIASFReinforcementCombatEngineer
+  setPreference: false
   startingGear: CMUGearIASFReinforcementEngineer
   spawnMenuRoleName: IASF Combat Engineer (Reinforcements)
   playTimeTracker: AU14IASFCombatEngineer

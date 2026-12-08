@@ -2,12 +2,13 @@
   parent: RMCJobRibbonBase
   displayWeight: 14
   id: CMUJobColonyRiotControlOfficer
+  hidden: true
   name: cmu-colony-name-riot-control-officer
   description: cmu-colony-description-riot-control-officer
   roundSide: Civilian
   roundForce: COLONY
   roundRole: ColonyRiotControlOfficer
-  setPreference: true
+  setPreference: false
   startingGear: CMUGearColonyRiotControlOfficer
   icon: RMCJobIconBureauDeputy
   supervisors: cmu-colony-supervisors-colonist

@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14LACNCommandoSpotter
+  setPreference: false
   roundSide: ThirdParty
   roundForce: LACN
   roundRole: AU14LACNCommandoSpotter

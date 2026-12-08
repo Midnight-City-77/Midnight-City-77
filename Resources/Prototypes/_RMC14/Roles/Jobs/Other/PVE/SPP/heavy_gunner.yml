@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: RMCSPPHeavyGunnerPVE
+  setPreference: false
   name: rmc-job-name-spp-gunner
   description: rmc-ghost-role-information-spp-pve-description
   playTimeTracker: RMCJobSPPHeavyGunnerPVE

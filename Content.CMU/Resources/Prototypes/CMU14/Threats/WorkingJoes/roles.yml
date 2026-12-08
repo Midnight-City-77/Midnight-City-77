@@ -4,6 +4,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: CMUJobHijackedJoe
+  hidden: true
   name: au14-job-name-workingjoe
   description: au14-job-description-workingjoe
   playTimeTracker: CMUJobHijackedJoe

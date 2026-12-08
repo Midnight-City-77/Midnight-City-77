@@ -1,6 +1,7 @@
 - type: job
   parent: AU14JobFORECONSniperBase
   id: AU14FORECONKillTeamSniper
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

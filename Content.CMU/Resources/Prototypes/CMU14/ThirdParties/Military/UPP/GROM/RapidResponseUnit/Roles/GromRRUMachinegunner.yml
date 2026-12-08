@@ -1,6 +1,8 @@
 - type: job
   parent: AU14UPPGROMMachinegunner
   id: AU14UPPGROMRRUMachinegunner
+  setPreference: false
+  hidden: true
   description: au14-uppgrom-rru-description
   spawnMenuRoleName: UPP GROM Machinegunner (Rapid Response Unit)
   startingGear: AU14GearUPPGROMRRUMachinegunner

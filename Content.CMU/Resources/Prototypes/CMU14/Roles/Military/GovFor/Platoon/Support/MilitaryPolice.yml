@@ -123,8 +123,8 @@
 - type: job
   parent: AU14JobMilitaryPoliceBase
   id: AU14JobGOVFORMilitaryPoliceMan
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: roleLoadout
@@ -144,6 +144,8 @@
 - type: job
   parent: AU14JobMilitaryPoliceBase
   id: AU14JobOPFORMilitaryPoliceMan
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORMP"

@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: RMCSPPRifleman
+  setPreference: false
   name: rmc-job-name-spp-rifleman
   description: rmc-job-description-spp-soldier
   playTimeTracker: CMJobSPPRifleman

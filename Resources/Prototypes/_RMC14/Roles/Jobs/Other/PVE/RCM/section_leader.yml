@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMRoyalMarinesSectionLeaderPVE
+  setPreference: false
   name: rmc-job-name-rcm-pve-section-leader
   description: rmc-ghost-role-information-rcm-description
   playTimeTracker: RMCJobRoyalSectionLeaderPVE

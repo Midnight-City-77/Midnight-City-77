@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCLFMachineGunner
+  hidden: true
   roundSide: ThirdParty
   roundForce: CLF
   roundRole: CLFMachineGunner
@@ -35,7 +36,7 @@
 
   name: au14-job-name-clfmachinegunner
   description: au14-job-description-clfmachinegunner
-  setPreference: true
+  setPreference: false
   ignoreAllegiance: true
   playTimeTracker: AU14JobCLFMachineGunner
   requirements:

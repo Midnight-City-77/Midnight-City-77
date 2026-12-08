@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMRoyalMarinesCaptain
+  setPreference: false
   name: rmc-job-name-rcm-captain
   description: rmc-ghost-role-information-rcm-description
   playTimeTracker: RMCJobRoyalCaptain

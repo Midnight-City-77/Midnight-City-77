@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: CMDropshipCrewChief
+  hidden: true
   name: cm-job-name-dcc
   description: cm-job-description-dcc
   setPreference: false

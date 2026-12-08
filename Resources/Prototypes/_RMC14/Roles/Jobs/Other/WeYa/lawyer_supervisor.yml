@@ -2,6 +2,8 @@
 - type: job
   parent: CMJobBase
   id: RMCWeYaLawyerSupervisor
+  setPreference: false
+  hidden: true
   name: rmc-job-title-corporate-executive-supervisor
   description: rmc-ghost-role-information-corporate-executive-supervisor-description
   playTimeTracker: RMCJobWeYaLawyerSupervisor

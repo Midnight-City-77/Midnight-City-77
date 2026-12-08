@@ -1,6 +1,8 @@
 - type: job
   parent: RMCSurvivorForeconSynth
   id: RMCSyntheticColonyHybrisaTSEPA
+  setPreference: false
+  hidden: true
   startingGear: RMCGearSyntheticColonistHybrisaTSEPA
   # cmu edit start: TSEPA renamed to NSPA
   spawnMenuRoleName: NSPA Support Synth (Hybrisa Survivor)

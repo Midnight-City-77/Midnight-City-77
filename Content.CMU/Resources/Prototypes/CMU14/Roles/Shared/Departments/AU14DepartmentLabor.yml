@@ -4,9 +4,7 @@
   name: au14-department-colony-labor
   description: au14-department-colony-labor-description
   color: "#e3ce94"
-  roles:
-    - AU14JobCivilianForeman
-    - AU14JobCivilianColonist
+  roles: []
 
   departmentRadio: null
   headOfDepartment: AU14JobCivilianForeman

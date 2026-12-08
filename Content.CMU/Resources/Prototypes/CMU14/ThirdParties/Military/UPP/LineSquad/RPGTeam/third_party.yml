@@ -4,6 +4,7 @@
 - type: job
   parent: CMUJobUPPLineCommando
   id: CMUJobUPPLineRPGGunner
+  setPreference: false
   name: cmu-job-title-uppline-rpg-gunner
   description: cmu-uppline-description-rpg
   startingGear: CMUGearUPPLineRPGGunner
@@ -37,6 +38,7 @@
 - type: job
   parent: CMUJobUPPLineCommando
   id: CMUJobUPPLineRPGLoader
+  setPreference: false
   name: cmu-job-title-uppline-rpg-loader
   description: cmu-uppline-description-rpg
   startingGear: CMUGearUPPLineRPGLoader

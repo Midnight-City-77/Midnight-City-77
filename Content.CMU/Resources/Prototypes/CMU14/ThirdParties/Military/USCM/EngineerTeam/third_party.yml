@@ -41,6 +41,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUSCMEngineerTeamLeader
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -106,6 +107,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUSCMCombatEngineer
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

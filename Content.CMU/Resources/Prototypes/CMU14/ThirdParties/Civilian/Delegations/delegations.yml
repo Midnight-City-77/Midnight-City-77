@@ -6,6 +6,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobEmbassyAide
+  setPreference: false
   roundSide: ThirdParty
   roundForce: MISC
   roundRole: EmbassyAide
@@ -29,7 +30,7 @@
   supervisors: au14-job-supervisors-loner
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobEmbassyAide
@@ -38,6 +39,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobEmbassyPressSecretary
+  setPreference: false
   roundSide: ThirdParty
   roundForce: MISC
   roundRole: EmbassyPressSecretary
@@ -64,7 +66,7 @@
   supervisors: au14-job-supervisors-loner
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobEmbassyPressSecretary
@@ -220,6 +222,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobTradeEnvoy
+  setPreference: false
   roundSide: ThirdParty
   roundForce: MISC
   roundRole: TradeEnvoy
@@ -243,7 +246,7 @@
   supervisors: au14-job-supervisors-loner
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobTradeEnvoy
@@ -252,6 +255,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobTradeClerk
+  setPreference: false
   roundSide: ThirdParty
   roundForce: MISC
   roundRole: TradeClerk
@@ -275,7 +279,7 @@
   supervisors: au14-job-supervisors-loner
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobTradeClerk
@@ -437,6 +441,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUnionOrganiser
+  setPreference: false
   roundSide: ThirdParty
   roundForce: MISC
   roundRole: UnionOrganiser
@@ -460,7 +465,7 @@
   supervisors: au14-job-supervisors-loner
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobUnionOrganiser
@@ -469,6 +474,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUnionSteward
+  setPreference: false
   roundSide: ThirdParty
   roundForce: MISC
   roundRole: UnionSteward
@@ -492,7 +498,7 @@
   supervisors: au14-job-supervisors-loner
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobUnionSteward
@@ -644,6 +650,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobLeadArchaeologist
+  setPreference: false
   roundSide: ThirdParty
   roundForce: MISC
   roundRole: LeadArchaeologist
@@ -667,7 +674,7 @@
   supervisors: au14-job-supervisors-loner
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobLeadArchaeologist
@@ -676,6 +683,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobFieldArchaeologist
+  setPreference: false
   roundSide: ThirdParty
   roundForce: MISC
   roundRole: FieldArchaeologist
@@ -699,7 +707,7 @@
   supervisors: au14-job-supervisors-loner
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobFieldArchaeologist
@@ -860,6 +868,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobFEMACoordinator
+  setPreference: false
   roundSide: ThirdParty
   roundForce: MISC
   roundRole: FEMACoordinator
@@ -883,7 +892,7 @@
   supervisors: au14-job-supervisors-loner
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobFEMACoordinator
@@ -892,6 +901,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobFEMAReliefWorker
+  setPreference: false
   roundSide: ThirdParty
   roundForce: MISC
   roundRole: FEMAReliefWorker
@@ -915,7 +925,7 @@
   supervisors: au14-job-supervisors-loner
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobFEMAReliefWorker
@@ -924,6 +934,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobFEMAEmt
+  setPreference: false
   roundSide: ThirdParty
   roundForce: MISC
   roundRole: FEMAEmt
@@ -947,7 +958,7 @@
   supervisors: au14-job-supervisors-loner
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobFEMAEmt

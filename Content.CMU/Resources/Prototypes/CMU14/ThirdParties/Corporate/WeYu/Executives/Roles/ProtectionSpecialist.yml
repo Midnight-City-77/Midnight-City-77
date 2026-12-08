@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWeYuProtectionSpecialist
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: WeYuProtectionSpecialist
@@ -41,7 +42,7 @@
   supervisors: cmu-weyuexec-supervisors-protection
   accessGroups:
   - CMUWYSecurity
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

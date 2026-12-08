@@ -436,6 +436,12 @@
                                 <BoxContainer Name="DistressGovernmentJobList" Orientation="Vertical" />
                             </ScrollContainer>
                         </BoxContainer>
+                        <!-- CMU14: MC77 factions queue here for the Distress Signal planet station. -->
+                        <BoxContainer Orientation="Vertical">
+                            <ScrollContainer VerticalExpand="True">
+                                <BoxContainer Name="DistressCivilianJobList" Orientation="Vertical" />
+                            </ScrollContainer>
+                        </BoxContainer>
                         <BoxContainer Orientation="Horizontal" VerticalExpand="True" SeparationOverride="6">
                             <PanelContainer StyleClasses="CrtInsetPanel" MinWidth="330" Margin="3 3 0 3">
                                 <ScrollContainer VerticalExpand="True">

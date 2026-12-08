@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorSecurity
   id: CMSurvivorILRCPeacekeeper
+  setPreference: false
+  hidden: true
   name: cm-job-name-survivor-un-peacekeeper
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorSecurity

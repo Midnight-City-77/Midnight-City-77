@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivor
   id: CMJobSurvivorSoroMiner
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-soro-miner
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivor

@@ -1,6 +1,7 @@
 - type: job
   parent: AU14VAITeamLeaderBase
   id: AU14VAITeamLeader
+  setPreference: false
   spawnMenuRoleName: VAIPO Team Leader
   playTimeTracker: AU14VAITeamLeader
   icon: "CMJobIconEmpty"
@@ -11,7 +12,7 @@
   - auadmin
   - Colonist
   - CMCargoTech
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicVAI

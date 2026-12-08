@@ -139,8 +139,8 @@
 - type: job
   parent: AU14JobSquadSergeantBase # parent does the heavy lifting
   id: AU14JobGOVFORSquadSergeant # Default Squad Leader
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
   special:
   - !type:AddComponentSpecial
@@ -166,6 +166,8 @@
 - type: job
   parent: AU14JobSquadSergeantBase
   id: AU14JobOPFORSquadSergeant
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORSquadSgt"
@@ -205,6 +207,8 @@
 - type: job
   parent: AU14JobSquadSergeantBase
   id: AU14JobGOVFORSquadSergeantCMBCIU
+  setPreference: false
+  hidden: true
   roundForce: CMBCIU
   name: cmu-job-name-team-leader 
   spawnMenuRoleName: Squad Leader (CMBCIU)
@@ -215,6 +219,8 @@
 - type: job
   parent: AU14JobSquadSergeantBase
   id: AU14JobGOVFORSquadSergeantRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   name: au14-job-name-govforsquadsergeantRMC
   spawnMenuRoleName: Squad Leader (TWE RMC)
@@ -223,6 +229,8 @@
 - type: job
   parent: AU14JobSquadSergeantBase
   id: AU14JobGOVFORSquadSergeantUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   requirements:
   - !type:TotalDepartmentsTimeRequirement
@@ -239,6 +247,8 @@
 - type: job
   parent: AU14JobSquadSergeantBase
   id: AU14JobGOVFORSquadSergeantWYPMC
+  setPreference: false
+  hidden: true
   roundForce: WYPMC
   requirements:
   - !type:TotalDepartmentsTimeRequirement

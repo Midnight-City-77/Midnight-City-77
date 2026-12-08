@@ -4,9 +4,7 @@
   name: department-CMRequisitions
   description: cm-department-Requisitions-description
   color: "#5F4519"
-  roles:
-  - CMQuartermaster
-  - CMCargoTech
+  roles: []
   departmentRadio: MarineRequisition
   headOfDepartment: CMQuartermaster
   hidden: true

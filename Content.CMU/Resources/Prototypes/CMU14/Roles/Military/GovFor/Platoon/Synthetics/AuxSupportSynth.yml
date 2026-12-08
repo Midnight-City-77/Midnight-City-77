@@ -163,8 +163,8 @@
 - type: job
   parent: AU14JobAuxSupportSynthBase
   id: AU14JobGOVFORAuxSupportSynth
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: roleLoadout
@@ -192,6 +192,8 @@
 - type: job
   parent: AU14JobAuxSupportSynthBase
   id: AU14JobOPFORAuxSupportSynth
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORSynth"
@@ -245,6 +247,8 @@
 - type: job
   parent: AU14JobAuxSupportSynthBase
   id: AU14JobGOVFORAuxSupportSynthRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   name: au14-job-name-govforauxsupportsynthRMC
   spawnMenuRoleName: Support Synth (TWE RMC)
@@ -283,6 +287,8 @@
 - type: job
   parent: AU14JobAuxSupportSynthBase
   id: AU14JobGOVFORAuxSupportSynthUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   spawnMenuRoleName: Support Synth (UPP)
   requirements:

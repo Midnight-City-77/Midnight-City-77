@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobCLFSpecialist
+  setPreference: false
   roundSide: ThirdParty
   roundForce: CLF
   roundRole: CLFSpecialist
@@ -43,7 +44,7 @@
   accessGroups:
   - Colonist
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicCLF

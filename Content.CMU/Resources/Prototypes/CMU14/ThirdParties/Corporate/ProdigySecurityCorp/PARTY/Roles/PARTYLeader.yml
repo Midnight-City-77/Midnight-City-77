@@ -1,6 +1,8 @@
 - type: job
   parent: AU14JobPARTYPartyContractorBase
   id: AU14JobProdigyPartyLeader #m41a/2
+  setPreference: false
+  hidden: true
   chevrons:
     AU14RankPrDEnforcerLead:
       entity: AU14ChevronPrDEnforcerLead

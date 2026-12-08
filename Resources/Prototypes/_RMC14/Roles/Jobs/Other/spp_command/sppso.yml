@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: RMCSPPSO
+  setPreference: false
   name: rmc-job-name-spp-so
   description: rmc-job-description-spp-so
   playTimeTracker: CMJobSPPSO

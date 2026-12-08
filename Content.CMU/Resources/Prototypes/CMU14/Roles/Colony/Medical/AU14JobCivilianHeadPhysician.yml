@@ -2,6 +2,7 @@
   parent: RMCJobRibbonBase
   displayWeight: 18
   id: AU14JobCivilianHeadPhysician
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: CivilianHeadPhysician
@@ -28,7 +29,7 @@
 
   name: au14-job-name-civilianheadphysician
   description: au14-job-description-civilianheadphysician
-  setPreference: true
+  setPreference: false
   canBeAntag: false
   playTimeTracker: AU14JobCivilianHeadPhysician
   requirements:

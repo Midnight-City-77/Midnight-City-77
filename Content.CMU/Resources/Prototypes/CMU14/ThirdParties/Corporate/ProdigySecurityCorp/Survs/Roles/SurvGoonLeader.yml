@@ -1,6 +1,7 @@
 - type: job
   parent: CMU14JobCivilianProdigyGuardBase
   id: CMU14JobCivilianProdigyGuardLeaderSurv
+  hidden: true
   chevrons:
     AU14RankPrDEnforcerLead:
       entity: AU14ChevronPrDEnforcerLead
@@ -44,7 +45,7 @@
 
   name: cmu-job-name-team-leader 
   description: au14-job-description-wyguard
-  setPreference: true
+  setPreference: false
   ranks:
     AU14RankPrDEnforcerLead: []
   startingGear: AU14GearCivilianProdigyGuardLeaderSurv

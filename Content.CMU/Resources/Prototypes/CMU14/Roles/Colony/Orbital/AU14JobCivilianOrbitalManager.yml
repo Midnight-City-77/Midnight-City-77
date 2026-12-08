@@ -2,6 +2,7 @@
   parent: RMCJobRibbonBase
   displayWeight: 18
   id: AU14JobCivilianOrbitalManager
+  hidden: true
   roundSide: Civilian
   roundForce: ORBITAL
   roundRole: CivilianOrbitalManager
@@ -29,7 +30,7 @@
 
   name: au14-job-name-civilianorbitalmanager
   description: au14-job-description-civilianorbitalmanager
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianOrbitalManager
   requirements:
   - !type:OverallPlaytimeRequirement

@@ -6,6 +6,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCLFSapper
+  hidden: true
   roundSide: ThirdParty
   roundForce: CLF
   roundRole: CLFGuerilla
@@ -45,7 +46,7 @@
 
   name: au14-job-name-clfsapper
   description: au14-job-description-clfsapper
-  setPreference: true
+  setPreference: false
   ignoreAllegiance: true
   playTimeTracker: AU14JobCLFSapper
   requirements:

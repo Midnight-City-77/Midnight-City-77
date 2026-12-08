@@ -1,5 +1,7 @@
 - type: job
   id: Captain
+  setPreference: false
+  hidden: true
   name: job-name-captain
   description: job-description-captain
   playTimeTracker: JobCaptain

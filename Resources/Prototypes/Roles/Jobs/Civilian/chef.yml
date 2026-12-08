@@ -1,5 +1,7 @@
 - type: job
   id: Chef
+  setPreference: false
+  hidden: true
   name: job-name-chef
   description: job-description-chef
   playTimeTracker: JobChef

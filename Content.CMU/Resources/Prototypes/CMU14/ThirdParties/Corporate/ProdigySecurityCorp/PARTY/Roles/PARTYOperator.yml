@@ -1,6 +1,8 @@
 - type: job
   parent: AU14JobPARTYPartyContractorBase
   id: AU14JobProdigyPartySmartgunner
+  setPreference: false
+  hidden: true
   chevrons:
     AU14RankPrDSeniorOperator:
       entity: AU14ChevronPrDSeniorOperator

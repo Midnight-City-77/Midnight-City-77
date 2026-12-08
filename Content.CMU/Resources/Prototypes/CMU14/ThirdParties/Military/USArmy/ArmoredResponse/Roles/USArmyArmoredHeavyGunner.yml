@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14USArmyHeavyGunnerBase
+  setPreference: false
   name: au14-job-name-usarmy-hg
   description: au14-job-description-usarmy
   playTimeTracker: AU14JobUSArmyHeavyGunner
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14USArmyHeavyGunnerBase
   id: AU14JobUSArmyHeavyGunnerArmored
+  setPreference: false
   roundSide: ThirdParty
   roundForce: USARMY
   roundRole: USArmyHeavyGunnerArmored

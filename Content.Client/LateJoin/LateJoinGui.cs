@@ -129,8 +129,10 @@ namespace Content.Client.LateJoin
                     return f == "govfor";
                 if (factionFilter == "opfor")
                     return f == "opfor";
+                // CMU14: MC77 keeps its own faction so the colony systems leave it alone, but it is still
+                // the planet-side roster, so the colonists late-join window has to list it.
                 if (factionFilter == "humans" || factionFilter == "colonists")
-                    return f == "humans" || f == "human" || f == "colonists" || f == "colonist" || f == "default" || f == "";
+                    return f == "humans" || f == "human" || f == "colonists" || f == "colonist" || f == "default" || f == "" || f == "mc77";
 
                 return f == factionFilter;
             }

@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorScientist
   id: RMCSurvivorNewVaraderoResearcher
+  setPreference: false
+  hidden: true
   name: cm-job-name-survivor-new-varadero-researcher
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorScientist

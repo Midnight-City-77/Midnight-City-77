@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorDoctor
   id: RMCSurvivorHybrisaEMTParamedic
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-emt-paramedic
   description: cm-job-description-survivor
   startingGear: RMCGearSurvivorHybrisaEMTParamedic

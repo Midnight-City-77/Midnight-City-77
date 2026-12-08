@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCLFSurgeon
+  hidden: true
   roundSide: ThirdParty
   roundForce: CLF
   roundRole: CLFSurgeon

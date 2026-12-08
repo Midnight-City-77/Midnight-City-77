@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCLFCellLeader
+  hidden: true
   roundSide: ThirdParty
   roundForce: CLF
   roundRole: CLFCellLeader
@@ -52,7 +53,7 @@
 
   name: au14-job-name-clfcellleader
   description: au14-job-description-clfcellleader
-  setPreference: true
+  setPreference: false
   ignoreAllegiance: true
   playTimeTracker: AU14JobCLFCellLeader
   requirements:

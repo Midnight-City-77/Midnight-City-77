@@ -1,9 +1,10 @@
 ﻿- type: job
   parent: CMJobXenoBase
   id: CMXenoSelectableXeno
+  setPreference: false
   name: cm-job-name-selectable-xenonid
   playTimeTracker: CMJobSelectableXeno
-  hidden: false
+  hidden: true
   jobPreviewEntity: RMCPlayerXenoLarvaPreview
 
 - type: playTimeTracker

@@ -4,6 +4,7 @@
 - type: job
   parent: AU14UPPTerritorialDefenseSquadLeader
   id: CMUJobUPPTDPatrolSquadLeader
+  setPreference: false
   startingGear: CMUGearUPPTDPatrolSquadLeader
   description: cmu-upptd-patrol-description
   spawnMenuRoleName: Territorial Defense Squad Leader (Patrol)
@@ -32,6 +33,7 @@
 - type: job
   parent: AU14UPPTerritorialDefenseRifleman
   id: CMUJobUPPTDPatrolRifleman
+  setPreference: false
   startingGear: CMUGearUPPTDPatrolRifleman
   description: cmu-upptd-patrol-description
   spawnMenuRoleName: Territorial Defense Rifleman (Patrol)
@@ -60,6 +62,7 @@
 - type: job
   parent: AU14UPPTerritorialDefenseLoader
   id: CMUJobUPPTDPatrolLoader
+  setPreference: false
   startingGear: CMUGearUPPTDPatrolLoader
   description: cmu-upptd-patrol-description
   spawnMenuRoleName: Territorial Defense Loader (Patrol)

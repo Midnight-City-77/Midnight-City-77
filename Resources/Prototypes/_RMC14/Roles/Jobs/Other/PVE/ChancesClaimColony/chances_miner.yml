@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMSurvivorMiner
   id: CMSurvivorChancesMiner
+  setPreference: false
+  hidden: true
   name: rmc-job-name-colonist-chances-miner
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorChancesMiner

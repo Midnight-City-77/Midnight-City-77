@@ -2,6 +2,8 @@
 # Why is this one file?
 - type: job
   id: StationAi
+  setPreference: false
+  hidden: true
   name: job-name-station-ai
   description: job-description-station-ai
   playTimeTracker: JobStationAi
@@ -17,6 +19,8 @@
 
 - type: job
   id: Borg
+  setPreference: false
+  hidden: true
   name: job-name-borg
   description: job-description-borg
   playTimeTracker: JobBorg

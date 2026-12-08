@@ -4,6 +4,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobProdigySFLeader
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -72,6 +73,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobProdigySFRifleman
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -136,6 +138,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobProdigySFCorpsman
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -201,6 +204,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobProdigySFSmartgunner
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

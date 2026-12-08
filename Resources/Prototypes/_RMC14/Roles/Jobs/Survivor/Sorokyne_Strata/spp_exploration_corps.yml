@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivor
   id: CMJobSurvivorCECResearcher
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-cec-researcher
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorScientist

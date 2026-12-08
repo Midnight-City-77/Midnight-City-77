@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobColonyPanicRoomCommando
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: ColonyPanicRoomCommando
@@ -18,7 +19,7 @@
       state: background_wy_com
   name: cmu-colony-name-panic-room-commando
   description: cmu-colony-description-panic-room-commando
-  setPreference: true
+  setPreference: false
   playTimeTracker: CMUJobColonyPanicRoomCommando
   ranks:
     RMCRankWeYaCommando: []

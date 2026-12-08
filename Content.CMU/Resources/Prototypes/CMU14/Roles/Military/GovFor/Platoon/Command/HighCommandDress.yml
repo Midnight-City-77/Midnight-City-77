@@ -45,8 +45,8 @@
   accessGroups:
   - AU14GovforCommand
   roleWeight: 0.25
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
 
 - type: startingGear
   id: CMUGearGOVFORAdjutantDress
@@ -128,8 +128,8 @@
   accessGroups:
   - AU14GovforCommand
   roleWeight: 0.25
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
 
 - type: startingGear
   id: CMUGearGOVFORBrigadierGeneral
@@ -199,8 +199,8 @@
   accessGroups:
   - AU14GovforCommand
   roleWeight: 0.25
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
 
 - type: startingGear
   id: CMUGearGOVFORVipEscort
@@ -277,8 +277,8 @@
   accessGroups:
   - AU14OpforCommand
   roleWeight: 0.25
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
 
 - type: startingGear
   id: CMUGearOPFORAdjutantDress
@@ -357,8 +357,8 @@
   accessGroups:
   - AU14OpforCommand
   roleWeight: 0.25
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
 
 - type: startingGear
   id: CMUGearOPFORBrigadierGeneral
@@ -426,8 +426,8 @@
   accessGroups:
   - AU14OpforCommand
   roleWeight: 0.25
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
 
 - type: startingGear
   id: CMUGearOPFORVipEscort

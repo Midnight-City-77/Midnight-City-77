@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorScientist
   id: CMSurvivorSolarisScientist
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-solaris-scientist
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorScientist

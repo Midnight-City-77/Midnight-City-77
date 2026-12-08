@@ -37,6 +37,8 @@
 - type: job
   parent: AU14Jobk9handlerBase
   id: AU14JobThirdPartyK9Handler
+  setPreference: false
+  hidden: true
   ranks:
     RMCRankCivilian: []
   chevrons:
@@ -127,6 +129,8 @@
 - type: job
   parent: AU14JobThirdPartyK9Handler
   id: AU14JobOPFORk9handler # Deprecated (K9 is neutral 3rd party)
+  setPreference: false
+  hidden: true
   icon: "AU14JobIconOPFORK9Handler"
   spawnMenuRoleName: K9 Handler (OPFOR)
 - type: jobIcon

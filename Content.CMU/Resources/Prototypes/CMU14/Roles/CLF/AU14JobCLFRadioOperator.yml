@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCLFRadioOperator
+  hidden: true
   roundSide: ThirdParty
   roundForce: CLF
   roundRole: CLFRadioOperator
@@ -45,7 +46,7 @@
 
   name: au14-job-name-clfradiooperator
   description: au14-job-description-clfradiooperator
-  setPreference: true
+  setPreference: false
   ignoreAllegiance: true
   playTimeTracker: AU14JobCLFRadioOperator
   basePlaytimeTracker: true

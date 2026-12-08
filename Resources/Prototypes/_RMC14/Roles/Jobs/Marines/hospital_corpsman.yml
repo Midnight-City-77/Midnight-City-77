@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobSquadBase
   id: CMHospitalCorpsman
+  hidden: true
   name: cm-job-name-hospital-corpsman
   description: cm-job-description-hospital-corpsman
   setPreference: false

@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobMobGoon
+  hidden: true
   displayWeight: 8
   roundSide: ThirdParty
   roundForce: MOB
@@ -23,7 +24,7 @@
 
   name: au14-job-name-mobgoon
   description: au14-job-description-mobgoon
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobMobGoon
   startingGear: AU14GearMobGoon
   icon: "AU14JobIconColonyMobGoon"

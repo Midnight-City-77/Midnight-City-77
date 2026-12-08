@@ -1,6 +1,7 @@
 - type: job
   parent: AU14IASFCombatEngineerBase
   id: AU14IASFSurvCombatEngineer
+  setPreference: false
   spawnMenuRoleName: IASF CombatEngineer Survivor
   playTimeTracker: AU14IASFCombatEngineer
   greeting: au14-job-greeting-IASFsurv

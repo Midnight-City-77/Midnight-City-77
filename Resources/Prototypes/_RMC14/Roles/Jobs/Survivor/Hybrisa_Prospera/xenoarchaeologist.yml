@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorScientist
   id: RMCSurvivorHybrisaXenoarchaeologist
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-xenoarchaeologist
   description: cm-job-description-survivor
   startingGear: RMCGearSurvivorHybrisaXenoarchaeologist

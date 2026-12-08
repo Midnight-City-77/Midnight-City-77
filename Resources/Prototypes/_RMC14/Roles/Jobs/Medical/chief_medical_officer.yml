@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: CMCMO
+  hidden: true
   name: rmc-job-name-cmo
   description: rmc-job-description-cmo
   setPreference: false

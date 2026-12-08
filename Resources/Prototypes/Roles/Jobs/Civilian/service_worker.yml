@@ -1,5 +1,7 @@
 - type: job
   id: ServiceWorker
+  setPreference: false
+  hidden: true
   name: job-name-serviceworker
   description: job-description-serviceworker
   playTimeTracker: JobServiceWorker

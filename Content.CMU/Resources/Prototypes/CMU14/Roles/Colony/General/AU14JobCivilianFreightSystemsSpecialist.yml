@@ -2,6 +2,7 @@
   parent: RMCJobRibbonBase
   displayWeight: 10
   id: AU14JobCivilianFreightSystemsSpecialist
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: CivilianFreightSystemsSpecialist
@@ -24,7 +25,7 @@
 
   name: au14-job-name-civilianfreightsystemsspecialist
   description: au14-job-description-civilianfreightsystemsspecialist
-  setPreference: true
+  setPreference: false
   canBeAntag: false
   playTimeTracker: AU14JobCivilianFreightSystemsSpecialist
   ranks:

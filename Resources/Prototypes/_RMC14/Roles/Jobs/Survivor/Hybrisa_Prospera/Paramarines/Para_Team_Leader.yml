@@ -1,6 +1,7 @@
 - type: job
   parent: RMCSurvivorParaBase
   id: RMCSurvivorParaTeamLeader
+  setPreference: false
   name: rmc-job-name-para-team-leader
   ranks:
     RMCRankParaSergeant: [ ]

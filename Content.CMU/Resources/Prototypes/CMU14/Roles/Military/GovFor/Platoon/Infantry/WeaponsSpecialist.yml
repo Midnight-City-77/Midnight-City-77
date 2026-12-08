@@ -104,8 +104,8 @@
 - type: job
   parent: AU14JobWeaponsSpecialistBase
   id: AU14JobGOVFORWeaponsSpecialist
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: roleLoadout
@@ -126,6 +126,8 @@
 - type: job
   parent: AU14JobWeaponsSpecialistBase
   id: AU14JobOPFORWeaponsSpecialist
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORWeaponsSpecialist"

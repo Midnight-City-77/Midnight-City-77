@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobRaider
+  setPreference: false
   roundSide: ThirdParty
   roundForce: CMURaiders
   roundRole: Raider
@@ -35,7 +36,7 @@
   supervisors: cmu-raider-leader
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: CMUBaseMobSpeciesRaiders

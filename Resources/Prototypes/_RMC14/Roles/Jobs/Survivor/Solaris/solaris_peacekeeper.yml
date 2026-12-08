@@ -1,6 +1,8 @@
 - type: job # Basically same as NV version, should that one just be moved to multi-map?
   parent: CMSurvivorSecurity
   id: CMSurvivorSolarisILRCPeacekeeper
+  setPreference: false
+  hidden: true
   name: cm-job-name-survivor-un-peacekeeper
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorSecurity

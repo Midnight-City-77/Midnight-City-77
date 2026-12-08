@@ -17,6 +17,7 @@
 - type: job
   parent: AU14JobCivilianScientistBase
   id: AU14JobCivilianScientist
+  hidden: true
   roundSide: Civilian
   roundForce: WY
   roundProfiles:
@@ -44,7 +45,7 @@
 
   name: au14-job-name-civilianscientist
   description: au14-job-description-civilianscientist
-  setPreference: true
+  setPreference: false
   canBeAntag: true
   playTimeTracker: AU14JobCivilianScientist
   # Professor is reserved for the Lead Researcher so a round has one science head.

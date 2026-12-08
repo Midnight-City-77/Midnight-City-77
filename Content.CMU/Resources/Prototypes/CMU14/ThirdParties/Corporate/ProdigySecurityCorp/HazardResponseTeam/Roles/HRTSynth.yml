@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobHRTPartySynthetic
+  setPreference: false
   roundSide: ThirdParty
   roundForce: PSC
   roundRole: HRTPartySynthetic
@@ -86,7 +87,7 @@
   accessGroups:
   - auprodigy
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesSyntheticProdigy

@@ -1,6 +1,8 @@
 - type: job
   parent: RMCSurvivorForeconSynth
   id: RMCSyntheticColonyHybrisaXenoarch
+  setPreference: false
+  hidden: true
   startingGear: RMCGearSyntheticColonistHybrisaXenoarch
   spawnMenuRoleName: Xenoarchaeologist Synthetic (Hybrisa Survivor)
   special:

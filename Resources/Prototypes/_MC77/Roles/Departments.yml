@@ -1,0 +1,147 @@
+# Midnight City 77: faction departments.
+
+- type: department
+  parent: CMDepartmentBase
+  id: MC_Arasaka
+  name: department-MC_Arasaka
+  description: cm-department-MC_Arasaka-description
+  color: "#334E6D"
+  roles:
+  - MCArasakaSecurityBoardMember
+  - MCArasakaCorporateSecurityLeader
+  - MCArasakaCorporateSecurityAgent
+  - MCArasakaMedicalDoctor
+  - MCArasakaRepresentative
+  - MCArasakaCorporateSecurityOverwatch
+  - MCArasakaTechnician
+  - MCArasakaScientist
+  - MCArasakaCounterIntelAgent
+  primary: false
+  departmentRadio: Arasaka
+  headOfDepartment: MCArasakaSecurityBoardMember
+  faction: mc77
+
+- type: department
+  parent: CMDepartmentBase
+  id: MC_Militech
+  name: department-MC_Militech
+  description: cm-department-MC_Militech-description
+  color: "#334E6D"
+  roles:
+  - MCMilitechRegionalOperationsManager
+  - MCMilitechLieutenant
+  - MCMilitechSergeant
+  - MCMilitechSoldier
+  - MCMilitechMedic
+  - MCMilitechRepresentative
+  - MCMilitechCombatWarden
+  - MCMilitechTechnicalEngineer
+  - MCMilitechMedicalEngineer
+  primary: false
+  departmentRadio: Militech
+  headOfDepartment: MCMilitechRegionalOperationsManager
+  faction: mc77
+
+- type: department
+  parent: CMDepartmentBase
+  id: MC_RCPD
+  name: department-MC_RCPD
+  description: cm-department-MC_RCPD-description
+  color: "#334E6D"
+  roles:
+  - MCStateMarshall
+  - MCStateCaptain
+  - MCChiefRanger
+  - MCStateRanger
+  - MCStateOfficer
+  - MCDispatcher
+  - MCStateDetective
+  primary: false
+  departmentRadio: RCPD
+  headOfDepartment: MCStateMarshall
+  faction: mc77
+
+- type: department
+  parent: CMDepartmentBase
+  id: MC_TraumaTeam
+  name: department-MC_TraumaTeam
+  description: cm-department-MC_TraumaTeam-description
+  color: "#334E6D"
+  roles:
+  - MCTraumaTeamDispatcher 
+  - MCTraumaTeamCommander
+  - MCTraumaTeamSecurity
+  - MCTraumaTeamMedic
+  
+  primary: false
+  departmentRadio: TraumaTeam
+  headOfDepartment: MCTraumaTeamCommander
+  faction: mc77
+
+- type: department
+  parent: CMDepartmentBase
+  id: MC_6thStreet
+  name: department-MC_6thStreet
+  description: cm-department-MC_6thStreet-description
+  color: "#334E6D"
+  roles:
+  - MCCaptain 
+  - MCLieutenant
+  - MCCorporal
+  - MCPrivate
+  
+  primary: false
+  departmentRadio: 6thStreet
+  headOfDepartment: MCCaptain
+  faction: mc77
+
+- type: department
+  parent: CMDepartmentBase
+  id: MC_TygerClaws
+  name: department-MC_TygerClaws
+  description: cm-department-MC_TygerClaws-description
+  color: "#334E6D"
+  roles:
+  - MCTygerBoss
+  - MCTygerClawLieutenant
+  - MCTygerClaw
+  - MCTygerClawsRecruit
+  
+  primary: false
+  departmentRadio: TygerClaws
+  headOfDepartment: MCTygerBoss
+  faction: mc77
+
+- type: department
+  parent: CMDepartmentBase
+  id: MC_Maelstrom
+  name: department-MC_Maelstrom
+  description: cm-department-MC_Maelstrom-description
+  color: "#334E6D"
+  roles:
+  - MCCrewBoss
+  - MCHands
+  - MCWireheads
+  - MCFanatics
+  - MCPsychos
+  - MCCogs
+  - MCGonks
+  
+  primary: false
+  departmentRadio: Maelstrom
+  headOfDepartment: MCCrewBoss
+  faction: mc77
+
+- type: department
+  parent: CMDepartmentBase
+  id: MC_Civilians
+  name: department-MC_Civilians
+  description: cm-department-MC_Civilians-description
+  color: "#334E6D"
+  roles:
+  - MCCivilian
+  primary: false
+  departmentRadio: null
+  headOfDepartment: null
+  faction: mc77
+

@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: RuMCUPPBEARRiflemanSKALA
+  setPreference: false
   roundSide: ThirdParty
   roundForce: BEAR
   roundRole: RuMCUPPBEARRiflemanSKALA
@@ -95,7 +96,7 @@
   accessGroups:
   - AU14GovforCommand
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: RuMCBaseMobSpeciesOrganicUPPBEAR

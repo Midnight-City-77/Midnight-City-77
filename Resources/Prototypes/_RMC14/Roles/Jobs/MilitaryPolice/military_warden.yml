@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMMilitaryWarden
+  hidden: true
   name: cm-job-name-militarywarden
   description: cm-job-description-militarywarden
   setPreference: false

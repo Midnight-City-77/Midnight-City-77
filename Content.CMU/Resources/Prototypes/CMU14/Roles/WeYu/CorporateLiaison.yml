@@ -17,6 +17,7 @@
 - type: job
   parent: AU14JobCivilianCorporateLiaisonBase
   id: AU14JobCivilianCorporateLiaison
+  hidden: true
   requirements:
   - !type:OverallPlaytimeRequirement
     time: 18000 # 5 hours
@@ -57,7 +58,7 @@
 
   name: au14-job-name-civiliancorporateliaison
   description: au14-job-description-civiliancorporateliaison
-  setPreference: true
+  setPreference: false
   ranks:
     RMCRankWeYaExecutiveSupervisor:
     - !type:RoleTimeRequirement

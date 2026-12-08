@@ -10,6 +10,7 @@
 - type: job
   parent: CMU14JobCivilianProdigyPPOBase
   id: CMU14JobCivilianProdigyPPO
+  hidden: true
   roundSide: Civilian
   roundForce: PSC
   roundRole: CivilianProdigyPPO
@@ -35,7 +36,7 @@
 
   name: cmu14-job-name-ppo
   description: cmu14-job-description-ppo
-  setPreference: true
+  setPreference: false
   ranks:
     AU14RankPrDSeniorOperator: []
   startingGear: CMU14GearCivilianProdigyPPO

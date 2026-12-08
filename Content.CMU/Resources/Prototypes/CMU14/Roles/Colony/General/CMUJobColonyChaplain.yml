@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: CMUJobColonyChaplain
+  hidden: true
   displayWeight: 8
   roundSide: Civilian
   roundForce: COLONY
@@ -18,7 +19,7 @@
       state: colonist
   name: cmu-colony-name-chaplain
   description: cmu-colony-description-chaplain
-  setPreference: true
+  setPreference: false
   playTimeTracker: CMUJobColonyChaplain
   ranks:
     RMCRankCivilian: []

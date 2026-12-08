@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMSurvivorSecurity
   id: RMCSurvivorHybrisaTSEPAConstable
+  setPreference: false
+  hidden: true
   name: rmc-job-name-tsepa-constable
   description: cm-job-description-survivor
   ranks:

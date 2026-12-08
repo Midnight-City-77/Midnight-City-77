@@ -2,13 +2,14 @@
 - type: job
   parent: CMUYautjaJobBase
   id: CMUYautjaStranded
+  setPreference: false
   name: cmu-yautja-job-name-stranded
   description: cmu-yautja-job-description-stranded
   playTimeTracker: CMUYautjaStranded
   icon: CMUYautjaJobIcon
   supervisors: cmu-job-supervisors-yautja-stranded
   joinNotifyCrew: false
-  hidden: false
+  hidden: true
   canBeAntag: false
   whitelisted: true
   whitelistParent: CMUYautjaHunter

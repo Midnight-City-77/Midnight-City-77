@@ -3,6 +3,7 @@
 - type: job
   parent: CMUJobUPPKommissar
   id: CMUJobUPPKommissarDetail
+  setPreference: false
   startingGear: CMUGearUPPKommissarDetail
   spawnMenuRoleName: UPP Kommissar (Kommissar Detail)
   chevrons:
@@ -34,6 +35,7 @@
 - type: job
   parent: CMUJobUPPLineRifleman
   id: CMUJobUPPKommissarGuard
+  setPreference: false
   name: cmu-job-title-upp-kommissar-guard
   description: cmu-upp-kommissar-guard-description
   startingGear: CMUGearUPPKommissarGuard

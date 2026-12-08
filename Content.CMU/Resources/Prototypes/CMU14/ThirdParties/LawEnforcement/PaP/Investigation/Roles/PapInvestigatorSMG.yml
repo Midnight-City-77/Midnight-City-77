@@ -1,6 +1,7 @@
 - type: job
   parent: AU14JobPAPThirdpartyInvestigatorBase
   id: AU14PAPThirdpartyInvestigatorSMG
+  setPreference: false
   roundSide: ThirdParty
   roundForce: PAP
   roundRole: AU14PAPThirdpartyInvestigatorSMG

@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14USArmyCETBase
+  setPreference: false
   name: au14-job-name-usarmy-cet
   description: au14-job-description-usarmy
   playTimeTracker: AU14JobUSArmyCET
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14USArmyCETBase
   id: AU14JobUSArmyCETArmored
+  setPreference: false
   roundSide: ThirdParty
   roundForce: USARMY
   roundRole: USArmyCETArmored

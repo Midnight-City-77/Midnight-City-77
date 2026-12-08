@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobAttache
+  setPreference: false
   roundSide: ThirdParty
   roundForce: Attaches
   roundRole: Attache
@@ -33,7 +34,7 @@
   supervisors: cmu-attache-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: CMUBaseMobSpeciesAttaches

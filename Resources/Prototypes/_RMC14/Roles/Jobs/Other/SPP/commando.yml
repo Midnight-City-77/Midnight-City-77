@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: RMCSPPCommando
+  setPreference: false
   name: rmc-job-name-spp-commando
   description: rmc-ghost-role-information-deathsquad-description
   playTimeTracker: CMJobSPPCommmando

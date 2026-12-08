@@ -4,6 +4,7 @@
 - type: job
   parent: AU14UACGSquadleader
   id: CMUJobUACGPatrolSquadLeader
+  setPreference: false
   startingGear: CMUGearUACGPatrolSquadLeader
   description: cmu-uacg-patrol-description
   spawnMenuRoleName: Colonial Guard Squad Leader (Patrol)
@@ -32,6 +33,7 @@
 - type: job
   parent: AU14UACGRifleman
   id: CMUJobUACGPatrolRifleman
+  setPreference: false
   startingGear: CMUGearUACGPatrolRifleman
   description: cmu-uacg-patrol-description
   spawnMenuRoleName: Colonial Guard Rifleman (Patrol)
@@ -60,6 +62,7 @@
 - type: job
   parent: AU14UACGAmmobearer
   id: CMUJobUACGPatrolAmmobearer
+  setPreference: false
   startingGear: CMUGearUACGPatrolAmmobearer
   description: cmu-uacg-patrol-description
   spawnMenuRoleName: Colonial Guard Ammo Bearer (Patrol)

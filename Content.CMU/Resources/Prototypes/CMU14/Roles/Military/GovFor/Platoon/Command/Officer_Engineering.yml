@@ -90,13 +90,15 @@
 - type: job
   parent: AU14JobOfficerEngiBase
   id: AU14JobGOVFOROfficerEngi
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: job
   parent: AU14JobOfficerEngiBase
   id: AU14JobOPFOROfficerEngi
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFOREO"
@@ -197,6 +199,8 @@
 - type: job
   parent: AU14JobOfficerEngiBase
   id: AU14JobGOVFOROfficerEngiUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   requirements:
   - !type:OverallPlaytimeRequirement
@@ -219,6 +223,8 @@
 - type: job
   parent: AU14JobOfficerEngiBase
   id: AU14JobGOVFOROfficerEngiWYPMC
+  setPreference: false
+  hidden: true
   roundForce: WYPMC
   requirements:
   - !type:OverallPlaytimeRequirement

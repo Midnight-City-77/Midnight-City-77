@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobPAPThirdpartyInvestigatorBase
+  setPreference: false
   name: au-14-job-name-papthirdparty-investigator
   description: au14-papthirdparty-description
   playTimeTracker: AU14JobPaPThirdpartyInvestigator
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14JobPAPThirdpartyInvestigatorBase
   id: AU14PAPThirdpartyInvestigator
+  setPreference: false
   roundSide: ThirdParty
   roundForce: PAP
   roundRole: AU14PAPThirdpartyInvestigator

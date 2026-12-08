@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUNMCAdjutant
+  setPreference: false
   name: rmc-job-name-unmc-adjutant
   description: rmc-job-description-unmc-adjutant
   playTimeTracker: CMJobUNMCAdjutant

@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: RMCCLFCellCommander
+  setPreference: false
   name: rmc-clf-cell-commander
   description: rmc-ghost-role-information-clf-description
   playTimeTracker: CMJobCLFCellCommander

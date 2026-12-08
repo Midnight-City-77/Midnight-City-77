@@ -1,5 +1,7 @@
 - type: job
   id: Chaplain
+  setPreference: false
+  hidden: true
   name: job-name-chaplain
   description: job-description-chaplain
   playTimeTracker: JobChaplain

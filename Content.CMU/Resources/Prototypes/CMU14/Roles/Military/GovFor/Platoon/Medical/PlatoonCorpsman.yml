@@ -156,8 +156,8 @@
 - type: job
   parent: AU14JobPlatoonCorpsmanBase
   id: AU14JobGOVFORPlatoonCorpsman
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: roleLoadout
@@ -177,6 +177,8 @@
 - type: job
   parent: AU14JobPlatoonCorpsmanBase
   id: AU14JobOPFORPlatoonCorpsman
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORCorpsman"
@@ -218,6 +220,8 @@
 - type: job
   parent: AU14JobPlatoonCorpsmanBase
   id: AU14JobGOVFORPlatoonCorpsmanCMBCIU
+  setPreference: false
+  hidden: true
   roundForce: CMBCIU
   name: Tactical Medic
   spawnMenuRoleName: Hospital Corpsman (CMBCIU)
@@ -231,6 +235,8 @@
 - type: job
   parent: AU14JobPlatoonCorpsmanBase
   id: AU14JobGOVFORPlatoonCorpsmanRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   name: au14-job-name-govforplatooncorpsmanRMC
   spawnMenuRoleName: Hospital Corpsman (TWE RMC)
@@ -244,6 +250,8 @@
 - type: job
   parent: AU14JobPlatoonCorpsmanBase
   id: AU14JobGOVFORPlatoonCorpsmanUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   name: Field Medic
   spawnMenuRoleName: Hospital Corpsman (UPP)
@@ -257,6 +265,8 @@
 - type: job
   parent: AU14JobPlatoonCorpsmanBase
   id: AU14JobGOVFORPlatoonCorpsmanWYPMC
+  setPreference: false
+  hidden: true
   roundForce: WYPMC
   name: PMC Combat Lifesaver
   spawnMenuRoleName: Hospital Corpsman (WYPMC)

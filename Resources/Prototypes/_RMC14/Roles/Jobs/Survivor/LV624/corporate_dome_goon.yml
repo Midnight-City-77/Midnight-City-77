@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorGoon
   id: CMSurvivorLV624CorporateDomeGoon
+  setPreference: false
+  hidden: true
   name: rmc-job-name-pmc-corporate-goon
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivor

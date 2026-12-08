@@ -1,6 +1,8 @@
 - type: job
   parent: CMJobBase
   id: AU14JobPARTSPartyMedic
+  setPreference: false
+  hidden: true
   chevrons:
     AU14RankPrDEnforcer:
       entity: AU14ChevronPrDEnforcer

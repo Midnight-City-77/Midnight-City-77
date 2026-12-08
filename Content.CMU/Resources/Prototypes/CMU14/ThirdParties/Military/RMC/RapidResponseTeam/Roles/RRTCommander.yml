@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14RMCRRTCommander
+  setPreference: false
   roundSide: ThirdParty
   roundForce: RMC
   roundRole: AU14RMCRRTCommander
@@ -46,7 +47,7 @@
   supervisors: au14-job-supervisors-govfor
   accessGroups:
   - AU14GovforCommand
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicRMCRRT

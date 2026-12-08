@@ -2,6 +2,7 @@
   parent: AU14JobLEOBase
   displayWeight: 18
   id: AU14JobCivilianColonySecurityLeader
+  hidden: true
   requirements:
   - !type:OverallPlaytimeRequirement
     time: 43200 # 12 hours

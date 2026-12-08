@@ -2,6 +2,7 @@
   parent: CMJobBase
   displayWeight: 21
   id: AU14JobCivilianCorporateAssistant
+  hidden: true
   # Playtime awards are name badges, not service medals, for office and science staff.
   medals:
     Bronze: RMCMedalBronzeNametagService
@@ -37,7 +38,7 @@
   - !type:OverallPlaytimeRequirement
     time: 7200 # 2 hours
   description: au14-job-description-civiliancorporateassistant
-  setPreference: true
+  setPreference: false
   ranks:
     AU14RankWYSeniorAssistant:
     - !type:RoleTimeRequirement

@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14USArmySquadLeaderBase
+  setPreference: false
   name: cm-job-name-squad-leader
   description: au14-job-description-usarmy
   playTimeTracker: AU14JobUSArmySquadLeader
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14USArmySquadLeaderBase
   id: AU14JobUSArmySquadleaderArmored
+  setPreference: false
   roundSide: ThirdParty
   roundForce: USARMY
   roundRole: USArmySquadleaderArmored

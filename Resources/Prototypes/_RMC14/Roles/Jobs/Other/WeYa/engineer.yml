@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: RMCPMCEngineer
+  setPreference: false
   name: rmc-job-name-pmc-engineer
   description: rmc-ghost-role-information-pmc-description
   playTimeTracker: RMCJobPMCEngineer

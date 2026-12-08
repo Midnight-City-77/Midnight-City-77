@@ -29,6 +29,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobLACNConstructionForeman
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -117,6 +118,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobLACNConstructionEngineer
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

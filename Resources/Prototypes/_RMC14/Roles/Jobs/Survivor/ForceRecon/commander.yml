@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: RMCSurvivorForeconBase
   id: RMCSurvivorForeconCommander
+  setPreference: false
   name: rmc-job-name-forecon-commander
   description: cm-job-description-commanding-officer
   playTimeTracker: RMCJobSurvivorCO

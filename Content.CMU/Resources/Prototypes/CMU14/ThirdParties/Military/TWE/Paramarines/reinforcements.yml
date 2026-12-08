@@ -4,6 +4,7 @@
 - type: job
   parent: CMUJobParamarineRifleman
   id: CMUJobParamarineReinforcementRifleman
+  setPreference: false
   startingGear: CMUGearParamarineReinforcementRifleman
   hidden: true
   roundComponents:
@@ -42,6 +43,7 @@
 - type: job
   parent: CMUJobParamarineTeamLeader
   id: CMUJobParamarineReinforcementTeamLeader
+  setPreference: false
   startingGear: CMUGearParamarineReinforcementTeamLeader
   hidden: true
   roundComponents:
@@ -81,6 +83,7 @@
 - type: job
   parent: CMUJobParamarineAssaultEngineer
   id: CMUJobParamarineReinforcementAssaultEngineer
+  setPreference: false
   startingGear: CMUGearParamarineReinforcementAssaultEngineer
   hidden: true
   roundComponents:
@@ -118,6 +121,7 @@
 - type: job
   parent: CMUJobParamarineMedicalTechnician
   id: CMUJobParamarineReinforcementMedicalTechnician
+  setPreference: false
   startingGear: CMUGearParamarineReinforcementMedicalTechnician
   hidden: true
   roundComponents:
@@ -156,6 +160,7 @@
 - type: job
   parent: CMUJobParamarinePilot
   id: CMUJobParamarineReinforcementPilot
+  setPreference: false
   startingGear: CMUGearParamarineReinforcementPilot
   hidden: true
   roundComponents:
@@ -194,6 +199,7 @@
 - type: job
   parent: CMUJobParamarineCommander
   id: CMUJobParamarineReinforcementCommander
+  setPreference: false
   startingGear: CMUGearParamarineReinforcementCommander
   hidden: true
   roundComponents:

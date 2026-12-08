@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: CMPizzaDeliverer
+  setPreference: false
   name: rmc-job-name-pizza
   description: rmc-ghost-role-information-pizza-description
   playTimeTracker: CMJobPizzaDeliverer

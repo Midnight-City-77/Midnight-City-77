@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: CMICBLiaison
+  setPreference: false
   name: rmc-job-name-icb
   description: rmc-ghost-role-information-icb-description
   playTimeTracker: RMCJobICBLiaison

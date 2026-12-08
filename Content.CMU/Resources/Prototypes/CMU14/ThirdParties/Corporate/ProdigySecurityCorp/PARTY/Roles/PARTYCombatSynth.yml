@@ -1,6 +1,8 @@
 - type: job
   parent: AU14JobPARTYPartyContractorBase
   id: AU14JobProdigyPARTCombatSynth
+  setPreference: false
+  hidden: true
   chevrons:
     AU14RankPrDSynth1:
       entity: AU14ChevronPrDSynth1

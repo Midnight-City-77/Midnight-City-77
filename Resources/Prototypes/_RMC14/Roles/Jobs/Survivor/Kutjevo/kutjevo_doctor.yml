@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMSurvivorDoctor
   id: RMCSurvivorKutjevoDoctor
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-kutjevo-doctor
   description: cm-job-description-survivor
   startingGear: RMCGearSurvivorKutjevoDoctor

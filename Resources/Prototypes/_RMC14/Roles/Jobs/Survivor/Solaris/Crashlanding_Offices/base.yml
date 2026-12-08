@@ -1,6 +1,7 @@
 - type: job
   parent: CMSurvivor
   id: RMCSurvivorPMCBase
+  setPreference: false
   name: rmc-job-name-pmc-standard
   description: rmc-job-description-survivor
   ranks:

@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: RMCPMCGunner
+  setPreference: false
   name: rmc-job-name-pmc-gunner
   description: rmc-ghost-role-information-pmc-description
   playTimeTracker: RMCJobPMCGunner

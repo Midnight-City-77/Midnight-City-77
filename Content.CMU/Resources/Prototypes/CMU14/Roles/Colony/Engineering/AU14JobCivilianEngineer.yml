@@ -2,6 +2,7 @@
   parent: RMCJobRibbonBase
   displayWeight: 12
   id: AU14JobCivilianEngineer
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: CivilianEngineer
@@ -24,7 +25,7 @@
 
   name: au14-job-name-civilianengineer
   description: au14-job-description-civilianengineer
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianEngineer
   requirements: []
   ranks:

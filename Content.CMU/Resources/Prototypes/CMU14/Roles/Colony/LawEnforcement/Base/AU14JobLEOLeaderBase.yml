@@ -2,6 +2,7 @@
   parent: CMJobBase
   displayWeight: 4
   id: AU14JobLEOLeaderBase
+  hidden: true
   name: au14-job-name-leoleader
   description: au14-job-description-leoleader
   setPreference: false # picked as the CMB Marshal; maps without the CMB turn that into their own leader

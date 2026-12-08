@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobUNISCCombatTechnician
+  setPreference: false
   icon: AU14JobIconGovCT
   roundSide: ThirdParty
   roundForce: UNISC
@@ -57,7 +58,7 @@
   supervisors: au14-job-name-unisc-squad-leader
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicUNISC

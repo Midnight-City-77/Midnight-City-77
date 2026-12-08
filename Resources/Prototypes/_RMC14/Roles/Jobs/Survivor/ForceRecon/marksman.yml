@@ -1,6 +1,7 @@
 - type: job
   parent: RMCSurvivorForeconBase
   id: RMCSurvivorForeconMarksman
+  setPreference: false
   name: rmc-job-name-forecon-marksman
   startingGear: RMCGearForeconMarksman
   icon: "CMJobIconWeaponsSpecialist"

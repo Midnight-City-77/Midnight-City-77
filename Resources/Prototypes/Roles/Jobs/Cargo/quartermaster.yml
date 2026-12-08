@@ -1,5 +1,7 @@
 - type: job
   id: Quartermaster
+  setPreference: false
+  hidden: true
   name: job-name-qm
   description: job-description-qm
   playTimeTracker: JobQuartermaster

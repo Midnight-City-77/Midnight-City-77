@@ -28,6 +28,8 @@
 - type: job
   parent: CMUJobUPPTDPatrolRifleman
   id: CMUJobUPPTDPlatoonMarksman
+  setPreference: false
+  hidden: true
   startingGear: CMUGearUPPTDPlatoonMarksman
   spawnMenuRoleName: Territorial Defense Marksman (Platoon)
 

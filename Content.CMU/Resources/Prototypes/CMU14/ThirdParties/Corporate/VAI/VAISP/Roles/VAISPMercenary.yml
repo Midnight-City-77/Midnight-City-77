@@ -1,6 +1,7 @@
 - type: job
   parent: AU14VAIMercenaryBase
   id: AU14VAISPMercenary
+  setPreference: false
   spawnMenuRoleName: VAISP Contractor
   playTimeTracker: AU14VAISPMercenary
   icon: "CMJobIconEmpty"
@@ -11,7 +12,7 @@
   - auadmin
   - Colonist
   - CMCargoTech
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicVAI

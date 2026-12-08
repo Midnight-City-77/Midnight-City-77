@@ -2,6 +2,7 @@
   parent: RMCJobRibbonBase
   displayWeight: 16
   id: AU14JobCivilianForeman
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: CivilianForeman
@@ -26,7 +27,7 @@
 
   name: au14-job-name-foreman
   description: au14-job-description-foreman
-  setPreference: true
+  setPreference: false
   canBeAntag: false
   playTimeTracker: AU14JobCivilianForeman
   requirements:

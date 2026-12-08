@@ -38,7 +38,7 @@
   name: au14-job-name-clfguerilla
   description: au14-job-description-clfguerilla-alt
   playTimeTracker: AU14JobCLFGuerilla
-  setPreference: true
+  setPreference: false
   ignoreAllegiance: true
   requirements:
   - !type:OverallPlaytimeRequirement
@@ -54,7 +54,7 @@
   accessGroups:
   - Colonist
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: entity
   id: AU14CLFGuerillaReinforcement

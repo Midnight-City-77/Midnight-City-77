@@ -1,5 +1,6 @@
 - type: job
   id: CBURN
+  hidden: true
   name: job-name-cburn
   description: job-description-cburn
   playTimeTracker: JobCBURN

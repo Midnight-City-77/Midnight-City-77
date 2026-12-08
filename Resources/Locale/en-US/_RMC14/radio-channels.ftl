@@ -27,10 +27,5 @@ chat-radio-spp-cct = UPP CCT
 
 chat-radio-royal-marine = Royal Marine
 chat-radio-tse = Three Suns Empire
-chat-radio-Arasaka = Arasaka
-chat-radio-Militech = Militech
-chat-radio-RCPD = RCPD
-chat-radio-TraumaTeam = TraumaTeam
-chat-radio-6thStreet= 6thStreet
-chat-radio-TygerClaws = TygerClaws
-chat-radio-Maelstrom = Maelstrom
+
+# MC77: Midnight City radio channels moved to Resources/Locale/en-US/_MC77/radio-channels.ftl

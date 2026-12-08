@@ -1,6 +1,8 @@
 - type: job
   parent: CMUJobBaseAegis
   id: CMUJobAegisLeadResearcher
+  setPreference: false
+  hidden: true
   name: cmu-job-name-aegis-lead-researcher
   description: cmu-job-description-aegis-lead-researcher
   startingGear: CMUGearAegisLeadResearcher

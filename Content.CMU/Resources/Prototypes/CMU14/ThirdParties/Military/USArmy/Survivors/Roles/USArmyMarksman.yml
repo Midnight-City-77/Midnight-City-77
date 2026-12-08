@@ -1,6 +1,7 @@
 - type: job
   parent: AU14USArmyMarksmanBase
   id: AU14USArmyMarksman
+  setPreference: false
   roundSide: ThirdParty
   roundForce: USARMY
   roundRole: AU14USArmyMarksman

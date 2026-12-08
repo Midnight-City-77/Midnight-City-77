@@ -7,6 +7,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobCorporateDivisionManager
+  hidden: true
   # Playtime awards are name badges, not service medals, for office and science staff.
   medals:
     Bronze: RMCMedalBronzeNametagService
@@ -114,6 +115,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobCorporateChiefExecutive
+  hidden: true
   # Playtime awards are name badges, not service medals, for office and science staff.
   medals:
     Bronze: RMCMedalBronzeNametagService

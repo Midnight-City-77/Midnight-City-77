@@ -4,6 +4,8 @@
 - type: job
   parent: CMUJobLasalleHIGBase
   id: CMUJobLasalleHIGOperator
+  setPreference: false
+  hidden: true
   roundRole: LasalleHIGOperator
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff
@@ -49,6 +51,8 @@
 - type: job
   parent: CMUJobLasalleHIGBase
   id: CMUJobLasalleHIGMedicalSpecialist
+  setPreference: false
+  hidden: true
   roundRole: LasalleHIGMedicalSpecialist
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff
@@ -94,6 +98,8 @@
 - type: job
   parent: CMUJobLasalleHIGBase
   id: CMUJobLasalleHIGTechnicalSpecialist
+  setPreference: false
+  hidden: true
   roundRole: LasalleHIGTechnicalSpecialist
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff
@@ -139,6 +145,8 @@
 - type: job
   parent: CMUJobLasalleHIGBase
   id: CMUJobLasalleHIGTeamLeader
+  setPreference: false
+  hidden: true
   roundRole: LasalleHIGTeamLeader
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff
@@ -186,6 +194,8 @@
 - type: job
   parent: CMUJobLasalleHIGBase
   id: CMUJobLasalleHIGSupportSynthetic
+  setPreference: false
+  hidden: true
   roundRole: LasalleHIGSupportSynthetic
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff
@@ -264,6 +274,8 @@
 - type: job
   parent: CMUJobLasalleHIGBase
   id: CMUJobLasalleHIGOperationsCommander
+  setPreference: false
+  hidden: true
   roundRole: LasalleHIGOperationsCommander
   roundComponents:
   - type: ShowMarineIcons # see the rest of the Lasalle staff

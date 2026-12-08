@@ -1,5 +1,6 @@
 - type: job
   id: Visitor
+  hidden: true
   name: job-name-visitor
   description: job-description-visitor
   playTimeTracker: JobVisitor

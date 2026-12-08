@@ -2,6 +2,7 @@
   parent: AU14JobLEOBase
   displayWeight: 14
   id: AU14JobCivilianCWPSRanger
+  hidden: true
   roundSide: Civilian
   roundForce: CWPS
   roundRole: CivilianCWPSRanger

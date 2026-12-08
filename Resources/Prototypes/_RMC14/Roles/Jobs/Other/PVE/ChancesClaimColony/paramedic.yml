@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMSurvivorDoctor
   id: CMSurvivorChancesParamedic
+  setPreference: false
+  hidden: true
   name: rmc-job-name-colonist-chances-paramedic
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorChancesParamedic

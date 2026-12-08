@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivor
   id: CMSurvivorISR
+  setPreference: false
+  hidden: true
   name: cm-job-name-survivor-isr
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorISR

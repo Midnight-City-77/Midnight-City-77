@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14FORECONMarksman
+  setPreference: false
   roundSide: ThirdParty
   roundForce: FORECON
   roundRole: AU14FORECONMarksman
@@ -64,7 +65,7 @@
   supervisors: cm-job-name-squad-leader
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicFORECON

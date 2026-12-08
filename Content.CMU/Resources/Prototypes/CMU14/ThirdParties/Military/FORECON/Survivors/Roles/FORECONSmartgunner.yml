@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14FORECONSmartGunOperatorBase
+  setPreference: false
   name: cm-job-name-smart-gun-operator
   description: au14-job-description-govforadvisor
   playTimeTracker: AU14JobFORECONSmartGunOperator
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14FORECONSmartGunOperatorBase
   id: AU14FORECONSmartGunOperator
+  setPreference: false
   roundSide: ThirdParty
   roundForce: FORECON
   roundRole: AU14FORECONSmartGunOperator

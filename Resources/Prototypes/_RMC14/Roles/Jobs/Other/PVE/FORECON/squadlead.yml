@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: RMCFORECONPVESquadLead
+  setPreference: false
   name: rmc-job-name-pve-forecon-squad-lead
   description: cm-job-description-squad-leader
   playTimeTracker: CMJobFORECONPVESquadLead

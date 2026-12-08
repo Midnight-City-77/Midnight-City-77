@@ -1,6 +1,7 @@
 - type: job
   parent: AU14VAIMachinegunnerBase
   id: AU14VAIMachinegunner
+  setPreference: false
   spawnMenuRoleName: VAIPO Machinegunner
   playTimeTracker: AU14VAIMachinegunner
   icon: "CMJobIconEmpty"
@@ -11,7 +12,7 @@
   - auadmin
   - Colonist
   - CMCargoTech
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicVAI

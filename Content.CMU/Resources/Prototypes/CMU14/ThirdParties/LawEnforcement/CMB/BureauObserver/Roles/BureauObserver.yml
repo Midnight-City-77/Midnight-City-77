@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobCMBBureauObserver
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -43,7 +44,7 @@
   - aucmb
   - Colonist
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicCMB

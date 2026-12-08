@@ -2,6 +2,7 @@
   parent: CMJobBase
   displayWeight: 12
   id: AU14JobWYPMCPartyMedic #m41a/2
+  setPreference: false
   chevrons:
     CMURankWYPMCMedicalSpecialist:
       entity: CMUChevronWYPMCMedicalSpecialist
@@ -45,7 +46,7 @@
   accessGroups:
   - CMUWYSecurity
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

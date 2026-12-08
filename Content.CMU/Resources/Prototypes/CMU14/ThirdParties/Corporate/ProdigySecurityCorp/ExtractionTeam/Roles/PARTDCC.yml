@@ -1,6 +1,8 @@
 - type: job
   parent: AU14JobPARTSPartyContractorBase
   id: AU14JobPARTDCC
+  setPreference: false
+  hidden: true
   chevrons:
     AU14RankPrDCrewChief:
       entity: AU14ChevronPrDCrewChief

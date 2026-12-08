@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: RMCJobNametagBase
   id: CMLiaison
+  setPreference: false
+  hidden: true
   name: cm-job-name-liaison
   description: cm-job-description-liaison
   requirements:

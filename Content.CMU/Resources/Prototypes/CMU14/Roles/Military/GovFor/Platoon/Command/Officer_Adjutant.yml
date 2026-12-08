@@ -101,13 +101,15 @@
 - type: job
   parent: AU14JobAdjutantBase
   id: AU14JobGOVFORAdjutant
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: job
   parent: AU14JobAdjutantBase
   id: AU14JobOPFORAdjutant
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORAdjutant"
@@ -201,6 +203,8 @@
 - type: job
   parent: AU14JobAdjutantBase
   id: AU14JobGOVFORAdjutantCMBCIU
+  setPreference: false
+  hidden: true
   roundForce: CMBCIU
   name: Executive Officer
   spawnMenuRoleName: Executive Officer (CMBCIU)
@@ -210,6 +214,8 @@
 - type: job
   parent: AU14JobAdjutantBase
   id: AU14JobGOVFORAdjutantRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   name: au14-job-name-govforadjutantRMC
   spawnMenuRoleName: Executive Officer (TWE RMC)
@@ -217,6 +223,8 @@
 - type: job
   parent: AU14JobAdjutantBase
   id: AU14JobGOVFORAdjutantUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   requirements:
   - !type:TotalDepartmentsTimeRequirement
@@ -241,6 +249,8 @@
 - type: job
   parent: AU14JobAdjutantBase
   id: AU14JobGOVFORAdjutantWYPMC
+  setPreference: false
+  hidden: true
   roundForce: WYPMC
   requirements:
   - !type:TotalDepartmentsTimeRequirement

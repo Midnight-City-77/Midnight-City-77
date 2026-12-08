@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCivilianColonyAdminAssistant
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: CivilianColonyAdminAssistant
@@ -28,7 +29,7 @@
 
   name: au14-job-name-civiliancolonyadminasssistant
   description: au14-job-description-civiliancolonyadminassistant
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianColonyAdminAssistant
   requirements:
   - !type:OverallPlaytimeRequirement

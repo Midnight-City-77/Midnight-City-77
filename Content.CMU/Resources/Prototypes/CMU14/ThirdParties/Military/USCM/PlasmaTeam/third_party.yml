@@ -30,6 +30,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUSCMPlasmaGunner
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -100,6 +101,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUSCMPlasmaAssistant
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

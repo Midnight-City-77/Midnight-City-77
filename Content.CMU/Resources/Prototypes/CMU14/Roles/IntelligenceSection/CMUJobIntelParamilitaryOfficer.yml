@@ -36,6 +36,8 @@
 - type: job
   parent: CMUJobIntelParamilitaryOfficer
   id: CMUJobIntelGRUSpetsnazOfficer
+  setPreference: false
+  hidden: true
   roundComponents:
   - type: JobPrefix
     prefix: cmu-job-prefix-intel-gru-spetsnaz-officer
@@ -77,6 +79,8 @@
 - type: job
   parent: CMUJobIntelParamilitaryOfficer
   id: CMUJobIntelCIASADOfficer
+  setPreference: false
+  hidden: true
   roundComponents:
   - type: JobPrefix
     prefix: cmu-job-prefix-intel-cia-sad-officer
@@ -118,6 +122,8 @@
 - type: job
   parent: CMUJobIntelParamilitaryOfficer
   id: CMUJobIntelSASOfficer
+  setPreference: false
+  hidden: true
   roundComponents:
   - type: JobPrefix
     prefix: cmu-job-prefix-intel-sas-officer

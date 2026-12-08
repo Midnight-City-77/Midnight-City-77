@@ -2,6 +2,7 @@
   parent: RMCJobRibbonBase
   displayWeight: 14
   id: AU14JobCivilianColonySynthetic
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: CivilianColonySynthetic
@@ -57,7 +58,7 @@
 
   name: au14-job-name-civiliancolonysynthetic
   description: au14-job-description-civiliancolonysynthetic
-  setPreference: true
+  setPreference: false
   canBeAntag: false
   playTimeTracker: AU14JobCivilianColonySynthetic
   requirements:

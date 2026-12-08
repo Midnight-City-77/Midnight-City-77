@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMProvostResponder
+  setPreference: false
   name: rmc-job-name-provost-responder
   description: rmc-job-description-provost-responder
   playTimeTracker: CMJobProvostResponder

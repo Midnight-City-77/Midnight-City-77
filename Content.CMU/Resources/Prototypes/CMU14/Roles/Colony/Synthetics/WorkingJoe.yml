@@ -97,6 +97,8 @@
   parent: AU14JobWorkingJoeBase
   displayWeight: 4
   id: AU14JobColonyWorkingJoe
+  setPreference: false
+  hidden: true
   roundSide: Civilian
   roundForce: WORKING_JOE
   roundRole: ColonyWorkingJoe
@@ -146,6 +148,8 @@
   parent: AU14JobColonyWorkingJoe
   displayWeight: 4
   id: AU14JobColonyWorkingJoeHazmat
+  setPreference: false
+  hidden: true
   roundSide: Civilian
   roundForce: WORKING_JOE
   roundRole: ColonyWorkingJoeHazmat

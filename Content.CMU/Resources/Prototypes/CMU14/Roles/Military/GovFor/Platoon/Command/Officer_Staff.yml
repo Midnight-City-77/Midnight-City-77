@@ -89,13 +89,15 @@
 - type: job
   parent: AU14JobPlatOpBase
   id: AU14JobGOVFORPlatOp
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: job
   parent: AU14JobPlatOpBase
   id: AU14JobOPFORPlatOp
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFOROpsOfc"
@@ -181,6 +183,8 @@
 - type: job
   parent: AU14JobPlatOpBase
   id: AU14JobGOVFORPlatOpRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   name: au14-job-name-govforplatopRMC
   spawnMenuRoleName: Staff Officer (TWE RMC)
@@ -190,6 +194,8 @@
 - type: job
   parent: AU14JobPlatOpBase
   id: AU14JobGOVFORPlatOpUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   requirements:
   - !type:OverallPlaytimeRequirement
@@ -209,6 +215,8 @@
 - type: job
   parent: AU14JobPlatOpBase
   id: AU14JobGOVFORPlatOpWYPMC
+  setPreference: false
+  hidden: true
   roundForce: WYPMC
   requirements:
   - !type:OverallPlaytimeRequirement

@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: CMMarineRaider
+  setPreference: false
   name: rmc-job-name-marine-raider
   description: "" # TODO RMC14
   playTimeTracker: CMJobMarineRaider

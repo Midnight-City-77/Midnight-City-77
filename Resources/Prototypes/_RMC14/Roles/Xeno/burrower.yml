@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMJobXenoBase
   id: CMXenoBurrower
+  setPreference: false
+  hidden: true
   name: cm-job-name-xeno-burrower
   playTimeTracker: CMJobXenoBurrower
 

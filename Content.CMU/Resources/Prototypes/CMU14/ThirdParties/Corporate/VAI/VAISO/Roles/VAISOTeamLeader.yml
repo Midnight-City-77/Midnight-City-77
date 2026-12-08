@@ -1,6 +1,7 @@
 - type: job
   parent: AU14VAITeamLeaderBase
   id: AU14VAISOTeamLeader
+  setPreference: false
   roundSide: ThirdParty
   roundForce: VAI
   roundRole: AU14VAISOTeamLeader
@@ -45,7 +46,7 @@
   - auadmin
   - Colonist
   - CMCargoTech
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicVAI

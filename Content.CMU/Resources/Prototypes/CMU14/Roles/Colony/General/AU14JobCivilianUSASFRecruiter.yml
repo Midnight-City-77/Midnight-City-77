@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCivilianUSASFRecruiter
+  hidden: true
   displayWeight: 10
   roundSide: Civilian
   roundForce: COLONY
@@ -23,7 +24,7 @@
       state: advisor
   name: au14-job-name-usasfrecruiter
   description: au14-job-description-usasfrecruiter
-  setPreference: true
+  setPreference: false
   requirements:
   - !type:OverallPlaytimeRequirement
     time: 36000 # 10 hours

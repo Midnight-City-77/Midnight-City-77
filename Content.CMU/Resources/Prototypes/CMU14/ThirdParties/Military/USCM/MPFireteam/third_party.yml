@@ -29,6 +29,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUSCMMPTeamLeader
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -101,6 +102,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUSCMMPOfficer
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -173,6 +175,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUSCMMPOfficerShotgun
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

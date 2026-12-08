@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: RMCFORECONPVERadioTelephoneOperator
+  setPreference: false
   name: rmc-job-name-pve-forecon-rto
   description: rmc-job-description-pve-forecon-rto
   playTimeTracker: CMJobFORECONPVERadioTelephoneOperator

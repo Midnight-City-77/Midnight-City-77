@@ -1,6 +1,8 @@
 - type: job
   parent: CMJobBase
   id: AU14JobPARTSPartySynthetic
+  setPreference: false
+  hidden: true
   chevrons:
     AU14RankPrDSynth1:
       entity: AU14ChevronPrDSynth1

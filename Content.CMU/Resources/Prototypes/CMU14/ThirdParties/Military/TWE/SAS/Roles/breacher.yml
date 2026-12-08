@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobSASBreacher
+  setPreference: false
   roundSide: ThirdParty
   roundForce: CMUSAS
   roundRole: SASBreacher
@@ -46,7 +47,7 @@
   supervisors: au-14-job-name-rmcrrt-commander
   accessGroups:
   - ColonistAllAccessNoArmory
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: CMUBaseMobSpeciesSAS

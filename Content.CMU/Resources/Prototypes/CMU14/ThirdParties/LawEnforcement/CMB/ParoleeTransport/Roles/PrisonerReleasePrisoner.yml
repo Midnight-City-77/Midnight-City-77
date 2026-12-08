@@ -34,7 +34,7 @@
   accessGroups:
   - Colonist
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: startingGear
   id: AU14GearCMBParoleeGear

@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14UACGSquadleader
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UACG
   roundRole: AU14UACGSquadleader
@@ -49,7 +50,7 @@
   supervisors: au14-job-supervisors-platco
   accessGroups:
   - AU14GovforFTL
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicUACG

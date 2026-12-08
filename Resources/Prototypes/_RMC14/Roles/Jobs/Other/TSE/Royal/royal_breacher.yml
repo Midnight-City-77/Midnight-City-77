@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMRoyalMarinesBreacher
+  setPreference: false
   name: rmc-job-name-rcm-breacher
   description: rmc-ghost-role-information-rcm-description
   playTimeTracker: RMCJobRoyalBreacher

@@ -25,6 +25,7 @@
 - type: job
   parent: CMUJobSASCommander
   id: CMUJobSASAssaultCommander
+  setPreference: false
   description: cmu-sas-assault-description
   greeting: cmu-sas-assault-greeting
   supervisors: cmu-sas-assault-supervisors
@@ -43,6 +44,7 @@
 - type: job
   parent: CMUJobSASBreacher
   id: CMUJobSASAssaultBreacher
+  setPreference: false
   description: cmu-sas-assault-description
   greeting: cmu-sas-assault-greeting
   basePlaytimeTracker: true
@@ -60,6 +62,7 @@
 - type: job
   parent: CMUJobSASMedic
   id: CMUJobSASAssaultMedic
+  setPreference: false
   description: cmu-sas-assault-description
   greeting: cmu-sas-assault-greeting
   basePlaytimeTracker: true
@@ -77,6 +80,7 @@
 - type: job
   parent: CMUJobSASRifleman
   id: CMUJobSASAssaultRifleman
+  setPreference: false
   description: cmu-sas-assault-description
   greeting: cmu-sas-assault-greeting
   basePlaytimeTracker: true

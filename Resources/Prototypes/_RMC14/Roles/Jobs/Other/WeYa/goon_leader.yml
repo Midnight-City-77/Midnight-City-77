@@ -2,6 +2,8 @@
 - type: job
   parent: CMJobBase
   id: RMCWeYaGoonLead
+  setPreference: false
+  hidden: true
   name: rmc-job-name-pmc-bodyguard-lead
   description: rmc-ghost-role-information-pmc-description
   playTimeTracker: RMCJobWeYaGoonLead

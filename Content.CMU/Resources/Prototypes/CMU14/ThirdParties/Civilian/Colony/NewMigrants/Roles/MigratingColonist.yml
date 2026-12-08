@@ -24,7 +24,7 @@
 
   name: cmu-job-name-new-colonist 
   description: Wether by choice, necessity or force you have arrived in orbit of this colony to establish your new life on the frontier. Time to get to work.
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobReturningColonistPlaytime
   ranks:
     RMCRankCivilian: []
@@ -37,7 +37,7 @@
   accessGroups:
   - Colonist
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicMisc

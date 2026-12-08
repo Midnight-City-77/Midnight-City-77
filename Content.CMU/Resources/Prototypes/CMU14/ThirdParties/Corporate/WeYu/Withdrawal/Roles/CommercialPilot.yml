@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYCommercialPilot
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: WYCommercialPilot
@@ -39,7 +40,7 @@
   supervisors: cmu-wy-withdrawal-supervisors-pilot
   accessGroups:
   - CMUWYSecurity
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

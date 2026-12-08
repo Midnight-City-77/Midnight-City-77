@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: CMStaffOfficer
+  hidden: true
   name: cm-job-name-staff-officer
   description: cm-job-description-staff-officer
   newToJobInfo: rmc-new-to-job-staff-officer

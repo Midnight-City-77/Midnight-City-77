@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCivilianJournalist
+  hidden: true
   displayWeight: 4
   roundSide: Civilian
   roundForce: COLONY
@@ -21,7 +22,7 @@
 
   name: au14-job-name-civilianjournalist
   description: au14-job-description-civilianjournalist
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianJournalist
   ranks:
     RMCRankCivilian: []

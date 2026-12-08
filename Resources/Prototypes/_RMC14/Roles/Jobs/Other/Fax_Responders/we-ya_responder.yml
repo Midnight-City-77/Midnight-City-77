@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: CMWeYaresponder
+  setPreference: false
   name: rmc-job-name-weya-responder
   description: rmc-job-description-weya-responder
   playTimeTracker: CMJobWeYaResponder

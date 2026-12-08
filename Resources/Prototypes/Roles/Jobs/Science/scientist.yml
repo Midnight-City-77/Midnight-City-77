@@ -1,5 +1,7 @@
 - type: job
   id: Scientist
+  setPreference: false
+  hidden: true
   name: job-name-scientist
   description: job-description-scientist
   playTimeTracker: JobScientist

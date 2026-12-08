@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: RMCSPPKommissar
+  setPreference: false
   name: rmc-job-name-spp-kommissar
   description: rmc-job-description-spp-kommissar
   playTimeTracker: RMCJobSPPKommissar
@@ -89,6 +90,7 @@
 - type: job
   parent: CMJobBase
   id: RMCSPPBattalionKommissar
+  setPreference: false
   name: rmc-job-name-spp-battalion-kommissar
   description: rmc-job-description-spp-battalion-kommissar
   playTimeTracker: RMCJobSPPBattalionKommissar
@@ -160,6 +162,7 @@
 - type: job
   parent: CMJobBase
   id: RMCSPPSrBattalionKommissar
+  setPreference: false
   name: rmc-job-name-spp-sr-battalion-kommissar
   description: rmc-job-description-spp-sr-battalion-kommissar
   playTimeTracker: RMCJobSPPSrBattalionKommissar
@@ -231,6 +234,7 @@
 - type: job
   parent: CMJobBase
   id: RMCSPPRegimentalKommissar
+  setPreference: false
   name: rmc-job-name-spp-regimental-kommissar
   description: rmc-job-description-spp-regimental-kommissar
   playTimeTracker: RMCJobSPPRegimentalKommissar
@@ -302,6 +306,7 @@
 - type: job
   parent: CMJobBase
   id: RMCSPPBrigadeKommissar
+  setPreference: false
   name: rmc-job-name-spp-brigade-kommissar
   description: rmc-job-description-spp-brigade-kommissar
   playTimeTracker: RMCJobSPPBrigadeKommissar
@@ -373,6 +378,7 @@
 - type: job
   parent: CMJobBase
   id: RMCSPPDivisionKommissar
+  setPreference: false
   name: rmc-job-name-spp-division-kommissar
   description: rmc-job-description-spp-division-kommissar
   playTimeTracker: RMCJobSPPDivisionKommissar

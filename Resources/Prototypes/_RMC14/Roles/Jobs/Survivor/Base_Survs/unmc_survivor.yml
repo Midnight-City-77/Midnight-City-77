@@ -1,6 +1,8 @@
 - type: job
   parent: RMCSurvivorMilitary
   id: CMSurvivorUNMC
+  setPreference: false
+  hidden: true
   name: cm-job-name-survivor-unmc
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorUNMC

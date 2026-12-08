@@ -2,6 +2,7 @@
   parent: RMCJobRibbonBase
   displayWeight: 16
   id: AU14JobCivilianOrbitalArbiter
+  hidden: true
   roundSide: Civilian
   roundForce: ORBITAL
   roundRole: CivilianOrbitalArbiter
@@ -30,7 +31,7 @@
   supervisors: au14-job-supervisors-orbitalmanager
   startingGear: AU14GearOrbitalArbiter
   playTimeTracker: AU14JobCivilianOrbitalArbiter
-  setPreference: true
+  setPreference: false
   canBeAntag: false
   accessGroups:
   - Colonist

@@ -1,6 +1,8 @@
 - type: job
   parent: CMUJobMilitaryBaseProvost
   id: CMUJobINDFORProvostTeamLeader
+  setPreference: false
+  hidden: true
   name: cmu-job-name-corp-provost-team-leader
   description: cmu-ghost-role-information-provost-squad-description
   icon: CMUJobIconProvostTeamLeader

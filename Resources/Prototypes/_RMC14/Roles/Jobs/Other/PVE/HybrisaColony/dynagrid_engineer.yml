@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: RMCPVEDynagridEngineer
+  setPreference: false
   name: rmc-job-name-dynagrid-engineer
   description: rmc-job-description-dynagrid-engineer
   playTimeTracker: RMCJobPVEDynagridEngineer

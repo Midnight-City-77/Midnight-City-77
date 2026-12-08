@@ -1,6 +1,8 @@
 - type: job
   parent: CMUJobMilitaryBaseProvost
   id: CMUJobINDFORProvostInspectorChief
+  setPreference: false
+  hidden: true
   name: cmu-job-name-corp-provost-chief-title
   description: cmu-job-description-inspector
   icon: CMUJobIconProvostInspectorChief

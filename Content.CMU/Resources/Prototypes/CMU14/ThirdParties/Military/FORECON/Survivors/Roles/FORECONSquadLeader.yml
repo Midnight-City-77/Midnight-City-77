@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14FORECONSquadleaderBase
+  setPreference: false
   roundSide: ThirdParty
   roundForce: FORECON
   roundRole: AU14FORECONSquadleaderBase
@@ -15,6 +16,7 @@
 - type: job
   parent: AU14FORECONSquadleaderBase
   id: AU14FORECONSquadleader
+  setPreference: false
   roundSide: ThirdParty
   roundForce: FORECON
   roundRole: AU14FORECONSquadleader

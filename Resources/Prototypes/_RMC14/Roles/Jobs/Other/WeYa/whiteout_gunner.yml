@@ -1,6 +1,8 @@
 - type: job
   parent: RMCPMCWhiteout
   id: RMCPMCWhiteoutGunner
+  setPreference: false
+  hidden: true
   name: rmc-job-name-pmc-whiteout-gunner
   startingGear: RMCPMCWhiteoutGunner
   spawnMenuRoleName: WEYA Whiteout Combat Gunner Unit

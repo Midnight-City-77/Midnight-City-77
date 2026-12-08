@@ -1,6 +1,8 @@
 - type: job
   parent: RMCSurvivorPMCBase
   id: RMCSurvivorSolarisPMCLeader
+  setPreference: false
+  hidden: true
   name: rmc-job-name-pmc-leader
   ranks:
     RMCRankWeYaTeamLeader: []

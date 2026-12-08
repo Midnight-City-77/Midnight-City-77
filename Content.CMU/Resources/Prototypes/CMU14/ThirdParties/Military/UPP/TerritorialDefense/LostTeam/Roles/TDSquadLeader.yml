@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14UPPTerritorialDefenseSquadLeader
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UPP_TD
   roundRole: AU14UPPTerritorialDefenseSquadLeader
@@ -59,7 +60,7 @@
   supervisors: cm-job-name-platoon-commander
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicTDThirdparty

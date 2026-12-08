@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorSecurity
   id: RMCSurvivorFiorinaRiotInProgressCMBRiotControlTeamLeader
+  setPreference: false
+  hidden: true
   name: rmc-job-name-bureau-riot-control-team-leader
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorSecurity

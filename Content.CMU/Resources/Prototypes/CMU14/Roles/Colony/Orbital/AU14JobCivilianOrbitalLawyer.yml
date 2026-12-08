@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCivilianOrbitalLawyer
+  hidden: true
   roundSide: Civilian
   roundForce: ORBITAL
   roundRole: CivilianOrbitalLawyer
@@ -29,7 +30,7 @@
   supervisors: au14-job-supervisors-orbital
   startingGear: AU14GearOrbitalLawyer
   playTimeTracker: AU14JobCivilianOrbitalLawyer
-  setPreference: true
+  setPreference: false
   accessGroups:
   - Colonist
   - auorbitallaw

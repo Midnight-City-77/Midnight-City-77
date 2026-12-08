@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobFORECONSpotterBase
+  setPreference: false
   name: au14-job-name-forecon-spotter
   description: rmc-job-description-forecon-detachment
   playTimeTracker: AU14FORECONSpotterDetachment
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14JobFORECONSpotterBase
   id: AU14FORECONSpotterDetachment
+  setPreference: false
   roundSide: ThirdParty
   roundForce: FORECON
   roundRole: AU14FORECONSpotterDetachment
@@ -49,7 +51,7 @@
   supervisors: au14-job-supervisors-platco
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicFORECON

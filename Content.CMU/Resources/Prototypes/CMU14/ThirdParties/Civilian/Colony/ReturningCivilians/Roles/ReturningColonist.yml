@@ -22,7 +22,7 @@
 
   name: au14-job-name-civiliancolonist
   description: au14-job-description-civiliancolonist
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobReturningColonist
   ranks:
     RMCRankCivilian: []
@@ -35,7 +35,7 @@
   accessGroups:
   - Colonist
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicMisc

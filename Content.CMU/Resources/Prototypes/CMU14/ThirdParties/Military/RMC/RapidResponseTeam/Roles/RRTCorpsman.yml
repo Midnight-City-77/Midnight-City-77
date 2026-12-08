@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14RMCRRTCorpsman
+  setPreference: false
   roundSide: ThirdParty
   roundForce: RMC
   roundRole: AU14RMCRRTCorpsman
@@ -37,7 +38,7 @@
   supervisors: au-14-job-name-rmcrrt-commander
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicRMCRRT

@@ -127,8 +127,8 @@
 - type: job
   parent: AU14JobSquadCombatTechBase
   id: AU14JobGOVFORSquadCombatTech
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: roleLoadout
@@ -148,6 +148,8 @@
 - type: job
   parent: AU14JobSquadCombatTechBase
   id: AU14JobOPFORSquadCombatTech
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORCT"
@@ -187,6 +189,8 @@
 - type: job
   parent: AU14JobSquadCombatTechBase
   id: AU14JobGOVFORSquadCombatTechRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   name: au14-job-name-govforsquadcombattechRMC
   spawnMenuRoleName: Combat Technician (TWE RMC)
@@ -204,6 +208,8 @@
 - type: job
   parent: AU14JobSquadCombatTechBase
   id: AU14JobGOVFORSquadCombatTechUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   spawnMenuRoleName: Combat Technician (UPP)
   ranks:
@@ -224,6 +230,8 @@
 - type: job
   parent: AU14JobSquadCombatTechBase
   id: AU14JobGOVFORSquadCombatTechWYPMC
+  setPreference: false
+  hidden: true
   roundForce: WYPMC
   name: PMC Combat Technician
   spawnMenuRoleName: Combat Technician (WYPMC)

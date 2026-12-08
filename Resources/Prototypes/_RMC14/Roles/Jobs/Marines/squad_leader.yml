@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobSquadBase
   id: CMSquadLeader
+  hidden: true
   name: cm-job-name-squad-leader
   description: cm-job-description-squad-leader
   setPreference: false

@@ -90,13 +90,15 @@
 - type: job
   parent: AU14JobOfficerIntelBase
   id: AU14JobGOVFOROfficerIntel
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: job
   parent: AU14JobOfficerIntelBase
   id: AU14JobOPFOROfficerIntel
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORIO"
@@ -183,6 +185,8 @@
 - type: job
   parent: AU14JobOfficerIntelBase
   id: AU14JobGOVFOROfficerIntelCMBCIU
+  setPreference: false
+  hidden: true
   roundForce: CMBCIU
   name: Intelligence Officer
   spawnMenuRoleName: Intelligence Officer (CMBCIU)
@@ -192,6 +196,8 @@
 - type: job
   parent: AU14JobOfficerIntelBase
   id: AU14JobGOVFOROfficerIntelRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   name: au14-job-name-govforintelRMC
   spawnMenuRoleName: Intelligence Officer (TWE RMC)
@@ -199,6 +205,8 @@
 - type: job
   parent: AU14JobOfficerIntelBase
   id: AU14JobGOVFOROfficerIntelUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   requirements:
   - !type:RoleTimeRequirement
@@ -216,6 +224,8 @@
 - type: job
   parent: AU14JobOfficerIntelBase
   id: AU14JobGOVFOROfficerIntelWYPMC
+  setPreference: false
+  hidden: true
   roundForce: WYPMC
   requirements:
   - !type:RoleTimeRequirement

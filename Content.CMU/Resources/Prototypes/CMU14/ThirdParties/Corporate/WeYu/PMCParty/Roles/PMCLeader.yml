@@ -2,6 +2,7 @@
   parent: CMJobBase
   displayWeight: 13
   id: AU14JobWYPMCPartyLeader #m41a/2
+  setPreference: false
   chevrons:
     CMURankWYPMCTeamLeader:
       entity: CMUChevronWYPMCTeamLeader
@@ -52,7 +53,7 @@
   - AUPrisonStaff
   access:
   - CMUAccessWYArmory
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

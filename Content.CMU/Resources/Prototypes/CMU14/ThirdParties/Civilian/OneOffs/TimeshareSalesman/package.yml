@@ -23,7 +23,7 @@
 
   name: cmu-job-name-timeshares-salesperson
   description: You are a timeshares salesperson sent to the frontier to sell vacation packages. You travel from colony to colony trying to convince people to buy into shared properties.
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianDeliveryPizzaBoy
   ranks:
     RMCRankCivilian: []
@@ -35,7 +35,7 @@
   accessGroups:
   - Colonist
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicMisc

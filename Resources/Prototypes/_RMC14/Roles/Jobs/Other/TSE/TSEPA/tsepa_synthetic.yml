@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: RMCJobTSEPASynthetic
+  setPreference: false
   name: rmc-job-name-tsepa-synth
   description: rmc-job-description-tsepa-synth
   playTimeTracker: RMCJobTSEPASynthetic

@@ -1,0 +1,41 @@
+# Midnight City: Civilians
+# Tier: Misc
+
+- type: job
+  parent: CMJobBase
+  id: MCCivilian
+  name: mc-job-name-civilian
+  description: mc-job-description-civilian
+  setPreference: true
+  playTimeTracker: MCJobCivilian
+  weight: 1
+  startingGear: MCGearCivilian
+  icon: "CMJobIconMessTech"
+  supervisors: cm-job-supervisors-mc-civilians
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 1
+        RMCSkillDomestics: 2
+        RMCSkillEndurance: 1
+        RMCSkillMedical: 1
+        RMCSkillPowerLoader: 1
+        RMCSkillVehicles: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-civilian
+
+- type: startingGear
+  id: MCGearCivilian
+  equipment:
+    jumpsuit: CMJumpsuitSPPCiv1
+    gloves: CMHandsBrown
+    shoes: CMBootsBrown
+    ears: CMHeadset
+    id: CMIDCardColonist
+
+- type: playTimeTracker
+  id: MCJobCivilian
+  isHumanoid: true

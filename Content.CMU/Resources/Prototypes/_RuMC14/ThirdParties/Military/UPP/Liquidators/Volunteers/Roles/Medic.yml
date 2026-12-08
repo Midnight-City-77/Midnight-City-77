@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: RuMCUPPLiquidatorMedic
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UPP
   roundRole: RuMCUPPLiquidatorMedic
@@ -77,7 +78,7 @@
   supervisors: au14-job-supervisors-govfor
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: RuMCBaseMobSpeciesOrganicUPPBEAR

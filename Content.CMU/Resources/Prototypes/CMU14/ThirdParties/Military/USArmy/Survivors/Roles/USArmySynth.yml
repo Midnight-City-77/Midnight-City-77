@@ -1,6 +1,7 @@
 - type: job
   parent: AU14USArmySynthBase
   id: AU14USArmySynth
+  setPreference: false
   roundSide: ThirdParty
   roundForce: USARMY
   roundRole: AU14USArmySynth

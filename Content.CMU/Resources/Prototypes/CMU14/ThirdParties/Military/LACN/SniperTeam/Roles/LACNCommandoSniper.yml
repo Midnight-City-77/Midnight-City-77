@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14LACNCommandoSniper
+  setPreference: false
   roundSide: ThirdParty
   roundForce: LACN
   roundRole: AU14LACNCommandoSniper

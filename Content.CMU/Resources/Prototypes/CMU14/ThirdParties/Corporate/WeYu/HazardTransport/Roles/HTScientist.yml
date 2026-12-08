@@ -1,6 +1,7 @@
 - type: job
   parent: AU14JobCivilianScientistBase
   id: AU14JobWYHTScientist
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: WYHTScientist
@@ -41,7 +42,7 @@
   accessGroups:
   - Colonist
   - CMUWYResearch
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

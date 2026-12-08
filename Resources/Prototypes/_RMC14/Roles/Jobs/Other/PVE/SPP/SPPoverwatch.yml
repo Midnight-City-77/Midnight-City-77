@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: RMCSPPPlatCoPVE
+  setPreference: false
   name: rmc-job-name-spp-overwatch
   description: rmc-ghost-role-information-spp-pve-description
   playTimeTracker: RMCJobSPPPlatCoPVE

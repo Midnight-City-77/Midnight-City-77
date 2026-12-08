@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCivilianMiner
+  hidden: true
   displayWeight: 4
   roundSide: Civilian
   roundForce: COLONY
@@ -21,7 +22,7 @@
 
   name: au14-job-name-civilianminer
   description: au14-job-description-civilianminer
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianMiner
   ranks:
     RMCRankCivilian: []

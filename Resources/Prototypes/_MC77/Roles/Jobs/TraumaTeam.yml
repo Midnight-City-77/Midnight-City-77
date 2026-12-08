@@ -1,0 +1,173 @@
+# Midnight City: Trauma Team
+# Tier: Minor
+
+# Trauma Team Dispatcher
+- type: job
+  parent: CMJobBase
+  id: MCTraumaTeamDispatcher
+  name: mc-job-name-trauma-team-dispatcher
+  description: mc-job-description-trauma-team-dispatcher
+  setPreference: true
+  playTimeTracker: MCJobTraumaTeamDispatcher
+  weight: 4
+  startingGear: MCGearTraumaTeamDispatcher
+  icon: "CMJobIconIntelOfficer"
+  supervisors: cm-job-supervisors-mc-trauma-team
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillFirearms: 1
+        RMCSkillIntel: 2
+        RMCSkillJtac: 2
+        RMCSkillMedical: 2
+        RMCSkillOverwatch: 2
+        RMCSkillPolice: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-trauma-team-dispatcher
+
+# Trauma Team Commander
+- type: job
+  parent: CMJobBase
+  id: MCTraumaTeamCommander
+  name: mc-job-name-trauma-team-commander
+  description: mc-job-description-trauma-team-commander
+  setPreference: true
+  playTimeTracker: MCJobTraumaTeamCommander
+  weight: 5
+  startingGear: MCGearTraumaTeamCommander
+  icon: "CMJobIconCMO"
+  joinNotifyCrew: true
+  supervisors: cm-job-supervisors-mc-trauma-team
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillEndurance: 1
+        RMCSkillFirearms: 2
+        RMCSkillJtac: 3
+        RMCSkillLeadership: 3
+        RMCSkillMedical: 2
+        RMCSkillOverwatch: 1
+        RMCSkillPolice: 1
+        RMCSkillSurgery: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-trauma-team-commander
+
+# Trauma Team Security
+- type: job
+  parent: CMJobBase
+  id: MCTraumaTeamSecurity
+  name: mc-job-name-trauma-team-security
+  description: mc-job-description-trauma-team-security
+  setPreference: true
+  playTimeTracker: MCJobTraumaTeamSecurity
+  weight: 3
+  startingGear: MCGearTraumaTeamSecurity
+  icon: "CMJobIconMilitaryPolice"
+  supervisors: cm-job-supervisors-mc-trauma-team
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 1
+        RMCSkillCqc: 2
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 3
+        RMCSkillFireman: 1
+        RMCSkillMedical: 1
+        RMCSkillPolice: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-trauma-team-security
+
+# Trauma Team Medic
+- type: job
+  parent: CMJobBase
+  id: MCTraumaTeamMedic
+  name: mc-job-name-trauma-team-medic
+  description: mc-job-description-trauma-team-medic
+  setPreference: true
+  playTimeTracker: MCJobTraumaTeamMedic
+  weight: 3
+  startingGear: MCGearTraumaTeamMedic
+  icon: "CMJobIconDoctor"
+  supervisors: cm-job-supervisors-mc-trauma-team
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 1
+        RMCSkillFireman: 3
+        RMCSkillMedical: 4
+        RMCSkillSurgery: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-trauma-team-medic
+
+- type: startingGear
+  id: MCGearTraumaTeamDispatcher
+  equipment:
+    jumpsuit: CMJumpsuitMarineMedic
+    gloves: CMHandsBlackInsulated
+    shoes: CMBootsBlack
+    ears: CMHeadsetMedical
+    id: CMIDCardNurse
+
+- type: startingGear
+  id: MCGearTraumaTeamCommander
+  equipment:
+    jumpsuit: CMJumpsuitCMO
+    outerClothing: RMCArmorPMCRiot
+    head: RMCArmorHelmetParamedic
+    gloves: CMHandsLatex
+    shoes: CMBootsBlack
+    ears: CMHeadsetSeniorCommand
+    id: CMIDCardCMO
+    pocket1: RMCPouchGeneralLarge
+
+- type: startingGear
+  id: MCGearTraumaTeamSecurity
+  equipment:
+    jumpsuit: CMJumpsuitMarineFormal
+    outerClothing: RMCArmorSecurity
+    head: RMCArmorHelmetSecurity
+    gloves: CMHandsBlackMarine
+    shoes: CMBootsBlack
+    ears: CMHeadset
+    id: CMIDCardMilitaryPolice
+    pocket1: RMCPouchGeneralLarge
+
+- type: startingGear
+  id: MCGearTraumaTeamMedic
+  equipment:
+    jumpsuit: CMJumpsuitMarineMedic
+    outerClothing: CMArmorM4PMCLight
+    head: RMCArmorHelmetParamedic
+    gloves: CMHandsLatex
+    shoes: CMBootsBlack
+    ears: CMHeadsetMedical
+    id: CMIDCardDoctor
+
+- type: playTimeTracker
+  id: MCJobTraumaTeamDispatcher
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobTraumaTeamCommander
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobTraumaTeamSecurity
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobTraumaTeamMedic
+  isHumanoid: true

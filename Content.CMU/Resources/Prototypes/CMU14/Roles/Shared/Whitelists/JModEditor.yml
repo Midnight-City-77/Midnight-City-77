@@ -4,6 +4,7 @@
 - type: job
   parent: CMJobBase
   id: JModEditor
+  setPreference: false
   name: JMod Editor
   playTimeTracker: JModEditor
   whitelisted: true

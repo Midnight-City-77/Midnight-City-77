@@ -2,6 +2,7 @@
   parent: CMJobBase
   displayWeight: 17
   id: AU14JobIPIEPPO
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: IPIEPPO
@@ -47,7 +48,7 @@
   - auadmin
   - AUPrisonStaff
   - CMUWYSecurity
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

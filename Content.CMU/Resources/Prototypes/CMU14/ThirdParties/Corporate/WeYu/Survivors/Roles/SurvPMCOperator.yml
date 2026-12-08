@@ -1,6 +1,7 @@
 - type: job
   parent: AU14JobWYPMCPartyContractorBase
   id: AU14JobWYSurvPMC
+  setPreference: false
   chevrons:
     CMURankWYPMCOperator:
       entity: CMUChevronWYPMCOperator
@@ -43,7 +44,7 @@
   accessGroups:
   - CMUWYSecurity
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

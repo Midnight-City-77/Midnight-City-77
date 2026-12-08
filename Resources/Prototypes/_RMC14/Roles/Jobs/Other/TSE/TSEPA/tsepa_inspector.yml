@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: RMCTSEPAInspector
+  setPreference: false
   name: rmc-job-name-tsepa-inspector
   description: rmc-job-description-tsepa-inspector
   playTimeTracker: RMCJobTSEPAInspector

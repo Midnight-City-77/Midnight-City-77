@@ -4,12 +4,7 @@
   name: au14-department-ambassadors
   description: au14-department-ambassadors-description
   color: "#e3ce94"
-  roles:
-    - AU14JobCivilianAmbassadorUPP
-    - AU14JobCivilianAmbassadorUA
-    - AU14JobCivilianAmbassadorTWE
-    - AU14JobCivilianAmbassadorICSC
-    - AU14JobCivilianAmbassadorCCA
+  roles: []
   departmentRadio: null
   headOfDepartment: null
   faction: colonist

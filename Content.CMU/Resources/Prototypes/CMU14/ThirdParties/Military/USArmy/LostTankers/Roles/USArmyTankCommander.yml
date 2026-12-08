@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14USArmyTankCommander
+  setPreference: false
   roundSide: ThirdParty
   roundForce: USARMY
   roundRole: AU14USArmyTankCommander
@@ -48,7 +49,7 @@
   supervisors: au14-job-supervisors-govfor
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicUSArmy

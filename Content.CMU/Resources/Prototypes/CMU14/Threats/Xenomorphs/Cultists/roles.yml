@@ -47,7 +47,7 @@
     preset: AU14LanguagePresetXenoCultist
   name: cm-cultist-name
   description: cm-cultist-description
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCultist
   ranks:
     RMCRankCivilian: []
@@ -59,7 +59,7 @@
   accessGroups:
   - Colonist
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicCultist

@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMTSEResponder
+  setPreference: false
   name: rmc-job-name-tse-responder
   description: rmc-job-description-tse-responder
   playTimeTracker: CMJobTSEResponder

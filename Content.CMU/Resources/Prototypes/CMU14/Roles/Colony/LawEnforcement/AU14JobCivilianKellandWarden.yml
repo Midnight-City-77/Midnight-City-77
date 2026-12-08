@@ -2,6 +2,7 @@
   parent: CMJobBase
   displayWeight: 18
   id: AU14JobCivilianKellandWarden
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: CivilianKellandWarden

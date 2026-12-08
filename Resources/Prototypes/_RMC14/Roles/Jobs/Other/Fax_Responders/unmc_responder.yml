@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: RMCUNMCResponder
+  setPreference: false
   name: rmc-job-name-unmc-responder
   description: rmc-job-description-unmc-responder
   playTimeTracker: CMJobUNMCResponder

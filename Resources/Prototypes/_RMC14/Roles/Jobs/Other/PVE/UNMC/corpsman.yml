@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobSquadBase
   id: CMPVEHospitalCorpsman
+  setPreference: false
   name: cm-job-name-hospital-corpsman
   description: cm-job-description-hospital-corpsman
   playTimeTracker: CMJobPVEHospitalCorpsman

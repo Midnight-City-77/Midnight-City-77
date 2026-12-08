@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14FORECONRiflemanBase
+  setPreference: false
   name: cm-job-name-rifleman
   description: au14-job-description-govforadvisor
   playTimeTracker: AU14JobFORECONRifleman
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14FORECONRiflemanBase
   id: AU14FORECONRifleman
+  setPreference: false
   roundSide: ThirdParty
   roundForce: FORECON
   roundRole: AU14FORECONRifleman

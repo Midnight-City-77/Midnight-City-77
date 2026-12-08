@@ -165,8 +165,8 @@
 - type: job
   parent: AU14JobDCCBase
   id: AU14JobGOVFORDCC
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: roleLoadout
@@ -186,6 +186,8 @@
 - type: job
   parent: AU14JobDCCBase
   id: AU14JobOPFORDCC
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORDCC"
@@ -227,6 +229,8 @@
 - type: job
   parent: AU14JobDCCBase
   id: AU14JobGOVFORDCCRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   name: au14-job-name-govfordccRMC
   spawnMenuRoleName: Dropship Crew Chief (TWE RMC)
@@ -248,6 +252,8 @@
 - type: job
   parent: AU14JobDCCBase
   id: AU14JobGOVFORDCCUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   name: Dropship Crew Chief
   spawnMenuRoleName: Dropship Crew Chief (UPP)
@@ -265,6 +271,8 @@
 - type: job
   parent: AU14JobDCCBase
   id: AU14JobGOVFORDCCWYPMC
+  setPreference: false
+  hidden: true
   roundForce: WYPMC
   name: PMC Crew Chief
   spawnMenuRoleName: Dropship Crew Chief (WYPMC)

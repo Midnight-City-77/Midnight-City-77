@@ -1,6 +1,7 @@
 - type: job
   parent: RMCSurvivorForeconBase
   id: RMCSurvivorForeconRifleman
+  setPreference: false
   name: cm-job-name-rifleman
   icon: "RMCJobIconForeconRifleman"
   spawnMenuRoleName: FORECON Rifleman (Survivor)

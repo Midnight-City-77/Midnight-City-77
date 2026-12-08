@@ -1,6 +1,8 @@
 - type: job
   parent: CMJobBase
   id: CMMessTech
+  setPreference: false
+  hidden: true
   name: cm-job-name-messtech
   description: cm-job-description-messtech
   playTimeTracker: CMJobMessTech

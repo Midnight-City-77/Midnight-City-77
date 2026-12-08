@@ -97,8 +97,8 @@
 - type: job
   parent: AU14JobGOVFORCombatCorrespondentBase
   id: AU14JobGOVFORCombatCorrespondent
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: roleLoadout
@@ -253,6 +253,8 @@
 - type: job
   parent: AU14JobGOVFORCombatCorrespondentBase
   id: AU14JobOPFORCombatCorrespondent
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORRifleman"

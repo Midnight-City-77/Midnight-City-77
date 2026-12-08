@@ -1,6 +1,8 @@
 - type: job
   parent: AU14JobPARTSPartyContractorBase
   id: AU14JobPARTPilot
+  setPreference: false
+  hidden: true
   chevrons:
     AU14RankPrDPilot:
       entity: AU14ChevronPrDPilot

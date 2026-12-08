@@ -1,6 +1,8 @@
 - type: job
   parent: RMCJobRibbonBase
   id: CMSurvivor
+  setPreference: false
+  hidden: true
   name: cm-job-name-survivor
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivor

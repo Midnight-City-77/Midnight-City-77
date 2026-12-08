@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14MSGCommander
+  setPreference: false
   roundSide: ThirdParty
   roundForce: USCM
   roundRole: AU14MSGCommander

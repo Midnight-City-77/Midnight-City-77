@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMSurvivorTrucker
   id: RMCSurvivorKutjevoTrucker
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-kutjevo-trucker
   description: cm-job-description-survivor
   startingGear: RMCGearSurvivorKutjevoTrucker

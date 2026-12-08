@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorDoctor
   id: CMSurvivorLV624CorporateDomeGoonMedic
+  setPreference: false
+  hidden: true
   name: rmc-job-name-pmc-corporate-goon-medic
   description: cm-job-description-survivor
   spawnMenuRoleName: We-Ya Goon Medic (Survivor Special)

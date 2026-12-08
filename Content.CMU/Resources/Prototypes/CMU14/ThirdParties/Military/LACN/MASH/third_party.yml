@@ -29,6 +29,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobLACNMASHCMO
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -113,6 +114,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobLACNMASHDoctor
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -197,6 +199,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobLACNMASHNurse
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -281,6 +284,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobLACNMASHRifleman
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

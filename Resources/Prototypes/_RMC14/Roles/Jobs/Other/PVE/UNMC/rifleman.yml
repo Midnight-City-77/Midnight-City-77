@@ -1,6 +1,7 @@
 - type: job
   parent: CMRifleman
   id: CMPVERifleman
+  setPreference: false
   playTimeTracker: CMJobPVERifleman
   ranks:
     RMCRankPrivate: []

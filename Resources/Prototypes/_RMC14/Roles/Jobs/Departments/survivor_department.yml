@@ -5,15 +5,6 @@
   name: department-CMSurvivor
   description: cm-department-Survivor-description
   color: "#C38312"
-  roles:
-  - RMCJobSyntheticColony
-  - CMSurvivor
-  - CMSurvivorDoctor
-  - CMSurvivorEngineer
-  - CMSurvivorSecurity
-  - CMSurvivorScientist
-  - CMSurvivorCorporate
-  - RMCSurvivorCommandingOfficer
-  - RMCSurvivorMilitary
+  roles: []
   departmentRadio: null
   headOfDepartment: null

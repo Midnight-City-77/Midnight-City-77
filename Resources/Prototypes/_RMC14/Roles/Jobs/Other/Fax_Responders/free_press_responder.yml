@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: CMFreePressResponder
+  setPreference: false
   name: rmc-job-name-free-press-responder
   description: rmc-job-description-free-press-responder
   playTimeTracker: CMJobFreePressResponder

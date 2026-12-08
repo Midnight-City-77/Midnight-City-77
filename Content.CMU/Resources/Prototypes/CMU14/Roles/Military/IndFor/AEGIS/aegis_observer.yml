@@ -1,6 +1,8 @@
 - type: job
   parent: CMUJobBaseAegis
   id: CMUJobAegisObserver
+  setPreference: false
+  hidden: true
   name: cmu-job-name-aegis-observer
   description: cmu-job-description-aegis-observer
   startingGear: CMUGearAegisObserver

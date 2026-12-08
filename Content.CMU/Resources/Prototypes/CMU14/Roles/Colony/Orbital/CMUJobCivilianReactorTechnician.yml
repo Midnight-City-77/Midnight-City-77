@@ -2,12 +2,13 @@
   parent: RMCJobRibbonBase
   displayWeight: 12
   id: CMUJobColonyReactorTechnician
+  hidden: true
   name: cmu-colony-name-reactor-technician
   description: cmu-colony-description-reactor-technician
   roundSide: Civilian
   roundForce: COLONY
   roundRole: ColonyReactorTechnician
-  setPreference: true
+  setPreference: false
   startingGear: CMUGearColonyReactorTechnician
   icon: AU14JobIconColonyColonist
   supervisors: cmu-colony-supervisors-colonist

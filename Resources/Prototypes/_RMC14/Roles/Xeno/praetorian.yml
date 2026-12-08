@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMJobXenoBase
   id: CMXenoPraetorian
+  setPreference: false
+  hidden: true
   name: cm-job-name-xeno-praetorian
   playTimeTracker: CMJobXenoPraetorian
 

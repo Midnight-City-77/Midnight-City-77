@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobPMCWhiteoutGunner
+  setPreference: false
   chevrons:
     CMURankWYCommandoGunner:
       entity: CMUChevronWYCommandoGunner
@@ -80,7 +81,7 @@
   supervisors: cmu-whiteout-leader
   accessGroups:
   - CMUWYCommand
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

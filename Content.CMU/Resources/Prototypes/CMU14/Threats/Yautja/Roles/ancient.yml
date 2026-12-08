@@ -4,6 +4,8 @@
 - type: job
   parent: CMUYautjaHunter
   id: CMUYautjaAncient
+  setPreference: false
+  hidden: true
   name: cmu-yautja-job-name-ancient
   description: cmu-yautja-job-description-ancient
   playTimeTracker: CMUYautjaHunter

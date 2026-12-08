@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobCCAFSectionCommander
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

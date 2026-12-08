@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: RMCPMCMedic
+  setPreference: false
   name: rmc-job-name-pmc-medic
   description: rmc-ghost-role-information-pmc-description
   playTimeTracker: RMCJobPMCMedic

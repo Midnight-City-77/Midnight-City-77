@@ -4,6 +4,7 @@
   parent: AU14JobLEOBase
   displayWeight: 14
   id: AU14JobCivilianCMBDetective
+  hidden: true
   roundSide: Civilian
   roundForce: CMB
   roundRole: CivilianCMBDeputy
@@ -29,7 +30,7 @@
 
   name: au14-job-name-civiliancmbdetective
   description: au14-job-description-civiliancmbdetective
-  setPreference: true
+  setPreference: false
   canBeAntag: false
   requirements:
   - !type:OverallPlaytimeRequirement

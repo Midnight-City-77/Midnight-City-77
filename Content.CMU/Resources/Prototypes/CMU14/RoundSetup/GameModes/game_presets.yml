@@ -17,6 +17,7 @@
   rules:
   - AuVoteRule
   - ColonyAntags
+  - MC77AddRoster
 
 - type: gamePreset
   id: DistressSignal
@@ -55,6 +56,9 @@
   - AuVoteRule
   - PlatoonSpawn
   - RemoveAllJobs
+  # MC77AddRoster has no shipFaction, and in a Distress round a no-faction AddJobsRule zeroes every
+  # station job before adding its own: it has to run right after RemoveAllJobs, before the govfor rules.
+  - MC77AddRoster
   - AddGovfor
   - AddGovforAuxiliaryStaffDistress
   - DistressAntags
@@ -86,6 +90,7 @@
   - AddClf
   - ColonyAntags
   - InsWinConditionsRule
+  - MC77AddRoster
 
 - type: gamePreset
   id: ForceOnForce
@@ -118,6 +123,8 @@
   - AddColonist
   - FoFAntags
   - FoFTimeLimitRule
+  # ForceOnForce only deals GOVFOR/OPFOR roles (AssignForceOnForceJobs skips any job whose roundSide
+  # is neither), so the MC77 roster has nothing it can fill here.
 
 - type: gamePreset
   id: Jailbreak

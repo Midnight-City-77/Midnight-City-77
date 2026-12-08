@@ -103,8 +103,8 @@
 - type: job
   parent: CMUJobDroneOperatorBase
   id: CMUJobGOVFORDroneOperator
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
   ignoreAllegiance: true
 
@@ -139,6 +139,8 @@
 - type: job
   parent: CMUJobDroneOperatorBase
   id: CMUJobOPFORDroneOperator
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORRifleman"

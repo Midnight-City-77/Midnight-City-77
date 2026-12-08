@@ -1,6 +1,7 @@
 - type: job
   parent: AU14JobCivilianCorporateLiaisonBase
   id: AU14JobCivilianCorporateLiaisonSurv
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: CivilianCorporateLiaisonSurv
@@ -51,7 +52,7 @@
   access:
   - AU14AccessCorporateWEYULiaison
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

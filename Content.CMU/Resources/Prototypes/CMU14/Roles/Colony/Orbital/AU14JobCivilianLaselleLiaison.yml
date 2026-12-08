@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCivilianLaselleLiaison
+  hidden: true
   displayWeight: 16
   roundSide: Civilian
   roundForce: LASELLE
@@ -42,7 +43,7 @@
     traits:
     - CMUAlcoholic
     - CMUDrugAddict
-  setPreference: true
+  setPreference: false
   ranks:
     AU14RankLBSeniorExecutive:
     - !type:RoleTimeRequirement

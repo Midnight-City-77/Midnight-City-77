@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: CMHEFAShrapnelsworn
+  setPreference: false
   name: rmc-job-name-hefa-grandmaster
   description: rmc-ghost-name-hefa-friendly-shrapnelsworn
   playTimeTracker: CMJobHEFAShrapnelsworn

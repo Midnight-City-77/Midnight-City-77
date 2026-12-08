@@ -1,6 +1,7 @@
 - type: job
   parent: AU14USArmyCETBase
   id: AU14USArmyCET
+  setPreference: false
   roundSide: ThirdParty
   roundForce: USARMY
   roundRole: AU14USArmyCET

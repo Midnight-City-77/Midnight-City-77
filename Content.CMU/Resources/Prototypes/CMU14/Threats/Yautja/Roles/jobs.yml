@@ -8,12 +8,13 @@
 - type: job
   parent: CMUYautjaJobBase
   id: CMUYautjaHunter
+  setPreference: false
   name: cmu-yautja-job-name-hunter
   description: cmu-yautja-job-description-hunter
   playTimeTracker: CMUYautjaHunter
   icon: CMUYautjaJobIcon
   joinNotifyCrew: false
-  hidden: false
+  hidden: true
   canBeAntag: false
   whitelisted: true
   jobEntity: CMUMobYautja
@@ -32,6 +33,7 @@
 - type: job
   parent: CMUYautjaJobBase
   id: CMUYautjaHellhound
+  setPreference: false
   name: cmu-yautja-job-name-hellhound
   description: cmu-yautja-job-description-hellhound
   playTimeTracker: CMUYautjaHellhound
@@ -48,6 +50,7 @@
 - type: job
   parent: CMUYautjaJobBase
   id: CMUYautjaYoungblood
+  setPreference: false
   name: cmu-yautja-job-name-youngblood
   description: cmu-yautja-job-description-youngblood
   playTimeTracker: CMUYautjaYoungblood
@@ -66,6 +69,7 @@
 - type: job
   parent: CMUYautjaJobBase
   id: CMUYautjaBadBlood
+  setPreference: false
   name: cmu-yautja-job-name-badblood
   description: cmu-yautja-job-description-badblood
   playTimeTracker: CMUYautjaBadBlood
@@ -84,6 +88,7 @@
 - type: job
   parent: CMUYautjaJobBase
   id: CMUYautjaMilitaryCasteSoldier
+  setPreference: false
   name: cmu-yautja-job-name-military-soldier
   description: cmu-yautja-job-description-military-soldier
   playTimeTracker: CMUYautjaMilitaryCasteSoldier
@@ -102,6 +107,7 @@
 - type: job
   parent: CMUYautjaJobBase
   id: CMUYautjaMilitaryCasteEnforcer
+  setPreference: false
   name: cmu-yautja-job-name-military-enforcer
   description: cmu-yautja-job-description-military-enforcer
   playTimeTracker: CMUYautjaMilitaryCasteEnforcer

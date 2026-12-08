@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUPPLineLeader
+  setPreference: false
   chevrons:
     UPP_Sergeant:
       entity: AU14ChevronUPPNISergeant
@@ -45,7 +46,7 @@
   supervisors: cmu-uppline-leader
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: CMUBaseMobSpeciesUPPLine

@@ -29,6 +29,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUPPMilitsiyaLead
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty
@@ -103,6 +104,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobUPPMilitsioner
+  setPreference: false
   roundSide: ThirdParty
   roundProfiles:
   - AU14RoundJobProfileThirdParty

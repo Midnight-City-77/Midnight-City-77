@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: RMCJobRibbonBase
   id: CMCorrespondent
+  setPreference: false
+  hidden: true
   name: cm-job-name-correspondent
   description: cm-job-description-correspondent
   playTimeTracker: CMJobCorrespondent

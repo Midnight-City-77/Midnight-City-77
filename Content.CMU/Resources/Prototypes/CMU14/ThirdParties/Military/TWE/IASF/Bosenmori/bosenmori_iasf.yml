@@ -51,24 +51,28 @@
 - type: job
   parent: AU14IASFSurvTeamLead
   id: AU14IASFSurvTeamLeadBosenmori
+  setPreference: false
   startingGear: AU14RMCGearIASFTeamLeadBosenmori
   hidden: true
 
 - type: job
   parent: AU14IASFSurvRifleman
   id: AU14IASFSurvRiflemanBosenmori
+  setPreference: false
   startingGear: AU14RMCGearIASFRifleBosenmori
   hidden: true
 
 - type: job
   parent: AU14IASFsurvMedicalTechnician
   id: AU14IASFSurvMedicalTechnicianBosenmori
+  setPreference: false
   startingGear: AU14RMCGearParaMedicalTechnicianBosenmori
   hidden: true
 
 - type: job
   parent: AU14IASFSurvCombatEngineer
   id: AU14IASFSurvCombatEngineerBosenmori
+  setPreference: false
   startingGear: AU14RMCGearParaAssaultEngineerBosenmori
   hidden: true
 
@@ -157,6 +161,7 @@
 - type: job
   parent: AU14IASFSurvPilot
   id: AU14IASFSurvPilotBosenmori
+  setPreference: false
   startingGear: AU14RMCGearIASFPilotBosenmori
   hidden: true
 

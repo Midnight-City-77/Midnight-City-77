@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivor
   id: CMJobSurvivorArmedPoliceOfficer
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-armed-police-officer
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorSecurity

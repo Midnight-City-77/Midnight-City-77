@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobColonyPMCMedic
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: ColonyPMCMedic
@@ -18,7 +19,7 @@
       state: colonist
   name: cmu-colony-name-pmc-medic
   description: cmu-colony-description-pmc-medic
-  setPreference: true
+  setPreference: false
   playTimeTracker: CMUJobColonyPMCMedic
   ranks:
     RMCRankCivilian: []

@@ -110,8 +110,8 @@
 - type: job
   parent: AU14JobadvisorBase
   id: AU14JobGOVFORadvisor
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
   special:
   - !type:AddComponentSpecial
@@ -122,6 +122,8 @@
 - type: job
   parent: AU14JobadvisorBase
   id: AU14JobOPFORadvisor
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORAdvisor"
@@ -224,6 +226,8 @@
 - type: job
   parent: AU14JobadvisorBase
   id: AU14JobGOVFORadvisorRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   spawnMenuRoleName: Advisor (TWE RMC)
   ranks:
@@ -236,6 +240,8 @@
 - type: job
   parent: AU14JobadvisorBase
   id: AU14JobGOVFORadvisorUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   spawnMenuRoleName: Advisor (UPP)
   ranks:

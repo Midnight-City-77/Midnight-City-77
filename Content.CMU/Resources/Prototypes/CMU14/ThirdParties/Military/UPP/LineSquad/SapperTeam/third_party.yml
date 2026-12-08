@@ -4,6 +4,7 @@
 - type: job
   parent: CMUJobUPPLineSapper
   id: CMUJobUPPSapperLead
+  setPreference: false
   name: cmu-job-title-upp-sapper-lead
   startingGear: CMUGearUPPSapperLead
   spawnMenuRoleName: UPP Senior Sapper (Sapper Team)
@@ -40,6 +41,7 @@
 - type: job
   parent: CMUJobUPPLineSapper
   id: CMUJobUPPSapperTeam
+  setPreference: false
   startingGear: CMUGearUPPSapperTeam
   spawnMenuRoleName: UPP Sapper (Sapper Team)
   playTimeTracker: CMUJobUPPSapperTeam

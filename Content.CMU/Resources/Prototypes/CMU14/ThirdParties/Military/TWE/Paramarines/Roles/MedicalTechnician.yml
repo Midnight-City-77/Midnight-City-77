@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobParamarineMedicalTechnician
+  setPreference: false
   chevrons:
     IASF_ChiefPrivate:
       entity: AU14ChevronIASFChiefPrivate
@@ -41,7 +42,7 @@
   supervisors: cmu-paramarines-leader
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: CMUBaseMobSpeciesParamarines

@@ -12,6 +12,7 @@
 - type: job
   parent: CMU14JobCivilianProdigySupervisorBase
   id: CMU14JobCivilianProdigySupervisor
+  hidden: true
   roundSide: Civilian
   roundForce: PSC
   roundRole: CivilianProdigySupervisor
@@ -43,7 +44,7 @@
 
   name: cmu14-job-name-civilian-supervisor
   description: cmu14-job-description-civilian-supervisor
-  setPreference: true
+  setPreference: false
   ranks:
     CMU14RankProdigySupervisor: []
   startingGear: CMU14GearCivilianProdigySupervisor

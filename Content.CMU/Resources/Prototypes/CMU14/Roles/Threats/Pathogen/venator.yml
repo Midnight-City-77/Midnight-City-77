@@ -1,6 +1,8 @@
 - type: job
   parent: CMJobXenoBase
   id: CMU14JobPathogenVenator
+  setPreference: false
+  hidden: true
   name: cmu-job-name-pathogen-venator
   playTimeTracker: CMU14JobPathogenVenator
   supervisors: cmu-job-name-pathogen-overmind

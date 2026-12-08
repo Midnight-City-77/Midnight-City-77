@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYRiotLeader
+  setPreference: false
   chevrons:
     CMURankWYPMCTeamLeader:
       entity: CMUChevronWYPMCTeamLeader
@@ -45,11 +46,12 @@
   - AUPrisonStaff
   access:
   - CMUAccessWYArmory
-  hidden: false
+  hidden: true
 
 - type: job
   parent: CMJobBase
   id: CMUJobWYRiotSpecialist
+  setPreference: false
   chevrons:
     CMURankWYPMCCrowdControlSpecialist:
       entity: CMUChevronWYPMCCrowdControlSpecialist
@@ -90,7 +92,7 @@
   accessGroups:
   - CMUWYSecurity
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobWYRiotLeader
@@ -252,6 +254,8 @@
 - type: job
   parent: CMUJobWYRiotSpecialist
   id: CMUJobWYRiotGrenadier
+  setPreference: false
+  hidden: true
   roundRole: WYRiotGrenadier
   name: cmu-wyriot-name-grenadier
   description: cmu-wyriot-description-grenadier

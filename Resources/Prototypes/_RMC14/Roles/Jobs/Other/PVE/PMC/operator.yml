@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMPMCOperatorPVE
+  setPreference: false
   name: rmc-job-name-pmc-standard
   description: rmc-job-description-pmc-pve-standard
   playTimeTracker: CMJobPMCOperativePVE

@@ -4,6 +4,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYSecurityTeamSergeant
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: WYSecurityTeamSergeant
@@ -47,7 +48,7 @@
   - AUPrisonStaff
   access:
   - CMUAccessWYArmory
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobWYSecurityTeamSergeant
@@ -75,6 +76,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYSecurityTeamOfficer
+  setPreference: false
   roundSide: ThirdParty
   roundForce: WY
   roundRole: WYSecurityTeamOfficer
@@ -115,7 +117,7 @@
   accessGroups:
   - CMUWYSecurity
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobWYSecurityTeamOfficer

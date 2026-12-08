@@ -2,6 +2,7 @@
 - type: job
   parent: CMU14JobCivilianProdigyLiaisonBase
   id: CMU14JobCivilianProdigyLiaisonSurv
+  hidden: true
   roundSide: Civilian
   roundForce: PSC
   roundRole: CivilianProdigyLiaisonSurv
@@ -33,7 +34,7 @@
 
   name: au14-job-name-civiliancorporateliaison
   description: au14-job-description-civiliancorporateliaison
-  setPreference: true
+  setPreference: false
   ranks:
     CMU14RankProdigyAssistantManager:
     - !type:RoleTimeRequirement

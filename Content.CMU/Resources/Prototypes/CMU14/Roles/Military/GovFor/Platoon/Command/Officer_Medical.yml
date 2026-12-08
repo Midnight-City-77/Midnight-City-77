@@ -92,13 +92,15 @@
 - type: job
   parent: AU14JobOfficerMedicalBase
   id: AU14JobGOVFOROfficerMedical
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: job
   parent: AU14JobOfficerMedicalBase
   id: AU14JobOPFOROfficerMedical
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORMO"
@@ -184,6 +186,8 @@
 - type: job
   parent: AU14JobOfficerMedicalBase
   id: AU14JobGOVFOROfficerMedicalCMBCIU
+  setPreference: false
+  hidden: true
   roundForce: CMBCIU
   name: Chief Medical Officer
   spawnMenuRoleName: CMO (CMBCIU)
@@ -193,12 +197,16 @@
 - type: job
   parent: AU14JobOfficerMedicalBase
   id: AU14JobGOVFOROfficerMedicalRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   spawnMenuRoleName: Chief Medical Officer (TWE RMC)
 
 - type: job
   parent: AU14JobOfficerMedicalBase
   id: AU14JobGOVFOROfficerMedicalUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   requirements:
   - !type:TotalDepartmentsTimeRequirement
@@ -219,6 +227,8 @@
 - type: job
   parent: AU14JobOfficerMedicalBase
   id: AU14JobGOVFOROfficerMedicalWYPMC
+  setPreference: false
+  hidden: true
   roundForce: WYPMC
   requirements:
   - !type:TotalDepartmentsTimeRequirement

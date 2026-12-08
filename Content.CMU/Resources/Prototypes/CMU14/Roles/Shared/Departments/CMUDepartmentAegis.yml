@@ -4,8 +4,5 @@
   name: cmu-department-aegis
   description: cmu-department-aegis-description
   color: "#5c7fb8"
-  roles:
-  - CMUJobAegisObserver
-  - CMUJobAegisLeadResearcher
-  - CMUJobAegisResearcher
+  roles: []
   faction: govfor

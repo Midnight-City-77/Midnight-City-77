@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMDoctor
   id: RMCFieldDoctor
+  setPreference: false
   name: rmc-job-name-field-doctor
   description: rmc-job-description-field-doctor
   playTimeTracker: RMCJobFieldDoctor

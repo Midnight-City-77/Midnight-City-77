@@ -10,6 +10,7 @@
 - type: job
   parent: CMU14JobCivilianProdigyGuardBase
   id: CMU14JobCivilianProdigyGuard
+  hidden: true
   roundSide: Civilian
   roundForce: PSC
   roundRole: CivilianProdigyGuard
@@ -42,7 +43,7 @@
 
   name: au14-job-name-wyguard
   description: au14-job-description-wyguard
-  setPreference: true
+  setPreference: false
   ranks:
     AU14RankPrDEnforcerSenior:
     - !type:RoleTimeRequirement

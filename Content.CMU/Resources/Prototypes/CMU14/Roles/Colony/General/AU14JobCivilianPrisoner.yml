@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCivilianPrisoner
+  hidden: true
   displayWeight: 2
   roundSide: Civilian
   roundForce: COLONY
@@ -21,7 +22,7 @@
 
   name: au14-job-name-civilianprisoner
   description: au14-job-description-civilianprisoner
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianPrisoner
   startingGear: AU14GearCivilianPrisoner
   ranks:

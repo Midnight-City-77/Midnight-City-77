@@ -5,6 +5,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYRecoveryLeader
+  setPreference: false
   chevrons:
     CMURankWYPMCTeamLeader:
       entity: CMUChevronWYPMCTeamLeader
@@ -52,7 +53,7 @@
   access:
   - CMUAccessWYResearch
   - CMUAccessWYArmory
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobWYRecoveryLeader
@@ -80,6 +81,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYRecoveryOperator
+  setPreference: false
   chevrons:
     CMURankWYPMCOperator:
       entity: CMUChevronWYPMCOperator
@@ -120,7 +122,7 @@
   accessGroups:
   - CMUWYSecurity
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobWYRecoveryOperator
@@ -148,6 +150,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYRecoveryTechnician
+  setPreference: false
   chevrons:
     CMURankWYPMCTechnician:
       entity: CMUChevronWYPMCTechnician
@@ -193,7 +196,7 @@
   - AUPrisonStaff
   access:
   - CMUAccessWYResearch
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobWYRecoveryTechnician
@@ -221,6 +224,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYRecoveryMedic
+  setPreference: false
   chevrons:
     CMURankWYPMCMedicalSpecialist:
       entity: CMUChevronWYPMCMedicalSpecialist
@@ -263,7 +267,7 @@
   accessGroups:
   - CMUWYSecurity
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: CMUJobWYRecoveryMedic

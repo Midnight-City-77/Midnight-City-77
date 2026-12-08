@@ -1,6 +1,8 @@
 - type: job
   parent: CMJobSquadBase
   id: RMCRecruit
+  setPreference: false
+  hidden: true
   name: rmc-job-name-recruit
   description: rmc-job-description-recruit
   playTimeTracker: RMCJobRecruit

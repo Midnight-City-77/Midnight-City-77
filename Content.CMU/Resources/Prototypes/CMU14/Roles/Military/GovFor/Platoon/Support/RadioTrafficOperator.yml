@@ -107,8 +107,8 @@
 - type: job
   parent: AU14JobRadioTrafficOperatorBase
   id: AU14JobGOVFORRadioTrafficOperator
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: roleLoadout
@@ -127,6 +127,8 @@
 - type: job
   parent: AU14JobRadioTrafficOperatorBase
   id: AU14JobOPFORRadioTrafficOperator
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORRTO"

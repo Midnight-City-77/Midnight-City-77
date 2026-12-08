@@ -11,6 +11,7 @@
 - type: job
   parent: AU14JobWYGuardBase
   id: AU14JobWYGuard
+  hidden: true
   roundSide: Civilian
   roundForce: WY
   roundProfiles:
@@ -40,7 +41,7 @@
 
   name: au14-job-name-wyguard
   description: au14-job-description-wyguard
-  setPreference: true
+  setPreference: false
   ranks:
     CMURankWYSecSeniorOfficer:
     - !type:RoleTimeRequirement

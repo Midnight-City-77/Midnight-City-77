@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14USArmySynthBase
+  setPreference: false
   name: rmc-job-name-forecon-synth
   description: au14-job-description-usarmy
   playTimeTracker: AU14JobUSArmySynth
@@ -13,6 +14,7 @@
 - type: job
   parent: AU14USArmySynthBase
   id: AU14JobUSArmySynthArmored
+  setPreference: false
   roundSide: ThirdParty
   roundForce: USARMY
   roundRole: USArmySynthArmored

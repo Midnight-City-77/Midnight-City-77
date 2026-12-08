@@ -13,9 +13,10 @@
 - type: job
   parent: AUThreatJobBase
   id: AU14JobThreatLeader
+  hidden: true
   name: au-job-name-threat-leader
   description: au-job-description-threat-leader
-  setPreference: true
+  setPreference: false
   playTimeTracker: AUJobThreatLeader
   requirements:
   - !type:DepartmentTimeRequirement
@@ -36,7 +37,7 @@
   id: AU14JobThreatMember
   name: au-job-name-threat-member
   description: au-job-description-threat-member
-  setPreference: true
+  setPreference: false
   playTimeTracker: AUJobThreatMember
   supervisors: cm-job-supervisors-nobody
   icon: "AU14JobIconThreatMember"
@@ -44,7 +45,7 @@
   accessGroups:
   - CMAccessXeno
   - CMAccessXenoQueen
-  hidden: false # CMJobXenoBase has hidden: true
+  hidden: true # CMJobXenoBase has hidden: true
 
 - type: playTimeTracker
   id: AUJobThreatMember

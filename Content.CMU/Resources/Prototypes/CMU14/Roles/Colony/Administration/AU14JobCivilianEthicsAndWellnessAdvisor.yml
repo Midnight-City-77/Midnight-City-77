@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCivilianEthicsAndWellnessAdvisor
+  hidden: true
   displayWeight: 8
   roundSide: Civilian
   roundForce: COLONY
@@ -22,7 +23,7 @@
 
   name: au14-job-name-ethicsandwellnessadvisor
   description: au14-job-description-ethicsandwellnessadvisor
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianEthicsAndWellnessAdvisor
   requirements:
   - !type:AgeRequirement

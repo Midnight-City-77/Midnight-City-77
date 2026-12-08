@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorCorporate
   id: CMSurvivorLV624CorporateLiaison
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-lv624-corporate-liaison
   description: cm-job-description-survivor
   spawnMenuRoleName: Corporate Liaison (LV624 Survivor)

@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCivilianAmbassadorCCA
+  hidden: true
   roundSide: Civilian
   roundForce: CCA
   roundRole: CivilianAmbassadorCCA
@@ -37,7 +38,7 @@
   name: au14-job-name-civilianambassadorcca
   description: au14-job-description-civilianambassadorcca
   playTimeTracker: AU14JobCivilianAmbassadorCCA
-  setPreference: true
+  setPreference: false
   ranks:
     AU14RankAmbassador: []
   startingGear: AU14GearCivilianAmbassadorCCA
@@ -104,6 +105,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobCivilianAmbassadorICSC
+  hidden: true
   roundSide: Civilian
   roundForce: ICSC
   roundRole: CivilianAmbassadorICSC
@@ -140,7 +142,7 @@
   name: au14-job-name-civilianambassadoricsc
   description: au14-job-description-civilianambassadoricsc
   playTimeTracker: AU14JobCivilianAmbassadorICSC
-  setPreference: true
+  setPreference: false
   ranks:
     AU14RankAmbassador: []
   startingGear: AU14GearCivilianAmbassadorICSC
@@ -207,6 +209,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobCivilianAmbassadorTWE
+  hidden: true
   roundSide: Civilian
   roundForce: TWE
   roundRole: CivilianAmbassadorTWE
@@ -244,7 +247,7 @@
   name: au14-job-name-civilianambassadortwe
   description: au14-job-description-civilianambassadortwe
   playTimeTracker: AU14JobCivilianAmbassadorTWE
-  setPreference: true
+  setPreference: false
   ranks:
     AU14RankTWEAmbassador: []
   startingGear: AU14GearCivilianAmbassadorTWE
@@ -309,6 +312,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobCivilianAmbassadorUA
+  hidden: true
   roundSide: Civilian
   roundForce: UA
   roundRole: CivilianAmbassadorUA
@@ -347,7 +351,7 @@
   name: au14-job-name-civilianambassadorua
   description: au14-job-description-civilianambassadorua
   playTimeTracker: AU14JobCivilianAmbassadorUA
-  setPreference: true
+  setPreference: false
   ranks:
     AU14RankAmbassador: []
   startingGear: AU14GearCivilianAmbassadorUA
@@ -412,6 +416,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobCivilianAmbassadorUPP
+  hidden: true
   roundSide: Civilian
   roundForce: UPP
   roundRole: CivilianAmbassadorUPP
@@ -449,7 +454,7 @@
   name: au14-job-name-civilianambassadorupp
   description: au14-job-description-civilianambassadorupp
   playTimeTracker: AU14JobCivilianAmbassadorUPP
-  setPreference: true
+  setPreference: false
   ranks:
     AU14RankAmbassador: []
   startingGear: AU14GearCivilianAmbassadorUPP

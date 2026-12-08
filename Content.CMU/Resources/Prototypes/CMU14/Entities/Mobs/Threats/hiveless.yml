@@ -23,6 +23,8 @@
 - type: job
   parent: CMXenoLarva
   id: CMUXenoLarvaHL
+  setPreference: false
+  hidden: true
   playTimeTracker: CMJobXenoLarva
 
 - type: entity

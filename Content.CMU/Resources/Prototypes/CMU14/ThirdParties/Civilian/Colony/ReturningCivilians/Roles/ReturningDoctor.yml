@@ -25,7 +25,7 @@
 
   name: au14-job-name-civilianphysician
   description: au14-job-description-civilianphysician
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobReturningDoctor
   requirements:
   - !type:TraitsRequirement
@@ -45,7 +45,7 @@
   - aumed
   - AUPrisonStaff
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicMisc

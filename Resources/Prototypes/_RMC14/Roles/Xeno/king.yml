@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMJobXenoBase
   id: RMCXenoKing
+  setPreference: false
+  hidden: true
   name: rmc-job-name-xeno-king
   playTimeTracker: RMCJobXenoKing
 

@@ -1,6 +1,8 @@
 - type: job
   parent: CMUJobMilitaryBaseProvost
   id: CMUJobINDFORProvostMarshalDeputy
+  setPreference: false
+  hidden: true
   name: cmu-job-name-corp-provost-deputy-marshal-title
   description: cmu-ghost-role-information-provost-description
   icon: CMUJobIconProvostMarshal

@@ -1,6 +1,7 @@
 - type: job
   parent: AU14IASFCommanderBase
   id: AU14IASFSurvCommander
+  setPreference: false
   spawnMenuRoleName: IASF Survivor
   playTimeTracker: AU14IASFCommander
   greeting: au14-job-greeting-IASFsurv

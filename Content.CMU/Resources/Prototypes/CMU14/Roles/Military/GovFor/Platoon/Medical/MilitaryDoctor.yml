@@ -84,8 +84,8 @@
 - type: job
   parent: AU14JobMilitaryDoctorBase
   id: AU14JobGOVFORMilitaryDoctor
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: roleLoadout
@@ -107,6 +107,8 @@
 - type: job
   parent: AU14JobMilitaryDoctorBase
   id: AU14JobOPFORMilitaryDoctor
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORDoctor"

@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14USArmyMarksmanBase
+  setPreference: false
   name: rmc-job-name-forecon-marksman
   description: au14-job-description-usarmy
   playTimeTracker: AU14JobUSArmyMarksman
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14USArmyMarksmanBase
   id: AU14JobUSArmyMarksmanArmored
+  setPreference: false
   roundSide: ThirdParty
   roundForce: USARMY
   roundRole: USArmyMarksmanArmored

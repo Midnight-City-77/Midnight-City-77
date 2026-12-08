@@ -134,8 +134,8 @@
 - type: job
   parent: AU14JobSquadAutomaticRiflemanBase
   id: AU14JobGOVFORSquadAutomaticRifleman
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: roleLoadout
@@ -155,6 +155,8 @@
 - type: job
   parent: AU14JobSquadAutomaticRiflemanBase
   id: AU14JobOPFORSquadAutomaticRifleman
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORAFN"
@@ -194,6 +196,8 @@
 - type: job
   parent: AU14JobSquadAutomaticRiflemanBase
   id: AU14JobGOVFORSquadAutomaticRiflemanRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   name: au14-job-name-govforsquadautomaticriflemanRMC
   spawnMenuRoleName: Automatic Rifleman (TWE RMC)
@@ -211,6 +215,8 @@
 - type: job
   parent: AU14JobSquadAutomaticRiflemanBase
   id: AU14JobGOVFORSquadAutomaticRiflemanUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   name: Machine Gunner
   spawnMenuRoleName: Automatic Rifleman (UPP)
@@ -224,6 +230,8 @@
 - type: job
   parent: AU14JobSquadAutomaticRiflemanBase
   id: AU14JobGOVFORSquadAutomaticRiflemanWYPMC
+  setPreference: false
+  hidden: true
   roundForce: WYPMC
   name: au14-job-name-wypmc-smartgun-operator
   spawnMenuRoleName: Automatic Rifleman (WYPMC)

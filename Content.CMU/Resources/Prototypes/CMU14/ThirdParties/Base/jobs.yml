@@ -3,12 +3,12 @@
   id: AU14JobThirdPartyLeader
   name: au-job-name-third-party-leader
   description: au-job-description-third-party-leader
-  setPreference: true
+  setPreference: false
   playTimeTracker: AUJobThirdPartyLeader
   requirements:
   - !type:OverallPlaytimeRequirement
     time: 18000 # 5 hours
-  hidden: false
+  hidden: true
   supervisors: cm-job-supervisors-nobody
   icon: "AU14JobIconThirdPartyLeader"
   jobPreviewEntity: RMCPlayerXenoQueenPreview
@@ -24,9 +24,9 @@
   id: AU14JobThirdPartyMember
   name: au-job-name-third-party-member
   description: au-job-description-third-party-member
-  setPreference: true
+  setPreference: false
   playTimeTracker: AUThirdPartyMember
-  hidden: false
+  hidden: true
   supervisors: cm-job-supervisors-nobody
   icon: "AU14JobIconThirdPartyMember"
   jobPreviewEntity: RMCPlayerXenoQueenPreview

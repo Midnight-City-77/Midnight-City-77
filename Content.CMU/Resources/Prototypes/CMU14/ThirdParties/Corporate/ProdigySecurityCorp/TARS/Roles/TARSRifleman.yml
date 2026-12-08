@@ -9,6 +9,8 @@
 - type: job
   parent: AU14JobTARSPartyContractorBase
   id: AU14JobTARSPartyContractor
+  setPreference: false
+  hidden: true
   roundSide: ThirdParty
   roundForce: PSC
   roundRole: TARSPartyContractor

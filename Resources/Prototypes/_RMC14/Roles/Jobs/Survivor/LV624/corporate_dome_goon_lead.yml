@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorSecurity
   id: CMSurvivorLV624CorporateDomeGoonLead
+  setPreference: false
+  hidden: true
   name: rmc-job-name-pmc-corporate-goon-leader
   description: cm-job-description-survivor
   spawnMenuRoleName: We-Ya Goon Lead (Survivor Special)

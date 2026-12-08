@@ -29,6 +29,8 @@
 - type: job
   parent: AU14Jobk9handlerBase
   id: CMUJobUPPK9Handler
+  setPreference: false
+  hidden: true
   roundForce: UPPLine
   name: cmu-job-title-upp-k9handler
   description: cmu-job-description-upp-k9handler

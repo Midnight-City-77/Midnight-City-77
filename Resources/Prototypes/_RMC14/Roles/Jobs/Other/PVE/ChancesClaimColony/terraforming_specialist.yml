@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMSurvivorScientist
   id: CMSurvivorChancesTerraformingSpecialist
+  setPreference: false
+  hidden: true
   name: rmc-job-name-colonist-terraforming-specialist
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorChancesTerraformingSpecialist

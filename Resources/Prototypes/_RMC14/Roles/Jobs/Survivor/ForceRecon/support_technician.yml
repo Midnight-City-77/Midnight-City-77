@@ -1,6 +1,7 @@
 - type: job
   parent: RMCSurvivorForeconBase
   id: RMCSurvivorForeconSupportTech
+  setPreference: false
   name: rmc-job-name-forecon-support-tech
   startingGear: RMCGearForeconSupportTech
   icon: "CMJobIconCombatTech"

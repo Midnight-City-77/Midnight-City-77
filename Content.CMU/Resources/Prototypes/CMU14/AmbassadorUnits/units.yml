@@ -115,6 +115,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobUPPMercLeader
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UPP
   roundRole: RUMCUPPMercLeader
@@ -145,7 +146,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUPPMercLeader
@@ -198,6 +199,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobUPPMerc
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UPP
   roundRole: RUMCUPPMerc
@@ -226,7 +228,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUPPMerc
@@ -279,6 +281,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobTWEMercLeader
+  setPreference: false
   roundSide: ThirdParty
   roundForce: TWE
   roundRole: RUMCTWEMercLeader
@@ -309,7 +312,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobTWEMercLeader
@@ -362,6 +365,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobTWEMerc
+  setPreference: false
   roundSide: ThirdParty
   roundForce: TWE
   roundRole: RUMCTWEMerc
@@ -390,7 +394,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobTWEMerc
@@ -443,6 +447,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobUAMercLeader
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UA
   roundRole: RUMCUAMercLeader
@@ -473,7 +478,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUAMercLeader
@@ -526,6 +531,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobUAMerc
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UA
   roundRole: RUMCUAMerc
@@ -554,7 +560,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUAMerc
@@ -607,6 +613,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobICSCMercLeader
+  setPreference: false
   roundSide: ThirdParty
   roundForce: CMUFreelancers
   roundRole: RUMCICSCMercLeader
@@ -637,7 +644,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobICSCMercLeader
@@ -690,6 +697,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobICSCMerc
+  setPreference: false
   roundSide: ThirdParty
   roundForce: CMUFreelancers
   roundRole: RUMCICSCMerc
@@ -718,7 +726,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobICSCMerc
@@ -777,6 +785,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobUPPMedic
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UPP
   roundRole: RUMCUPPMedic
@@ -817,7 +826,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUPPMedic
@@ -875,6 +884,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobUPPEngineer
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UPP
   roundRole: RUMCUPPEngineer
@@ -904,7 +914,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUPPEngineer
@@ -964,6 +974,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobTWEMedic
+  setPreference: false
   roundSide: ThirdParty
   roundForce: TWE
   roundRole: RUMCTWEMedic
@@ -993,7 +1004,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobTWEMedic
@@ -1053,6 +1064,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobTWEEngineer
+  setPreference: false
   roundSide: ThirdParty
   roundForce: TWE
   roundRole: RUMCTWEEngineer
@@ -1082,7 +1094,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobTWEEngineer
@@ -1141,6 +1153,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobUAMedic
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UA
   roundRole: RUMCUAMedic
@@ -1170,7 +1183,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUAMedic
@@ -1229,6 +1242,7 @@
 - type: job
   parent: CMJobBase
   id: RUMCJobUAEngineer
+  setPreference: false
   roundSide: ThirdParty
   roundForce: UA
   roundRole: RUMCUAEngineer
@@ -1258,7 +1272,7 @@
   supervisors: rumc-unit-supervisors
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUAEngineer

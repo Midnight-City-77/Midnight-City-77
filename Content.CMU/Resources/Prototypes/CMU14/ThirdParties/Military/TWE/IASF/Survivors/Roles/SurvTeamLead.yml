@@ -1,6 +1,8 @@
 - type: job
   parent: AU14IASFTeamLeadBase
   id: AU14IASFSurvTeamLead
+  setPreference: false
+  hidden: true
   spawnMenuRoleName: IASF Survivor
   playTimeTracker: AU14IASFTeamLead
   greeting: au14-job-greeting-IASFsurv

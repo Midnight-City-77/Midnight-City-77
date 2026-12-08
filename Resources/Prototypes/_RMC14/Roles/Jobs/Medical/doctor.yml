@@ -1,6 +1,7 @@
 ﻿- type: job
   parent: CMJobBase
   id: CMDoctor
+  hidden: true
   name: rmc-job-name-doctor
   description: rmc-job-description-doctor
   setPreference: false

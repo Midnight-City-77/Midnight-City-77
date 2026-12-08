@@ -2,6 +2,8 @@
 - type: job
   parent: CMJobXenoBase
   id: CMXenoReaper
+  setPreference: false
+  hidden: true
   name: cm-job-name-xeno-reaper
   playTimeTracker: CMJobXenoReaper
 

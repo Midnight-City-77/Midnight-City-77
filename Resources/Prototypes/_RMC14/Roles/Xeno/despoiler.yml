@@ -1,6 +1,8 @@
 - type: job
   parent: CMJobXenoBase
   id: RMCXenoDespoiler
+  setPreference: false
+  hidden: true
   name: rmc-job-name-xeno-despoiler
   playTimeTracker: RMCJobXenoDespoiler
 

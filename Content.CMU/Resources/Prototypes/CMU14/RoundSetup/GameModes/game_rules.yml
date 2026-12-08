@@ -13,39 +13,7 @@
   - type: AddJobsRule
     addToShip: true
     shipFaction: govfor
-    jobs:
-      AU14JobGOVFORPlatCo: 1
-      AU14JobGOVFORAdjutant: 1
-      AU14JobGOVFORadvisor: 1
-      AU14JobGOVFORPlatOp: 3
-      AU14JobGOVFOROfficerIntel: 1
-      AU14JobGOVFORSquadSergeant: 3
-      AU14JobGOVFORRadioTelephoneOperator: 3
-      AU14JobGOVFORRadioTrafficOperator: 3
-      AU14JobGOVFORSquadRifleman: 75
-      CMUJobGOVFORDroneOperator: 1
-      AU14JobGOVFORWeaponsSpecialist: 3
-      AU14JobGOVFORSquadAutomaticRifleman: 3
-      AU14JobGOVFORSquadCombatTech: 6
-      AU14JobGOVFOREngineeringTech: 2
-      AU14JobGOVFOROfficerLogistics: 1
-      AU14JobGOVFORAuxTech: 2
-      AU14JobGOVFOROfficerMedical: 1
-      AU14JobGOVFORMilitaryDoctor: 3
-      AU14JobGOVFORPlatoonCorpsman: 9
-      AU14JobGOVFORNurse: 2
-      AU14JobGOVFOROfficerMP: 1
-      AU14JobGOVFORMilitaryPoliceMan: 2
-      AU14JobGOVFOROfficerEngi: 1
-      AU14JobGOVFORVehicleCrewman: 2
-      AU14JobGOVFORVehicleCommander: 1
-      AU14JobGOVFORDSPilot: 1
-      AU14JobGOVFORGunshipPilot: 1
-      AU14JobGOVFORFighterPilot: 1
-      AU14JobGOVFORFighterSystemsOfficer: 1
-      AU14JobGOVFORDCC: 2
-      AU14JobGOVFORAuxSupportSynth: 2
-      AU14JobGOVFORWorkingJoe: 1
+    jobs: {}
 
 - type: entity
   id: AddOpfor
@@ -55,39 +23,7 @@
   - type: AddJobsRule
     shipFaction: opfor
     addToShip: true
-    jobs:
-      AU14JobOPFORPlatCo: 1
-      AU14JobOPFORAdjutant: 1
-      AU14JobOPFORadvisor: 1
-      AU14JobOPFORPlatOp: 4
-      AU14JobOPFOROfficerIntel: 1
-      AU14JobOPFORSquadSergeant: 3
-      AU14JobOPFORRadioTelephoneOperator: 3
-      AU14JobOPFORRadioTrafficOperator: 3
-      AU14JobOPFORSquadRifleman: 75
-      CMUJobOPFORDroneOperator: 1
-      AU14JobOPFORWeaponsSpecialist: 3
-      AU14JobOPFORSquadAutomaticRifleman: 3
-      AU14JobOPFORSquadCombatTech: 6
-      AU14JobOPFOREngineeringTech: 2
-      AU14JobOPFOROfficerLogistics: 1
-      AU14JobOPFORAuxTech: 1
-      AU14JobOPFOROfficerMedical: 1
-      AU14JobOPFORMilitaryDoctor: 3
-      AU14JobOPFORPlatoonCorpsman: 9
-      AU14JobOPFORNurse: 2
-      AU14JobOPFOROfficerMP: 1
-      AU14JobOPFORMilitaryPoliceMan: 2
-      AU14JobOPFOROfficerEngi: 1
-      AU14JobOPFORVehicleCrewman: 2
-      AU14JobOPFORVehicleCommander: 1
-      AU14JobOPFORDSPilot: 1
-      AU14JobOPFORGunshipPilot: 1
-      AU14JobOPFORFighterPilot: 1
-      AU14JobOPFORFighterSystemsOfficer: 1
-      AU14JobOPFORDCC: 2
-      AU14JobOPFORAuxSupportSynth: 2
-      AU14JobOPFORWorkingJoe: 1
+    jobs: {}
 
 # Auxiliary staff: chaplains, mess technicians and combat correspondents, picked in their loadout.
 - type: entity
@@ -98,8 +34,7 @@
   - type: AddJobsRule
     addToShip: true
     shipFaction: govfor
-    jobs:
-      AU14JobGOVFORCombatCorrespondent: 1
+    jobs: {}
 
 - type: entity
   id: AddGovforAuxiliaryStaffDistress
@@ -109,8 +44,7 @@
   - type: AddJobsRule
     addToShip: true
     shipFaction: govfor
-    jobs:
-      AU14JobGOVFORCombatCorrespondent: 3
+    jobs: {}
 
 - type: entity
   id: AddOpforAuxiliaryStaff
@@ -120,8 +54,7 @@
   - type: AddJobsRule
     addToShip: true
     shipFaction: opfor
-    jobs:
-      AU14JobOPFORCombatCorrespondent: 1
+    jobs: {}
 
 - type: entity
   id: AddClf
@@ -129,12 +62,7 @@
   name: Spawn CLF
   components:
   - type: AddJobsRule
-    jobs:
-      AU14JobCLFCellLeader: 1
-      AU14JobCLFRadioOperator: 1
-      AU14JobCLFPhysician: 2
-      AU14JobCLFGuerilla: 2
-      AU14JobCLFSapper: 2
+    jobs: {}
 
 - type: entity
   id: ColonyAntags
@@ -191,24 +119,8 @@
   description: Restores a small fixed colonist roster on the planet after RemoveAllJobs. One ambassador allegiance is picked at random from the roster.
   components:
   - type: AddColonistRule
-    jobs:
-      AU14JobCivilianColonyAdminAssistant: 1
-      AU14JobCivilianHeadPhysician: 1
-      AU14JobCivilianPhysician: 4
-      AU14JobCivilianNurse: 2
-      AU14JobCivilianEmergencyResponseOfficer: 3
-      AU14JobCivilianColonySynthetic: 2
-      AU14JobCivilianColonist: 5
-      AU14JobCivilianCMBMarshal: 1
-      AU14JobCivilianCMBDeputy: 2
-      AU14JobCivilianCMBDetective: 1
-      AU14JobCivilianPrisoner: 2
-    randomJobs:
-    - AU14JobCivilianAmbassadorCCA
-    - AU14JobCivilianAmbassadorICSC
-    - AU14JobCivilianAmbassadorTWE
-    - AU14JobCivilianAmbassadorUA
-    - AU14JobCivilianAmbassadorUPP
+    jobs: {}
+    randomJobs: []
 
 - type: entity
   id: FoFTimeLimitRule

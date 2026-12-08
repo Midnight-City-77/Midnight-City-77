@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCivilianShopkeep
+  hidden: true
   displayWeight: 2
   roundSide: Civilian
   roundForce: COLONY
@@ -22,7 +23,7 @@
 
   name: au14-job-name-civilianshopkeep
   description: au14-job-description-civilianshopkeep
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianShopkeep
   ranks:
     RMCRankCivilian: []

@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWeYuGoonLeader
+  setPreference: false
   chevrons:
     CMURankWYSecPPC:
       entity: CMUChevronWYSecPPC
@@ -52,7 +53,7 @@
   - CMUWYSecurity
   access:
   - CMUAccessWYArmory
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

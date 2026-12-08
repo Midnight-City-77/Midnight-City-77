@@ -1,6 +1,7 @@
 - type: job
   parent: RMCSurvivorMilitary
   id: RMCSurvivorForeconBase
+  setPreference: false
   name: rmc-job-name-forecon
   description: rmc-job-description-forecon
   ranks:

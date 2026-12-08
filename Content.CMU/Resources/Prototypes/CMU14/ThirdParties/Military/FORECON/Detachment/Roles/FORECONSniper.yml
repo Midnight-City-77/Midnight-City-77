@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobFORECONSniperBase
+  setPreference: false
   name: au14-job-name-govforadvisor
   description: au14-job-description-govforadvisor
   playTimeTracker: AU14FORECONSniperDetachment
@@ -10,6 +11,7 @@
 - type: job
   parent: AU14JobFORECONSniperBase
   id: AU14FORECONSniperDetachment
+  setPreference: false
   roundSide: ThirdParty
   roundForce: FORECON
   roundRole: AU14FORECONSniperDetachment

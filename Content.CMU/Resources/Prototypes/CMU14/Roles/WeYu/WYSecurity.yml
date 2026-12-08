@@ -7,6 +7,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYSecuritySergeant
+  hidden: true
   roundSide: Civilian
   roundForce: WY
   roundProfiles:
@@ -37,7 +38,7 @@
     squad: CMUSquadWYSecurity
   name: cmu-job-name-corporate-security-sergeant
   description: cmu-job-description-corporate-security-sergeant
-  setPreference: true
+  setPreference: false
   playTimeTracker: CMUJobWYSecuritySergeant
   requirements:
   - !type:RoleTimeRequirement
@@ -113,6 +114,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYPersonalProtection
+  hidden: true
   roundSide: Civilian
   roundForce: WY
   roundProfiles:
@@ -206,6 +208,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobWYPersonalProtectionCoordinator
+  hidden: true
   roundSide: Civilian
   roundForce: WY
   roundProfiles:

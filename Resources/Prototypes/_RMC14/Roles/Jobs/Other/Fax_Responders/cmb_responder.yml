@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: CMCMBResponder
+  setPreference: false
   name: rmc-job-name-cmb-responder
   description: rmc-job-description-cmb-responder
   playTimeTracker: CMJobCMBResponder

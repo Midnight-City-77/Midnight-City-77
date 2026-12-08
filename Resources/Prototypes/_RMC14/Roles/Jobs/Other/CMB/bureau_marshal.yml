@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: CMBureauMarshal
+  setPreference: false
   name: rmc-job-name-bureau-marshal
   description: rmc-ghost-role-information-bureau-marshal-description
   playTimeTracker: RMCJobBureauMarshal

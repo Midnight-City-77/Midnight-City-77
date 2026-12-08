@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMSurvivorSecurity
   id: CMSurvivorFiorinaPrisonGuard
+  setPreference: false
+  hidden: true
   name: rmc-job-name-pmc-corporate-goon-secguard
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorSecurity

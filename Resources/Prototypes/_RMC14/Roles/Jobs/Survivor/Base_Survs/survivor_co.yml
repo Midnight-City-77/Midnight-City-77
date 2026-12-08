@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivor
   id: RMCSurvivorCommandingOfficer
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-co
   description: rmc-job-description-survivor-co
   playTimeTracker: RMCJobSurvivorCO

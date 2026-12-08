@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: RMCTSEPAConstable
+  setPreference: false
   name: rmc-job-name-tsepa-constable
   description: rmc-job-description-tsepa-Ccnstable
   playTimeTracker: RMCJobTSEPAConstable

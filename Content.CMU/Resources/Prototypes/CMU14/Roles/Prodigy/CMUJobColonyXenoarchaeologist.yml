@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobColonyXenoarchaeologist
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: ColonyXenoarchaeologist
@@ -17,7 +18,7 @@
       state: colonist
   name: cmu-colony-name-xenoarchaeologist
   description: cmu-colony-description-xenoarchaeologist
-  setPreference: true
+  setPreference: false
   playTimeTracker: CMUJobColonyXenoarchaeologist
   ranks:
     RMCRankCivilian: []

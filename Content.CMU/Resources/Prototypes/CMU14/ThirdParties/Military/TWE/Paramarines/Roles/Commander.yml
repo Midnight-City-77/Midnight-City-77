@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobParamarineCommander
+  setPreference: false
   chevrons:
     IASF_Captain:
       entity: AU14ChevronIASFCaptain
@@ -43,7 +44,7 @@
   supervisors: cmu-paramarines-commander
   accessGroups:
   - ColonistAllAccessNoArmory
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: CMUBaseMobSpeciesParamarines

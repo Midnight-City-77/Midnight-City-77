@@ -118,8 +118,8 @@
   id: AU14JobGOVFORNurse
   access:
   - CMAccessChemistry
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: roleLoadout
@@ -139,6 +139,8 @@
 - type: job
   parent: AU14JobNurseBase
   id: AU14JobOPFORNurse
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORCorpsman"

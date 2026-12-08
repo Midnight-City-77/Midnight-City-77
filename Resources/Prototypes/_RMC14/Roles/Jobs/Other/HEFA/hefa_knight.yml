@@ -3,6 +3,8 @@
 - type: job
   parent: CMHEFAShrapnelsworn
   id: CMHEFAShrapnelswornMelee
+  setPreference: false
+  hidden: true
   name: rmc-job-name-hefa-shrapnelsworn
   playTimeTracker: CMJobHEFAShrapnelswornMelee
   startingGear: RMCGearHEFAShrapnelswornMelee

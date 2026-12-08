@@ -337,6 +337,8 @@
 - type: job
   parent: CMJobXenoBase
   id: CMUXenoPredalienLarva
+  setPreference: false
+  hidden: true
   name: cmu-xeno-predalien-larva-name
   playTimeTracker: CMUJobXenoPredalienLarva
 
@@ -347,6 +349,8 @@
 - type: job
   parent: CMJobXenoBase
   id: CMUXenoAbomination
+  setPreference: false
+  hidden: true
   name: cmu-xeno-abomination-name
   playTimeTracker: CMUJobXenoAbomination
 

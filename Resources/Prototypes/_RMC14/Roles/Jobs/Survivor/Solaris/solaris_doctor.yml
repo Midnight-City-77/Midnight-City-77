@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMSurvivorDoctor
   id: CMSurvivorSolarisDoctor
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-solaris-doctor
   description: cm-job-description-survivor
   startingGear: RMCGearSurvivorSolarisDoctor

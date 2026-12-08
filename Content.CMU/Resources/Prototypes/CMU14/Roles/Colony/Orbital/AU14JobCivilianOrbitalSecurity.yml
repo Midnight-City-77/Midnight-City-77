@@ -2,6 +2,7 @@
   parent: RMCJobRibbonBase
   displayWeight: 14
   id: AU14JobCivilianOrbitalSecurity
+  hidden: true
   roundSide: Civilian
   roundForce: ORBITAL
   roundRole: CivilianOrbitalSecurity
@@ -26,7 +27,7 @@
   name: au14-job-name-orbitalsecurity
   description: au14-job-description-orbitalsecurity
   playTimeTracker: AU14JobCivilianOrbitalSecurity
-  setPreference: true
+  setPreference: false
   ranks:
     AU14RankWYSecurityOfficer: []
   startingGear: AU14GearCivilianOrbitalSecurity

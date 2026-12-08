@@ -1,6 +1,8 @@
 - type: job
   parent: CMSurvivorCorporate
   id: RMCSurvivorShivasCorporateLiaison
+  setPreference: false
+  hidden: true
   name: rmc-job-name-survivor-shivas-liaison
   playTimeTracker: CMJobSurvivorCorporate
   startingGear: RMCGearSurvivorShivasCorporateLiaison

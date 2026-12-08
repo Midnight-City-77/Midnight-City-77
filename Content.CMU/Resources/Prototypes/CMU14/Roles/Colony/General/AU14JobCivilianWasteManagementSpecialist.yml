@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCivilianWasteManagementSpecialist
+  hidden: true
   displayWeight: 8
   roundSide: Civilian
   roundForce: COLONY
@@ -26,7 +27,7 @@
 
   name: au14-job-name-civilianwastemanagementspecialist
   description: au14-job-description-civilianwastemanagementspecialist
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianWasteManagementSpecialist
   ranks:
     RMCRankCivilian: []

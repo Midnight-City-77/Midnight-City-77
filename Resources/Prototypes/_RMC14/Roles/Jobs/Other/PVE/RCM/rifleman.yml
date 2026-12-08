@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMRoyalMarinesRiflemanPVE
+  setPreference: false
   name: rmc-job-name-rcm-pve-rifleman
   description: rmc-ghost-role-information-rcm-description
   playTimeTracker: RMCJobRoyalRiflemanPVE

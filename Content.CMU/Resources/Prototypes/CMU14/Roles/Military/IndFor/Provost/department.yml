@@ -4,18 +4,7 @@
   name: cmu-department-CMUProvost
   description: cmu-department-CMUProvost-description
   color: "#DE3A3A"
-  roles:
-  - CMUJobINDFORProvostAdvisor
-  - CMUJobINDFORProvostInspector
-  - CMUJobINDFORProvostInspectorChief
-  - CMUJobINDFORProvostEnforcer
-  - CMUJobINDFORProvostEnforcerMedic
-  - CMUJobINDFORProvostMarshal
-  - CMUJobINDFORProvostMarshalDeputy
-  - CMUJobINDFORProvostSpcAgent
-  - CMUJobINDFORProvostSpcComms
-  - CMUJobINDFORProvostSpcMedic
-  - CMUJobINDFORProvostTeamLeader
+  roles: []
   departmentRadio: radioProvost
   headOfDepartment: CMUJobINDFORProvostInspectorChief
   hidden: true

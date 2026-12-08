@@ -10,6 +10,8 @@
 - type: job
   parent: AU14JobPARTSPartyContractorBase
   id: AU14JobPARTSPartyContractor
+  setPreference: false
+  hidden: true
   chevrons:
     AU14RankPrDOperator:
       entity: AU14ChevronPrDOperator

@@ -22,6 +22,8 @@
 - type: job
   parent: CMUJobDutchsDozenBase
   id: CMUJobDutchsDozenRifleman
+  setPreference: false
+  hidden: true
   roundRole: DutchsDozenRifleman
   roundComponents:
   - type: TacticalMapIcon
@@ -48,18 +50,24 @@
 - type: job
   parent: CMUJobDutchsDozenRifleman
   id: CMUJobDutchsDozenGrenadier
+  setPreference: false
+  hidden: true
   name: cmu-dutchs-dozen-name-grenadier
   startingGear: CMUGearDutchsDozenGrenadier
 
 - type: job
   parent: CMUJobDutchsDozenRifleman
   id: CMUJobDutchsDozenMachineGunner
+  setPreference: false
+  hidden: true
   name: cmu-dutchs-dozen-name-machine-gunner
   startingGear: CMUGearDutchsDozenMachineGunner
 
 - type: job
   parent: CMUJobDutchsDozenRifleman
   id: CMUJobDutchsDozenMinigunner
+  setPreference: false
+  hidden: true
   roundRole: DutchsDozenMinigunner
   roundComponents:
   - type: TacticalMapIcon
@@ -90,6 +98,8 @@
 - type: job
   parent: CMUJobDutchsDozenRifleman
   id: CMUJobDutchsDozenFlamer
+  setPreference: false
+  hidden: true
   roundRole: DutchsDozenFlamer
   name: cmu-dutchs-dozen-name-flamer
   playTimeTracker: CMUJobDutchsDozenFlamer
@@ -103,6 +113,8 @@
 - type: job
   parent: CMUJobDutchsDozenBase
   id: CMUJobDutchsDozenMedic
+  setPreference: false
+  hidden: true
   roundRole: DutchsDozenMedic
   roundComponents:
   - type: TacticalMapIcon
@@ -134,6 +146,8 @@
 - type: job
   parent: CMUJobDutchsDozenBase
   id: CMUJobDutchsDozenArnold
+  setPreference: false
+  hidden: true
   roundRole: DutchsDozenArnold
   roundComponents:
   - type: TacticalMapIcon

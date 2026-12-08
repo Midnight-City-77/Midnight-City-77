@@ -2,6 +2,7 @@
   parent: AU14JobLEOLeaderBase
   displayWeight: 18
   id: AU14JobCivilianCMBMarshal
+  hidden: true
   roundSide: Civilian
   roundForce: CMB
   roundRole: CivilianCMBMarshal
@@ -31,7 +32,7 @@
 
   name: au14-job-name-civiliancmbmarshal
   description: au14-job-description-civiliancmbmarshal
-  setPreference: true
+  setPreference: false
   canBeAntag: false
   ranks:
     RMCRankCivilian: []
@@ -122,6 +123,7 @@
   parent: AU14JobLEOLeaderBase
   displayWeight: 18
   id: AU14JobCivilianCWPSMarshal
+  hidden: true
   roundSide: Civilian
   roundForce: CWPS
   roundRole: CivilianCWPSMarshal

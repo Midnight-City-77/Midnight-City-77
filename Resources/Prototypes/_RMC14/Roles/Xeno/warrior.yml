@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMJobXenoBase
   id: CMXenoWarrior
+  setPreference: false
+  hidden: true
   name: cm-job-name-xeno-warrior
   playTimeTracker: CMJobXenoWarrior
 

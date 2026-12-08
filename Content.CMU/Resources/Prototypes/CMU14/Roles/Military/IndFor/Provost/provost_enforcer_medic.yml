@@ -1,6 +1,8 @@
 - type: job
   parent: CMUJobMilitaryBaseProvost
   id: CMUJobINDFORProvostEnforcerMedic
+  setPreference: false
+  hidden: true
   name: cmu-job-name-corp-provost-enforcer-medic
   description: cmu-ghost-role-information-provost-squad-description
   icon: CMUJobIconProvostEnforcer

@@ -1,6 +1,7 @@
 - type: job
   parent: AU14JobWYGuardBase
   id: AU14JobWYSurvGoonShotgun
+  setPreference: false
   chevrons:
     CMURankWYSecOfficer:
       entity: CMUChevronWYSecOfficer
@@ -43,7 +44,7 @@
   accessGroups:
   - CMUWYSecurity
   - AUPrisonStaff
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicWeYu

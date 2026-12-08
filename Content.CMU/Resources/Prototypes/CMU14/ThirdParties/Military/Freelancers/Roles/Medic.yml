@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMUJobFreelancerMedic
+  setPreference: false
   roundSide: ThirdParty
   roundForce: CMUFreelancers
   roundRole: FreelancerMedic
@@ -30,7 +31,7 @@
   supervisors: cmu-freelancer-leader
   accessGroups:
   - Colonist
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: CMUBaseMobSpeciesFreelancers

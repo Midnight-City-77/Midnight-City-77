@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: AU14JobGeneralWhitelist
+  setPreference: false
   playTimeTracker: AU14JobGeneralWhitelist
   whitelisted: true
   hidden: true

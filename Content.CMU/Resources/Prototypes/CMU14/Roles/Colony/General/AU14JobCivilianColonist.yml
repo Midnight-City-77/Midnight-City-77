@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCivilianColonist
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: CivilianColonist
@@ -20,7 +21,7 @@
 
   name: au14-job-name-civiliancolonist
   description: au14-job-description-civiliancolonist
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianColonist
   ranks:
     RMCRankCivilian: []

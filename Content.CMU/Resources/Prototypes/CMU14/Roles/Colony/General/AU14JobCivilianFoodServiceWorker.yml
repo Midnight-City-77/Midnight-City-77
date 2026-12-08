@@ -1,6 +1,7 @@
 - type: job
   parent: RMCJobRibbonBase
   id: AU14JobCivilianFoodServiceWorker
+  hidden: true
   roundSide: Civilian
   roundForce: COLONY
   roundRole: CivilianFoodServiceWorker
@@ -22,7 +23,7 @@
 
   name: au14-job-name-civilianfoodserviceworker
   description: au14-job-description-civilianfoodserviceworker
-  setPreference: true
+  setPreference: false
   playTimeTracker: AU14JobCivilianFoodServiceWorker
   ranks:
     RMCRankCivilian: []

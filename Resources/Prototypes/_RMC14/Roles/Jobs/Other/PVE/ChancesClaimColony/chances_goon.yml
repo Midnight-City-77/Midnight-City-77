@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMSurvivorSecurity
   id: CMSurvivorChancesGoon
+  setPreference: false
+  hidden: true
   name: rmc-job-name-colonist-chances-goon
   description: cm-job-description-survivor
   playTimeTracker: CMJobSurvivorChancesGoon

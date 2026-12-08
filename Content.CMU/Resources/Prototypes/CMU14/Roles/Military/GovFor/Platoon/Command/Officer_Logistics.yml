@@ -90,13 +90,15 @@
 - type: job
   parent: AU14JobOfficerLogisticsBase
   id: AU14JobGOVFOROfficerLogistics
-  hidden: false
-  setPreference: true
+  hidden: true
+  setPreference: false
   basePlaytimeTracker: true
 
 - type: job
   parent: AU14JobOfficerLogisticsBase
   id: AU14JobOPFOROfficerLogistics
+  setPreference: false
+  hidden: true
   roundSide: Opfor
   roundForce: OPFOR
   icon: "AU14JobIconOPFORLO"
@@ -192,6 +194,8 @@
 - type: job
   parent: AU14JobOfficerLogisticsBase
   id: AU14JobGOVFOROfficerLogisticsCMBCIU
+  setPreference: false
+  hidden: true
   roundForce: CMBCIU
   name: Logistics Officer
   spawnMenuRoleName: Logistics Officer (CMBCIU)
@@ -201,6 +205,8 @@
 - type: job
   parent: AU14JobOfficerLogisticsBase
   id: AU14JobGOVFOROfficerLogisticsRMC
+  setPreference: false
+  hidden: true
   roundForce: RMC
   name: au14-job-name-govforlogisticsRMC
   spawnMenuRoleName: Logistics Officer (TWE RMC)
@@ -208,6 +214,8 @@
 - type: job
   parent: AU14JobOfficerLogisticsBase
   id: AU14JobGOVFOROfficerLogisticsUPP
+  setPreference: false
+  hidden: true
   roundForce: UPP
   requirements:
   - !type:OverallPlaytimeRequirement
@@ -227,6 +235,8 @@
 - type: job
   parent: AU14JobOfficerLogisticsBase
   id: AU14JobGOVFOROfficerLogisticsWYPMC
+  setPreference: false
+  hidden: true
   roundForce: WYPMC
   requirements:
   - !type:OverallPlaytimeRequirement

@@ -1,6 +1,7 @@
 - type: job
   parent: AU14USArmyTrooperBase
   id: AU14JobUSArmyTrooperArmoredLAT
+  setPreference: false
   roundSide: ThirdParty
   roundForce: USARMY
   roundRole: USArmyTrooperArmoredLAT
@@ -50,7 +51,7 @@
   supervisors: cm-job-name-squad-leader
   accessGroups:
   - AU14GovforSquad
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicUSArmy

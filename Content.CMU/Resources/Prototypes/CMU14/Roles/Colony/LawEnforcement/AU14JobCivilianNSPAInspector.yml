@@ -2,6 +2,7 @@
   parent: AU14JobLEOLeaderBase
   displayWeight: 18
   id: AU14JobCivilianNSPAInspector
+  hidden: true
   roundSide: Civilian
   roundForce: NSPA
   roundRole: CivilianNSPAInspector

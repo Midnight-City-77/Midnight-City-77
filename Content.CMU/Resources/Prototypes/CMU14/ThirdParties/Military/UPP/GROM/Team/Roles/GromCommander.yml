@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: AU14UPPGROMCommander
+  setPreference: false
   roundSide: ThirdParty
   roundForce: GROM
   roundRole: AU14UPPGROMCommander
@@ -63,7 +64,7 @@
   supervisors: au14-job-supervisors-govfor
   accessGroups:
   - AU14GovforCommand
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicUPPGROM

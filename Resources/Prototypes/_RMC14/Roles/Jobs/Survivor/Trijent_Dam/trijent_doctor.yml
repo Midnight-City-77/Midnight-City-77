@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMSurvivorDoctor
   id: CMSurvivorTrijentDoctor
+  setPreference: false
+  hidden: true
   name: cm-job-name-survivor-trijent-doctor
   description: cm-job-description-survivor
   startingGear: RMCGearSurvivorTrijentDoctor

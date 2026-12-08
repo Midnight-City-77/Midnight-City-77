@@ -25,7 +25,7 @@
 
   name: cmu-job-name-icrc-medical-staff-cmo 
   description: You are a member of the medical staff assigned to an International Committee of the Red Cross relief mission, traveling from colony to colony to provide vaccines, medical aid and humanitarian assistance. Provide care to those you encounter and help the people of the Neroid Sector.
-  setPreference: true
+  setPreference: false
   canBeAntag: false
   playTimeTracker: AU14JobRedCrossCMO
   ranks:
@@ -39,7 +39,7 @@
   - Colonist
   - aumed
   roleWeight: 0.25
-  hidden: false
+  hidden: true
 
 - type: startingGear
   id: AU14GearICRCDoctor

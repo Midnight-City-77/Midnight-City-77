@@ -2,6 +2,7 @@
 - type: job
   parent: CMJobBase
   id: CMBureauObserver
+  setPreference: false
   name: rmc-job-name-bureau-observer
   description: rmc-ghost-role-information-bureau-observer-description
   playTimeTracker: RMCJobBureauObserver

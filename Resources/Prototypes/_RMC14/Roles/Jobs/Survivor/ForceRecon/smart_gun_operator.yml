@@ -1,6 +1,7 @@
 - type: job
   parent: RMCSurvivorForeconBase
   id: RMCSurvivorForeconSmartgunOperator
+  setPreference: false
   name: cm-job-name-smart-gun-operator
   startingGear: RMCGearForeconSmartgunOperator
   icon: "CMJobIconSmartGunOperator"

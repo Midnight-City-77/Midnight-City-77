@@ -1,6 +1,7 @@
 - type: job
   parent: CMJobBase
   id: CMMilitaryPolice
+  hidden: true
   name: cm-job-name-militarypolice
   description: cm-job-description-militarypolice
   setPreference: false

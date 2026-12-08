@@ -1,6 +1,8 @@
 ﻿- type: job
   parent: CMSurvivorCorporate
   id: RMCSurvivorHybrisaCorporateLiaison
+  setPreference: false
+  hidden: true
   name: cm-job-name-liaison
   description: cm-job-description-survivor
   spawnMenuRoleName: Corporate Liaison (Hybrisa Survivor)

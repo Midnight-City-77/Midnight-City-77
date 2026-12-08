@@ -4,6 +4,7 @@
 - type: job
   parent: AU14IASFRiflemanBase
   id: CMUIASFMortarGunner
+  setPreference: false
   name: cmu-job-name-iasf-mortar-gunner
   spawnMenuRoleName: IASF Mortar Gunner (Mortar Team)
   playTimeTracker: AU14IASFRifleman
@@ -40,6 +41,7 @@
 - type: job
   parent: AU14IASFRiflemanBase
   id: CMUIASFMortarLoader
+  setPreference: false
   name: cmu-job-name-iasf-mortar-loader
   spawnMenuRoleName: IASF Mortar Loader (Mortar Team)
   playTimeTracker: AU14IASFRifleman

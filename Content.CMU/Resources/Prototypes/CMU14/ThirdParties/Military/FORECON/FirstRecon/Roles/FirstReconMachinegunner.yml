@@ -1,6 +1,7 @@
 - type: job
   parent: AU14FORECONSmartGunOperatorBase
   id: AU14FORECONFirstReconSmartGunOperator
+  setPreference: false
   roundSide: ThirdParty
   roundForce: FORECON
   roundRole: AU14FORECONFirstReconSmartGunOperator
@@ -45,7 +46,7 @@
   icon: "CMJobIconEmpty"
   joinNotifyCrew: false
   supervisors: cm-job-name-squad-leader
-  hidden: false
+  hidden: true
 
 - type: entity
   parent: AU14BaseMobSpeciesOrganicFORECON
