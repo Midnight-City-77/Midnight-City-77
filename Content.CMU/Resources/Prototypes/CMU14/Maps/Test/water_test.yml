@@ -12,11 +12,7 @@
       - type: StationNameSetup
         mapNameTemplate: Water Effects Test Arena
       - type: StationJobs
-        availableJobs:
-          Passenger: [ -1, -1 ]
-
-# Human specimens wear the same equipment so the composed sprite can be compared
-# across depths (including uniform, boots, armor and in-hand sprites).
+        availableJobs: {}
 - type: startingGear
   id: CMUWaterTestGear
   equipment:

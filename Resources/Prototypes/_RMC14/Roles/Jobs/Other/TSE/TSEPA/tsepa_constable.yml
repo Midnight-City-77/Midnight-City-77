@@ -1,30 +1,4 @@
 # TSEPA Constable
-- type: job
-  parent: CMJobBase
-  id: RMCTSEPAConstable
-  setPreference: false
-  name: rmc-job-name-tsepa-constable
-  description: rmc-job-description-tsepa-Ccnstable
-  playTimeTracker: RMCJobTSEPAConstable
-  ranks:
-    RMCRankTSEPAConstable: []
-  startingGear: RMCGearTSEPAConstable
-  icon: "RMCJobIconTSEPAConstable"
-  joinNotifyCrew: false
-  accessGroups:
-  - ColonistTSEPA
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      preset: RMCSkillPresetSurvivorMarshal
-    - type: NpcFactionMember
-      factions:
-      - TSE
-    - type: JobPrefix
-      prefix: rmc-job-prefix-tsepa-constable
-  hidden: true
-
 - type: startingGear
   id: RMCGearTSEPAConstable
   equipment:
@@ -37,22 +11,6 @@
     id: RMCIDCardTSEPA
     belt: RMCBeltHolsterPistolTSEFilledL54
     back: RMCSatchelTSEPA
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointTSEPAConstable
-  # cmu edit start: TSEPA renamed to NSPA
-  name: nspa constable spawn point
-  # cmu edit end
-  components:
-  - type: SpawnPoint
-    job_id: RMCTSEPAConstable
-  - type: Sprite
-    layers:
-    - sprite: Markers/jobs.rsi
-      state: green
-    - sprite: _RMC14/Objects/Clothing/OuterClothing/CMB/cmb_light_armor.rsi
-      state: icon
 
 - type: playTimeTracker
   id: RMCJobTSEPAConstable

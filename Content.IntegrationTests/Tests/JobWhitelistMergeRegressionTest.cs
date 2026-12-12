@@ -37,41 +37,51 @@ public sealed class JobWhitelistMergeRegressionTest : GameTest
 
     [TestPrototypes]
     private const string Prototypes = @"
+- type: playTimeTracker
+  id: JobWhitelistMergeTracker
+
 - type: job
-  parent: Passenger
+  parent: CMJobBase
   id: JobWhitelistMergeRoot
+  playTimeTracker: JobWhitelistMergeTracker
   whitelisted: true
 
 - type: job
   parent: JobWhitelistMergeRoot
   id: JobWhitelistMergeChild
+  playTimeTracker: JobWhitelistMergeTracker
   whitelistParent: JobWhitelistMergeRoot
 
 - type: job
   parent: JobWhitelistMergeChild
   id: JobWhitelistMergeGrandchild
+  playTimeTracker: JobWhitelistMergeTracker
   whitelistParent: JobWhitelistMergeChild
 
 - type: job
-  parent: Passenger
+  parent: CMJobBase
   id: JobWhitelistMergeUnrelated
+  playTimeTracker: JobWhitelistMergeTracker
   whitelisted: true
 
 - type: job
-  parent: Passenger
+  parent: CMJobBase
   id: JobWhitelistMergeCycleA
+  playTimeTracker: JobWhitelistMergeTracker
   whitelisted: true
   whitelistParent: JobWhitelistMergeCycleB
 
 - type: job
-  parent: Passenger
+  parent: CMJobBase
   id: JobWhitelistMergeCycleB
+  playTimeTracker: JobWhitelistMergeTracker
   whitelisted: true
   whitelistParent: JobWhitelistMergeCycleA
 
 - type: job
-  parent: Passenger
+  parent: CMJobBase
   id: JobWhitelistMergePublic
+  playTimeTracker: JobWhitelistMergeTracker
   whitelisted: false
 ";
 

@@ -44,8 +44,6 @@
   id: BaseNukeops
   prefRoles:
   - GenericTeamAntagonist # For antag ban purposes
-  roleLoadout:
-  - RoleSurvivalNukie
   components:
   - type: NukeOperative
   - type: NpcFactionMember

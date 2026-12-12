@@ -30,14 +30,12 @@
     - DoorBumpOpener
     - RMCSynthGrabbable
   - type: Xeno
-    role: CMXenoSentinel
     tier: 1
     hudOffset: -0.15,0.157
     unlockAt: 300 # 5 minutes
   - type: XenoLight
   - type: XenoDevolve
-    devolvesTo:
-    - CMXenoLarva
+    devolvesTo: []
     canBeDevolvedByOther: false
   - type: XenoDevour
   - type: XenoPlasma
@@ -49,10 +47,8 @@
   - type: XenoEvolution
     canEvolveWithoutGranter: true
     max: 200
-    evolvesTo:
-    - CMXenoSpitter
-    evolvesToWithoutPoints:
-    - CMXenoQueen
+    evolvesTo: []
+    evolvesToWithoutPoints: []
   - type: MeleeWeapon
     damage:
       types:
@@ -186,7 +182,6 @@
         Piercing: 8.34
   - type: XenoStrain
     name: rmc-xeno-toxic-name
-    baseCaste: CMXenoSentinel # CMU14: allow returning to the unstrained caste.
     description: rmc-xeno-toxic-description
     popup: rmc-xeno-toxic-popup
   - type: XenoHidden

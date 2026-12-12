@@ -18,8 +18,8 @@ public sealed partial class CMUAdjutantLockDoorSystem : EntitySystem
     [Dependency] private  SharedGameTicker _gameTicker = default!;
     [Dependency] private  MobStateSystem _mobState = default!;
 
-    private static readonly ProtoId<JobPrototype> AdjutantJob = "AU14JobGOVFORAdjutant";
-    private static readonly ProtoId<JobPrototype> PlatCoJob = "AU14JobGOVFORPlatCo";
+    private static readonly string AdjutantJob = "AU14JobGOVFORAdjutant";
+    private static readonly string PlatCoJob = "AU14JobGOVFORPlatCo";
 
     public override void Initialize()
     {

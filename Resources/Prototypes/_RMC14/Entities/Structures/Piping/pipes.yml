@@ -44,7 +44,7 @@
         acts: ["Breakage"]
 
 - type: entity
-  parent: [RMCBasePipe, GasPipeHalf]
+  parent: [RMCBasePipe]
   id: RMCGasPipeHalf
   suffix: RMC Half
   categories: [HideSpawnMenu] # CMU14
@@ -58,7 +58,7 @@
     node: half
 
 - type: entity
-  parent: [RMCBasePipe, GasPipeStraight]
+  parent: [RMCBasePipe]
   id: RMCGasPipeStraight
   suffix: RMC Straight
   categories: [HideSpawnMenu] # CMU14
@@ -72,7 +72,7 @@
     node: straight
 
 - type: entity
-  parent: [RMCBasePipe, GasPipeBend]
+  parent: [RMCBasePipe]
   id: RMCGasPipeBend
   suffix: RMC Bend
   categories: [HideSpawnMenu] # CMU14
@@ -86,7 +86,7 @@
     node: bend
 
 - type: entity
-  parent: [RMCBasePipe, GasPipeTJunction]
+  parent: [RMCBasePipe]
   id: RMCGasPipeTJunction
   suffix: RMC TJunction
   categories: [HideSpawnMenu] # CMU14
@@ -100,7 +100,7 @@
     node: tjunction
 
 - type: entity
-  parent: [RMCBasePipe, GasPipeFourway]
+  parent: [RMCBasePipe]
   id: RMCGasPipeFourway
   suffix: RMC Fourway
   categories: [HideSpawnMenu] # CMU14

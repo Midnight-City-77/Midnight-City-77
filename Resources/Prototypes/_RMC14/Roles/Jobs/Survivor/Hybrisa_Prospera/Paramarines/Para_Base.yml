@@ -1,22 +1,3 @@
-- type: job
-  parent: RMCSurvivorMilitary
-  id: RMCSurvivorParaBase
-  name: rmc-job-name-para
-  description: rmc-job-description-para
-  ranks:
-    RMCRankParaPrivateSecondClass: []
-  supervisors: cm-job-supervisors-royal-tl
-  accessGroups:
-    - Colonist
-  joinNotifyCrew: false
-  startingGear: RMCGearParaBase
-  hasIcon: true
-  greeting: rmc-job-greeting-para
-  playTimeTracker: RMCJobSurvivorMilitary
-  spawnMenuRoleName: Royal Paramarine Survivor (Base)
-  abstract: true
-  hidden: true
-
 - type: startingGear
   id: RMCGearParaBase
   equipment:

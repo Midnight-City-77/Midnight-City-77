@@ -421,7 +421,7 @@
       count: 25
       whitelist: null
   - type: Tag
-    tags: [ ]
+    tags: []
 
 - type: entity
   parent: RMCBoxBase

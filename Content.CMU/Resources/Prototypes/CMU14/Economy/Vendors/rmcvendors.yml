@@ -422,13 +422,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/medical_gear.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORPlatoonCorpsman
-    - AU14JobGOVFOROfficerMedical
-    - AU14JobGOVFORAuxSupportSynth
-    - AU14JobOPFORPlatoonCorpsman
-    - AU14JobOPFOROfficerMedical
-    - AU14JobOPFORAuxSupportSynth
+    jobs: []
     sections:
     - name: cmu-vendor-section-pressurized-canisters
       entries:
@@ -870,12 +864,7 @@
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/smart_gun_operator_gear.rsi
   - type: CMAutomatedVendor
     # only the role that uses this vendor
-    jobs:
-    - AU14JobGOVFORSquadAutomaticRifleman
-    - AU14JobGOVFORSquadAutomaticRiflemanRMC
-    - AU14JobGOVFORSquadAutomaticRiflemanUPP
-    - AU14JobGOVFORSquadAutomaticRiflemanWYPMC
-    - AU14JobOPFORSquadAutomaticRifleman
+    jobs: []
     sections:
     - name: Essential Equipment
       takeAll: CMUAREssentialEquipment
@@ -917,13 +906,7 @@
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
     # only the role that uses this vendor
-    jobs:
-    - AU14JobGOVFORSectionSergeant
-    - AU14JobGOVFORSectionSergeantCMBCIU
-    - AU14JobGOVFORSectionSergeantRMC
-    - AU14JobGOVFORSectionSergeantUPP
-    - AU14JobGOVFORSectionSergeantWYPMC
-    - AU14JobOPFORSectionSergeant
+    jobs: []
     sections:
     - name: Helmets and Hats
       choices: { CMHat: 1 }
@@ -961,13 +944,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORSquadSergeant
-    - AU14JobOPFORSquadSergeant
-    - AU14JobGOVFORSquadSergeantCMBCIU
-    - AU14JobGOVFORSquadSergeantRMC
-    - AU14JobGOVFORSquadSergeantUPP
-    - AU14JobGOVFORSquadSergeantWYPMC
+    jobs: []
     sections:
     - name: cmu-vendor-section-sl-scopes
       choices: { CMUSquadLeaderScope: 1 }
@@ -1128,9 +1105,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORRadioTrafficOperator
-    - AU14JobOPFORRadioTrafficOperator
+    jobs: []
     sections:
     - name: Equipment
       takeAll: CMStandard
@@ -1248,11 +1223,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/combat_technician_gear.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORSquadCombatTech
-    - AU14JobOPFORSquadCombatTech
-    - AU14JobGOVFOROfficerEngi
-    - AU14JobOPFOROfficerEngi
+    jobs: []
     sections:
     - name: Engineer Set
       takeAll: CMEngineerSet
@@ -1786,11 +1757,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORVehicleCommander
-    - AU14JobOPFORVehicleCommander
-    - AU14JobGOVFORVehicleCrewman
-    - AU14JobOPFORVehicleCrewman
+    jobs: []
     sections:
     - name: Essential Equipment
       takeAll: CMUAREssentialEquipment

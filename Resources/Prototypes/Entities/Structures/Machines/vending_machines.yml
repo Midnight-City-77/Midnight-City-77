@@ -1,4 +1,4 @@
-﻿# base
+# base
 
 - type: entity
   abstract: true
@@ -267,7 +267,6 @@
     access: [["Bar"]]
   - type: GuideHelp
     guides:
-    - Bartender
     - Drinks
 
 - type: entity
@@ -299,7 +298,6 @@
     access: [["SyndicateAgent"]]
   - type: GuideHelp
     guides:
-    - Bartender
     - Drinks
 
 - type: entity
@@ -903,8 +901,7 @@
     energy: 3.0
     color: "#9dc5c9"
   - type: GuideHelp
-    guides:
-    - MedicalDoctor
+    guides: []
   - type: AmbientMusicMarkerMedical
 
 - type: entity
@@ -2105,7 +2102,6 @@
   - type: GuideHelp
     guides:
     - Chemicals
-    - Chemist
   - type: AmbientMusicMarkerMedical
 
 - type: entity

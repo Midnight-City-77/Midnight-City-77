@@ -35,7 +35,6 @@
       800: Critical
       900: Dead
   - type: Xeno
-    role: CMXenoCrusher
     actionIds:
     - ActionXenoRest
     - ActionXenoRegurgitate
@@ -50,8 +49,7 @@
     standHealingMultiplier: 0.66
   - type: XenoHeavy
   - type: XenoDevolve
-    devolvesTo:
-    - CMXenoWarrior
+    devolvesTo: []
   - type: XenoDevour
   - type: XenoStomp
     directional: true

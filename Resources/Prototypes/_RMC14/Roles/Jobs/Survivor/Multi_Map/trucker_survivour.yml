@@ -1,28 +1,3 @@
-﻿- type: job
-  parent: CMSurvivor
-  id: CMSurvivorTrucker
-  setPreference: false
-  hidden: true
-  name: cm-job-name-survivor-trucker
-  description: cm-job-description-survivor
-  startingGear: RMCGearSurvivorTrucker
-  playTimeTracker: CMJobSurvivorEngineer
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      preset: RMCSkillPresetSurvivorTrucker
-    - type: EquipEntityPreset
-      preset: RMCSurvivorPresetTrucker
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-  useLoadoutOfJob: CMSurvivorEngineer # for inheritance
-
 - type: startingGear
   id: RMCGearSurvivorTrucker
   equipment:
@@ -37,37 +12,7 @@
   - RMCVanWheel
 
 - type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorTrucker
-  name: survivor trucker spawn point
-  components:
-  - type: SpawnPoint
-    job_id: CMSurvivor
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
-
-- type: entity
   parent: RMCSurvivorPresetCivilian
   id: RMCSurvivorPresetTrucker
   name: trucker colonist preset
   categories: [ HideSpawnMenu ]
-
-- type: entity
-  parent: MarkerBase
-  id: RMCRandomHumanoidSurvivorTrucker
-  name: trucker colonist ghost role
-  components:
-  - type: Sprite
-    layers:
-    - state: red
-  - type: RandomHumanoidSpawner
-    settings: RMCSurvivorTrucker
-
-- type: randomHumanoidSettings
-  parent: RMCSettingsGhostRole
-  id: RMCSurvivorTrucker
-  components:
-  - type: RMCJobSpawner
-    job: CMSurvivorTrucker

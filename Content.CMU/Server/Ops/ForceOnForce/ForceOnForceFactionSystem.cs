@@ -27,8 +27,8 @@ namespace Content.Server.CMU14.Ops.ForceOnForce;
 public sealed partial class ForceOnForceFactionSystem : EntitySystem
 {
     private const double ConfirmValiditySeconds = 60;
-    private static readonly ProtoId<JobPrototype> GovforRifleman = "AU14JobGOVFORSquadRifleman";
-    private static readonly ProtoId<JobPrototype> OpforRifleman = "AU14JobOPFORSquadRifleman";
+    private static readonly string GovforRifleman = "AU14JobGOVFORSquadRifleman";
+    private static readonly string OpforRifleman = "AU14JobOPFORSquadRifleman";
 
     [Dependency] private GameTicker _gameTicker = default!;
     [Dependency] private IChatManager _chat = default!;

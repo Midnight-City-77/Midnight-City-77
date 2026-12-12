@@ -25510,7 +25510,7 @@
 
 
 - type: entity
-  parent: [ GasThermoMachineFreezer, CMUYautjaStructureYautjaMachinesFreezer0 ]
+  parent: [CMUYautjaStructureYautjaMachinesFreezer0]
   id: CMUHunterShipPlacedGasThermoMachineFreezerFreezer0East
   name: "Gas cooling system"
   description: "Cools gas when connected to pipe network."
@@ -25565,7 +25565,7 @@
 
 
 - type: entity
-  parent: [ GasThermoMachineFreezer, CMUYautjaStructureYautjaMachinesFreezer0 ]
+  parent: [CMUYautjaStructureYautjaMachinesFreezer0]
   id: CMUHunterShipPlacedGasThermoMachineFreezerFreezer0West
   name: "Gas cooling system"
   description: "Cools gas when connected to pipe network."

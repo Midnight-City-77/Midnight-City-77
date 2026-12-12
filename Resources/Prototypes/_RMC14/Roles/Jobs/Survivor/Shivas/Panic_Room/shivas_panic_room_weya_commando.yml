@@ -1,46 +1,3 @@
-- type: job
-  parent: CMSurvivor
-  id: RMCSurvivorPMCCommandoShivas
-  setPreference: false
-  hidden: true
-  name: rmc-job-name-survivor-shivas-weya-commando
-  description: rmc-job-description-survivor
-  ranks:
-    RMCRankWeYaCommando: []
-  supervisors: cm-job-supervisors-we-ya
-  accessGroups:
-  - ColonistPMC
-  startingGear: RMCGearSurvivorShivasCommando
-  icon: RMCJobIconPMCCommando # TODO RMC14: minimap icons of diff factions mechanic
-  hasIcon: true
-  joinNotifyCrew: false
-  camouflageStartingGear: null
-  greeting: rmc-job-greeting-shivas-commando
-  playTimeTracker: CMJobSurvivorSecurity
-  spawnMenuRoleName: Survivor - We-Ya Commando (Shivas)
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      preset: RMCSkillPresetPMCCommando
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: RMCAllowSuitStorage
-    - type: IntelRescueSurvivorObjective
-    - type: EquipEntityPreset
-      preset: RMCSurvivorPresetNoGun
-    - type: NpcFactionMember
-      factions:
-      - WeYa
-      - Civilian
-    - type: TacticalMapIcon
-      icon:
-        sprite: /Textures/_RMC14/Interface/map_blips.rsi
-        state: pmc_gun
-      background:
-        sprite: /Textures/_RMC14/Interface/map_blips.rsi
-        state: background_wy_com
-
 - type: startingGear
   parent: RMCGearSurvivor
   id: RMCGearSurvivorShivasCommando
@@ -150,15 +107,3 @@
   icon:
     sprite: _RMC14/Interface/cm_job_icons.rsi
     state: pmc_commando_gun
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorPanicRoomCommando
-  name: special survivor panic room commando spawn point
-  components:
-  - type: SpawnPoint
-    job_id: RMCSurvivorPMCCommandoShivas
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv

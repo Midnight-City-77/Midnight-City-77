@@ -39,7 +39,6 @@
         Quantity: 1
   - type: XenoHeavy
   - type: Xeno
-    role: CMU14JobPathogenBrute
     tier: 3
     hudOffset: -0.1, 0.25
     emoteSounds: Pathogen

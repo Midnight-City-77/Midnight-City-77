@@ -1,36 +1,15 @@
-﻿- type: entity
+- type: entity
   id: CMJobsXeno
   categories: [ HideSpawnMenu ]
   components:
   - type: JobGroup
     name: role-timer-xeno-roles
     color: "#8b36a6"
-    jobs:
-    - CMXenoBoiler
+    jobs: []
     # CMU14
-    - CMXenoBull
     # CMU14
-    - CMXenoBurrower
-    - CMXenoCarrier
-    - CMXenoReaper # CMU14
-    - CMXenoCrusher
-    - CMXenoDefender
-    - CMXenoDrone
-    - CMXenoHivelord
-    - CMXenoParasite
-    - CMXenoLarva
-    - CMXenoLesserDrone
-    - CMXenoLurker
-    - CMXenoPraetorian
-    - CMXenoQueen
-    - CMXenoRavager
-    - CMXenoRunner
-    - CMXenoSentinel
-    - CMXenoSpitter
     # CMU14
-    - CMXenoWarlock
     # CMU14
-    - CMXenoWarrior
 
 - type: entity
   id: CMJobsXenoDrones
@@ -39,14 +18,7 @@
   - type: JobGroup
     name: role-timer-xeno-drones
     color: "#8b36a6"
-    jobs:
-    - CMXenoBurrower
-    - CMXenoCarrier
-    - CMXenoReaper # CMU14
-    - CMXenoDrone
-    - CMXenoHivelord
-    - CMXenoLesserDrone
-    - CMXenoQueen
+    jobs: []
 
 - type: entity
   id: CMJobsXenoTierThree
@@ -55,11 +27,6 @@
   - type: JobGroup
     name: role-timer-xeno-tier-three
     color: "#8b36a6"
-    jobs:
-    - CMXenoBoiler
-    - CMXenoCrusher
-    - CMXenoPraetorian
-    - CMXenoRavager
+    jobs: []
     # CMU14
-    - CMXenoWarlock
     # CMU14

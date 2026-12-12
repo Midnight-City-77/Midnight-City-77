@@ -1,31 +1,4 @@
 # TSEPA Senior Constable
-- type: job
-  parent: CMJobBase
-  id: RMCTSEPASeniorConstable
-  setPreference: false
-  name: rmc-job-name-tsepa-senior-constable
-  description: rmc-job-description-tsepa-senior-constable
-  playTimeTracker: RMCJobTSEPASeniorConstable
-  ranks:
-    RMCRankTSEPASeniorConstable: []
-  startingGear: RMCGearTSEPASeniorConstable
-  icon: "RMCJobIconTSEPASeniorConstable"
-  joinNotifyCrew: false
-  accessGroups:
-  - ColonistTSEPABrig
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      preset: RMCSkillPresetSurvivorMarshal
-    - type: NpcFactionMember
-      factions:
-      - TSE
-    - type: JobPrefix
-      prefix: rmc-job-prefix-tsepa-senior-constable
-    - type: RMCTrackable
-  hidden: true
-
 - type: startingGear
   id: RMCGearTSEPASeniorConstable
   equipment:
@@ -38,22 +11,6 @@
     id: RMCIDCardTSEPASilverGold
     belt: RMCBeltHolsterRevolverSpearheadFill
     back: RMCSatchelTSEPA
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointTSEPASeniorConstable
-  # cmu edit start: TSEPA renamed to NSPA
-  name: nspa senior constable spawn point
-  # cmu edit end
-  components:
-  - type: SpawnPoint
-    job_id: RMCTSEPASeniorConstable
-  - type: Sprite
-    layers:
-    - sprite: Markers/jobs.rsi
-      state: green
-    - sprite: _RMC14/Objects/Clothing/OuterClothing/CMB/cmb_light_armor.rsi
-      state: icon
 
 - type: playTimeTracker
   id: RMCJobTSEPASeniorConstable

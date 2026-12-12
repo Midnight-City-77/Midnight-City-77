@@ -111,7 +111,7 @@
 - type: startingGear
   id: MCGear6thStreetCaptain
   equipment:
-    jumpsuit: CMJumpsuitColonistCLFArmband
+    jumpsuit: MCJumpsuitColonistArmband
     outerClothing: RMCArmorVestFlak
     gloves: CMHandsBrown
     shoes: CMBootsBrown
@@ -122,7 +122,7 @@
 - type: startingGear
   id: MCGear6thStreetLieutenant
   equipment:
-    jumpsuit: CMJumpsuitColonistCLFArmband
+    jumpsuit: MCJumpsuitColonistArmband
     outerClothing: RMCArmorVestCivilian
     gloves: CMHandsBrown
     shoes: CMBootsBrown
@@ -132,7 +132,7 @@
 - type: startingGear
   id: MCGear6thStreetCorporal
   equipment:
-    jumpsuit: CMJumpsuitColonistCLFArmband
+    jumpsuit: MCJumpsuitColonistArmband
     outerClothing: RMCArmorVestCivilian
     gloves: CMHandsBrown
     shoes: CMBootsBrown
@@ -142,7 +142,7 @@
 - type: startingGear
   id: MCGear6thStreetPrivate
   equipment:
-    jumpsuit: CMJumpsuitColonistCLFArmband
+    jumpsuit: MCJumpsuitColonistArmband
     gloves: CMHandsBrown
     shoes: CMBootsBrown
     id: CMIDCardColonist

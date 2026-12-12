@@ -19,10 +19,6 @@ public sealed class BiomorphBodyTest : GameTest
 {
     private static readonly string[] Forms =
     [
-        "AU14BiomorphSkitter",
-        "AU14BiomorphGrunt",
-        "AU14BiomorphSpider",
-        "AU14BiomorphMimic",
     ];
 
     private static readonly string[] AnimalOrganCategories =

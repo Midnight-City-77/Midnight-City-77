@@ -1,15 +1,3 @@
-- type: job
-  parent: CMSurvivorSecurity
-  id: RMCSurvivorShivasILRCPeacekeeper
-  setPreference: false
-  hidden: true
-  name: cm-job-name-survivor-un-peacekeeper
-  description: cm-job-description-survivor
-  playTimeTracker: CMJobSurvivorSecurity
-  startingGear: RMCGearSurvivorShivasILRCPeacekeeper
-  spawnMenuRoleName: ILRC peacekeeper (Shivas Survivor)
-  camouflageStartingGear: null
-
 - type: startingGear
   parent: RMCGearSurvivorILRCPeacekeeper
   id: RMCGearSurvivorShivasILRCPeacekeeper
@@ -19,15 +7,3 @@
     outerClothing: RMCCoatSnowSurvivorSecurity
     gloves: RMCHandsVeteran
     shoes: RMCBootsPMC
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorShivasILRCPeacekeeper
-  name: survivor shivas ILRC peacekeeper spawn point
-  components:
-  - type: SpawnPoint
-    job_id: RMCSurvivorShivasILRCPeacekeeper
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv

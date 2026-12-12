@@ -46,7 +46,7 @@
     containers:
       storagebase: !type:Container
         occludes: false # CMU14: lights stored in a worn helmet shine out of it
-        ents: [ ]
+        ents: []
   - type: UserInterface
     interfaces:
       enum.StorageUiKey.Key:
@@ -233,5 +233,5 @@
     - Hair
     - HeadTop
     - HeadSide
-    unfoldedHideLayers: [ ]
+    unfoldedHideLayers: []
   - type: HideLayerClothing

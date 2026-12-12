@@ -367,7 +367,7 @@
     containers:
       toggleable-clothing: !type:ContainerSlot { }
       storagebase: !type:Container
-        ents: [ ]
+        ents: []
 ##########################################################
 
 - type: entity
@@ -731,7 +731,7 @@
     containers:
       toggleable-clothing: !type:ContainerSlot { }
       storagebase: !type:Container
-        ents: [ ]
+        ents: []
 ################################################################
 
 - type: entity

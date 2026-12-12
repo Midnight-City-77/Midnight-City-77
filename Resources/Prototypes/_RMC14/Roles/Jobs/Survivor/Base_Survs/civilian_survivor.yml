@@ -1,55 +1,3 @@
-- type: job
-  parent: RMCJobRibbonBase
-  id: CMSurvivor
-  setPreference: false
-  hidden: true
-  name: cm-job-name-survivor
-  description: cm-job-description-survivor
-  playTimeTracker: CMJobSurvivor
-  requirements:
-  - !type:DepartmentTimeRequirement
-    department: CMSquad
-    time: 18000 # 5 hours
-  - !type:RoleTimeRequirement
-    role: CMJobCombatTech
-    time: 18000 # 5 hours
-  - !type:RoleTimeRequirement
-    role: CMJobHospitalCorpsman
-    time: 18000 # 5 hours
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RMCGearSurvivor
-  dummyStartingGear: RMCGearSurvivorEquipped
-  icon: "CMJobIconEmpty"
-  joinNotifyCrew: false
-  supervisors: cm-job-supervisors-nobody
-  accessGroups:
-  - Colonist
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      skills:
-        RMCSkillConstruction: 1
-        RMCSkillEndurance: 2
-        RMCSkillFireman: 1
-        RMCSkillFirearms: 2
-    - type: EquipEntityPreset
-      preset: RMCSurvivorPresetCivilianOutfits
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-  greeting: rmc-job-greeting-survivor
-  hasIcon: false
-  useLoadoutOfJob: CMSurvivor # for inheritance
-  basePlaytimeTracker: true
-  camouflageStartingGear:
-    Snow: RMCGearSurvivorSnowGear
-
 - type: startingGear
   id: RMCGearSurvivorBaseNoBackpack
   equipment:
@@ -84,19 +32,6 @@
     outerClothing: RMCCoatSnowSurvivor
     gloves: CMHandsBlackMarine
     shoes: CMBootsBlackFilled
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: CMSpawnPointSurvivor
-  name: survivor spawn point
-  suffix: Job Spawn, Main
-  components:
-  - type: SpawnPoint
-    job_id: CMSurvivor
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: entity
   parent: CMGuidebookRole
@@ -194,21 +129,3 @@
     - [ RMCJumpsuitLiaisonGreenWorkwear, RMCShoesLaceupBrown, RMCHydroApron ] # Botanist (TODO: Add Hatchet)
     - [ CMJumpsuitLiaisonBlack, RMCShoesLaceup, RMCJacketCorporateBlue, ClothingHeadHatBowlerHat ] # Bartender
     - [ CMJumpsuitTShirtGray, RMCShoesWeYaStompers, RMCOuterClothingExternalWebbing ] # Protagonist
-
-- type: entity
-  parent: MarkerBase
-  id: RMCRandomHumanoidSurvivorCivilian
-  name: civilian colonist ghost role
-  components:
-  - type: Sprite
-    layers:
-    - state: red
-  - type: RandomHumanoidSpawner
-    settings: RMCSurvivorCivilian
-
-- type: randomHumanoidSettings
-  parent: RMCSettingsGhostRole
-  id: RMCSurvivorCivilian
-  components:
-  - type: RMCJobSpawner
-    job: CMSurvivor

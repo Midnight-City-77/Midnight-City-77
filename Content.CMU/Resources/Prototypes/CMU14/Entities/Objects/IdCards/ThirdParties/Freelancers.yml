@@ -5,7 +5,6 @@
   name: Freelancer rifleman ID card
   components:
   - type: PresetIdCard
-    job: CMUJobFreelancerStandard
   - type: ItemIFF
     factions:
     - CMUFreelancers
@@ -17,7 +16,6 @@
   name: Freelancer medic ID card
   components:
   - type: PresetIdCard
-    job: CMUJobFreelancerMedic
   - type: ItemIFF
     factions:
     - CMUFreelancers
@@ -29,7 +27,6 @@
   name: Freelancer leader ID card
   components:
   - type: PresetIdCard
-    job: CMUJobFreelancerLeader
   - type: ItemIFF
     factions:
     - CMUFreelancers

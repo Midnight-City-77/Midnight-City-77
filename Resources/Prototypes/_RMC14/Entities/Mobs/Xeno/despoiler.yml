@@ -63,7 +63,6 @@
       650: Critical
       750: Dead
   - type: Xeno
-    role: RMCXenoDespoiler
     tier: 3
     hudOffset: 0,0
     unlockAt: 900
@@ -83,8 +82,7 @@
   - type: XenoClaws
     clawType: Sharp
   - type: XenoDevolve
-    devolvesTo:
-    - CMXenoSpitter
+    devolvesTo: []
   - type: XenoPlasma
     plasma: 500
     maxPlasma: 500

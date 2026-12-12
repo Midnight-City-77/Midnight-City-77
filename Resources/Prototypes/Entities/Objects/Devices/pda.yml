@@ -227,8 +227,7 @@
   - type: Icon
     state: pda-internmed
   - type: GuideHelp
-    guides:
-    - MedicalDoctor
+    guides: []
 
 - type: entity
   parent: BaseSecurityPDA
@@ -776,8 +775,7 @@
   - type: Icon
     state: pda-medical
   - type: GuideHelp
-    guides:
-    - MedicalDoctor
+    guides: []
 
 - type: entity
   parent: MedicalPDA

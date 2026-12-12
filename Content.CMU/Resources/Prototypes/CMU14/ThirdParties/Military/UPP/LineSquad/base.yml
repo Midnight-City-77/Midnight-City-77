@@ -1,5 +1,0 @@
-- type: entity
-  parent: AU14BaseMobSpeciesOrganicTDThirdparty
-  id: CMUBaseMobSpeciesUPPLine
-  abstract: true
-  suffix: CM14, UPP, Line

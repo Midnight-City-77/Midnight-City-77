@@ -1,11 +1,3 @@
-﻿- type: job
-  parent: CMJobXenoBase
-  id: CMXenoHivelord
-  setPreference: false
-  hidden: true
-  name: cm-job-name-xeno-hivelord
-  playTimeTracker: CMJobXenoHivelord
-
 - type: playTimeTracker
   id: CMJobXenoHivelord
   isXeno: true

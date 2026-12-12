@@ -22,26 +22,11 @@
 
 - type: partySpawn
   id: biomorphsParty
-  leadersToSpawn:
-    AU14BiomorphMimic: 1
-  gruntsToSpawn:
-    AU14BiomorphMimic: 1
-    AU14BiomorphSkitter: 1
-  # PartySpawnPrototype field name in YAML is `entsToSpawn` (sic).
-  # Drops the seed flesh nest at the spawn point so the threat has somewhere
-  # to retreat to from the very start.
+  leadersToSpawn: {}
+  gruntsToSpawn: {}
   entsToSpawn:
     AU14BiomorphFleshNest: 1
-  scaling:
-    AU14BiomorphMimic:
-      scale: 0.05
-      whenToBeginScaling: 30
-    AU14BiomorphSkitter:
-      scale: 0.04
-      whenToBeginScaling: 45
-  # Use the xenocf colony-fall markers — abominations + xenos share spawn
-  # points so DistressSignal maps that already have xenocf markers get
-  # automatic support for the abomination threat with no map edits.
+  scaling: {}
   Markers:
     Member: xenocf
     Leader: xenocf
@@ -108,10 +93,8 @@
 # skitter, no nest seed. Available on every planet/mode.
 - type: partySpawn
   id: biomorphSmallParty
-  leadersToSpawn:
-    AU14BiomorphMimic: 1
-  gruntsToSpawn:
-    AU14BiomorphSkitter: 1
+  leadersToSpawn: {}
+  gruntsToSpawn: {}
   spawnTogether: true
 
 - type: thirdParty

@@ -10,8 +10,7 @@
         - type: StationNameSetup
           mapNameTemplate: "Meteor Arena"
         - type: StationJobs
-          availableJobs:
-            Passenger: [ -1, -1 ]
+          availableJobs: {}
 - type: gameMap
   id: dm01-entryway
   mapName: DM01 Entryway
@@ -24,5 +23,4 @@
         - type: StationNameSetup
           mapNameTemplate: "DM01 Entryway"
         - type: StationJobs
-          availableJobs:
-            Passenger: [ -1, -1 ]
+          availableJobs: {}

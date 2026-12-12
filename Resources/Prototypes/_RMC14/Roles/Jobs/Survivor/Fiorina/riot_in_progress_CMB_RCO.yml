@@ -1,41 +1,3 @@
-- type: job
-  parent: CMSurvivorFiorinaRiotOfficer
-  id: RMCSurvivorFiorinaRiotInProgressCMBRiotControlOfficer
-  setPreference: false
-  hidden: true
-  name: cm-job-name-survivor-riot-officer
-  description: cm-job-description-survivor
-  playTimeTracker: CMJobSurvivorSecurity
-  startingGear: RMCGearSurvivorFiorinaRiotInProgressCMBRiotControlOfficer
-  accessGroups:
-  - ColonistSec
-  spawnMenuRoleName: CMB Riot Control Officer (Special Survivor)
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      preset: RMCSkillPresetSurvivorMarshal
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - Bureau
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-    - type: EquipEntityPreset
-      preset: RMCSurvivorPresetRiotInProgressCMBRCO
-    - type: JobPrefix
-      prefix: cm-job-prefix-survivor-riot-officer
-    - type: TacticalMapIcon
-      icon:
-        sprite: /Textures/_RMC14/Interface/map_blips.rsi
-        state: mp
-      background:
-        sprite: /Textures/_RMC14/Interface/map_blips.rsi
-        state: background_cmb
-  greeting: rmc-job-greeting-riot-in-progress-CMB-RCO
-
 - type: startingGear
   id: RMCGearSurvivorFiorinaRiotInProgressCMBRiotControlOfficer
   equipment:
@@ -47,18 +9,6 @@
     gloves: CMHandsBlackMarine
     shoes: RMCBootsPMCFilled
     pocket1: RMCPouchSurvivalBlackFilled
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorFiorinaRiotInProgressUNRiotOfficer
-  name: special survivor fiorina riot in progress cmb riot control officer spawn point
-  components:
-  - type: SpawnPoint
-    job_id: RMCSurvivorFiorinaRiotInProgressCMBRiotControlOfficer
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: entity
   id: RMCSurvivorPresetRiotInProgressCMBRCO
@@ -78,4 +28,3 @@
     - [ RMCJumpsuitRiotControlMK45, RMCPouchMagazineFilledMP5, WeaponSMGMP5, RMCMotionDetectorCompact, RMCExplosiveBreachingCharge, ArmorHelmetPMCRiotShield ]
     - [ RMCJumpsuitRiotControlMK45, RMCPouchMagazineFilledMP5, WeaponSMGMP5, RMCMotionDetectorCompact, RMCExplosiveBreachingCharge, ArmorHelmetPMCRiotShield ]
     primaryWeaponChance: 1
-

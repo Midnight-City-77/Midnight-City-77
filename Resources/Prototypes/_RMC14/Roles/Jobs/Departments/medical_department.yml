@@ -1,4 +1,4 @@
-﻿- type: department
+- type: department
   parent: CMDepartmentBase
   id: CMMedbay
   name: department-CMMedbay
@@ -6,5 +6,4 @@
   color: "#008160"
   roles: []
   departmentRadio: MarineMedical
-  headOfDepartment: CMCMO
   hidden: true

@@ -12,7 +12,7 @@
     settings: RMCCharlieCombatTech
 
 - type: randomHumanoidSettings
-  parent: [RMCCombatTech, RMCCharlieBase]
+  parent: [RMCCharlieBase]
   id: RMCCharlieCombatTech
 
 # fireteam leader
@@ -29,7 +29,7 @@
     settings: RMCCharlieFireteamLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCFireteamLeader, RMCCharlieBase]
+  parent: [RMCCharlieBase]
   id: RMCCharlieFireteamLeader
 
 # hospital corpsman
@@ -46,7 +46,7 @@
     settings: RMCCharlieHospitalCorpsman
 
 - type: randomHumanoidSettings
-  parent: [RMCHospitalCorpsman, RMCCharlieBase]
+  parent: [RMCCharlieBase]
   id: RMCCharlieHospitalCorpsman
 
 # rifleman
@@ -63,7 +63,7 @@
     settings: RMCCharlieRifleman
 
 - type: randomHumanoidSettings
-  parent: [RMCRifleman, RMCCharlieBase]
+  parent: [RMCCharlieBase]
   id: RMCCharlieRifleman
 
 # smart gun operator
@@ -80,7 +80,7 @@
     settings: RMCCharlieSmartGunOperator
 
 - type: randomHumanoidSettings
-  parent: [RMCSmartGunOperator, RMCCharlieBase]
+  parent: [RMCCharlieBase]
   id: RMCCharlieSmartGunOperator
 
 # squad leader
@@ -97,7 +97,7 @@
     settings: RMCCharlieSquadLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCSquadLeader, RMCCharlieBase]
+  parent: [RMCCharlieBase]
   id: RMCCharlieSquadLeader
 
 # weapons specialist
@@ -114,5 +114,5 @@
     settings: RMCCharlieWeaponsSpecialist
 
 - type: randomHumanoidSettings
-  parent: [RMCWeaponsSpecialist, RMCCharlieBase]
+  parent: [RMCCharlieBase]
   id: RMCCharlieWeaponsSpecialist

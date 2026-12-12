@@ -67,23 +67,6 @@
     closePriority: -12
     burstLimit: 2
 
-- type: entity
-  parent: RuMCWeaponLauncherDisposable
-  id: CMUExpeditionDisposableLauncher
-  components:
-  - type: BallisticAmmoProvider
-    proto: RMCRocketHJRA12AT
-  - type: CMUBackblast
-    nearEffect: CMUBackblastSmokeNear
-    farEffect: CMUBackblastSmokeFar
-  - type: CMUExpeditionWeaponRole
-    priority: 45
-    rocket: true
-    minimumRange: 4.5
-    maximumRange: 6
-    burstLimit: 1
-    blastRadius: 4
-
 - type: startingGear
   id: CMUExpeditionAssaultGear
   equipment:

@@ -10,8 +10,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/equipment.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMSeniorEnlistedAdvisor
+    jobs: []
     sections:
     - name: Standard Equipment
       takeAll: CMStandard
@@ -123,8 +122,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/guns.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMSeniorEnlistedAdvisor
+    jobs: []
     sections:
     - name: Personal Primary
       choices: { CMPrimary: 1 }

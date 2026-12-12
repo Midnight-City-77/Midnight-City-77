@@ -1,22 +1,4 @@
 # Leader
-- type: job
-  id: ERTLeader
-  hidden: true
-  name: job-name-ertleader
-  description: job-description-ertleader
-  playTimeTracker: JobERTLeader
-  setPreference: false
-  startingGear: ERTLeaderGearEVA
-  icon: "JobIconERTLeader"
-  supervisors: job-supervisors-centcom
-  accessGroups:
-  - AllAccess
-  access:
-  - CentralCommand
-  special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
-
 - type: startingGear
   parent: ERTLeaderGearEVA
   id: ERTLeaderGear
@@ -91,34 +73,12 @@
 
 - type: chameleonOutfit
   id: ERTLeaderChameleonOutfit
-  job: ERTLeader
   hasMindShield: true
   equipment:
     head: ClothingHeadHelmetHardsuitERTLeader
     neck: ClothingNeckBronzeheart
 
 # Chaplain
-- type: job
-  id: ERTChaplain
-  hidden: true
-  name: job-name-ertchaplain
-  description: job-description-ertchaplain
-  playTimeTracker: JobERTChaplain
-  setPreference: false
-  startingGear: ERTChaplainGear
-  icon: "JobIconERTChaplain"
-  supervisors: job-supervisors-centcom
-  accessGroups:
-  - AllAccess
-  access:
-  - CentralCommand
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: BibleUser #Lets them heal with bibles
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
-
 - type: startingGear
   parent: ERTChaplainGearEVA
   id: ERTChaplainGear
@@ -166,7 +126,6 @@
 
 - type: chameleonOutfit
   id: ERTChaplainChameleonOutfit
-  job: ERTChaplain
   hasMindShield: true
   equipment:
     head: ClothingHeadHelmetHardsuitERTChaplain
@@ -175,24 +134,6 @@
     shoes: ClothingShoesBootsMagAdv
 
 # Engineer
-- type: job
-  id: ERTEngineer
-  hidden: true
-  name: job-name-ertengineer
-  description: job-description-ertengineer
-  playTimeTracker: JobERTEngineer
-  setPreference: false
-  startingGear: ERTEngineerGearEVA
-  icon: "JobIconERTEngineer"
-  supervisors: job-supervisors-centcom
-  accessGroups:
-  - AllAccess
-  access:
-  - CentralCommand
-  special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
-
 - type: startingGear
   parent: ERTEngineerGearEVA
   id: ERTEngineerGear
@@ -262,31 +203,12 @@
 
 - type: chameleonOutfit
   id: ERTEngineerChameleonOutfit
-  job: ERTEngineer
   hasMindShield: true
   equipment:
     head: ClothingHeadHelmetHardsuitERTEngineer
     neck: ClothingNeckEngineermedal
 
 # Security
-- type: job
-  id: ERTSecurity
-  hidden: true
-  name: job-name-ertsecurity
-  description: job-description-ertsecurity
-  playTimeTracker: JobERTSecurity
-  setPreference: false
-  startingGear: ERTSecurityGearEVA
-  icon: "JobIconERTSecurity"
-  supervisors: job-supervisors-centcom
-  accessGroups:
-  - AllAccess
-  access:
-  - CentralCommand
-  special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
-
 - type: startingGear
   parent: ERTSecurityGearEVA
   id: ERTSecurityGear
@@ -449,31 +371,12 @@
 
 - type: chameleonOutfit
   id: ERTSecurityChameleonOutfit
-  job: ERTSecurity
   hasMindShield: true
   equipment:
     head: ClothingHeadHelmetHardsuitERTSecurity
     neck: ClothingNeckSecuritymedal
 
 # Medical
-- type: job
-  id: ERTMedical
-  hidden: true
-  name: job-name-ertmedic
-  description: job-description-ertmedic
-  playTimeTracker: JobERTMedical
-  setPreference: false
-  startingGear: ERTMedicalGearEVA
-  icon: "JobIconERTMedic"
-  supervisors: job-supervisors-centcom
-  accessGroups:
-  - AllAccess
-  access:
-  - CentralCommand
-  special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
-
 - type: startingGear
   parent: ERTMedicalGearEVA
   id: ERTMedicalGear
@@ -549,31 +452,12 @@
 
 - type: chameleonOutfit
   id: ERTMedicalChameleonOutfit
-  job: ERTMedical
   hasMindShield: true
   equipment:
     head: ClothingHeadHelmetHardsuitERTMedical
     neck: ClothingNeckStethoscope
 
 # Janitor
-- type: job
-  id: ERTJanitor
-  hidden: true
-  name: job-name-ertjanitor
-  description: job-description-ertjanitor
-  playTimeTracker: JobERTJanitor
-  setPreference: false
-  startingGear: ERTJanitorGearEVA
-  icon: "JobIconERTJanitor"
-  supervisors: job-supervisors-centcom
-  accessGroups:
-  - AllAccess
-  access:
-  - CentralCommand
-  special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
-
 - type: startingGear
   parent: ERTJanitorGearEVA
   id: ERTJanitorGear
@@ -624,7 +508,6 @@
 
 - type: chameleonOutfit
   id: ERTJanitorChameleonOutfit
-  job: ERTJanitor
   hasMindShield: true
   equipment:
     head: ClothingHeadHelmetHardsuitERTJanitor

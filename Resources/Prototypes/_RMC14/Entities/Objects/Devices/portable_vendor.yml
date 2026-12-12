@@ -28,8 +28,7 @@
   description: A suitcase-sized automated storage and retrieval system. Designed to efficiently store and selectively dispense small items. This one has the Weyland-Yutani logo stamped on its side.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobCivilianCorporateLiaison
+    jobs: []
     sections:
     - name: Incentives
       entries:

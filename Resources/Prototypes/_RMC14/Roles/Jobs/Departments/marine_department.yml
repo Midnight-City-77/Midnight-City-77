@@ -1,4 +1,4 @@
-﻿- type: department
+- type: department
   parent: CMDepartmentBase
   id: CMSquad
   name: department-CMSquad
@@ -6,5 +6,4 @@
   color: "#DE3A3A"
   roles: []
   departmentRadio: null
-  headOfDepartment: CMSquadLeader
   hidden: true

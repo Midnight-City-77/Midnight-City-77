@@ -70,8 +70,7 @@
   - type: StaticPrice
     price: 100
   - type: GuideHelp
-    guides:
-    - MedicalDoctor
+    guides: []
   - type: RequiresSkill
     skills:
       RMCSkillMedical: 2
@@ -146,7 +145,6 @@
   - type: GuideHelp
     guides:
     - CMUGuideDefibrillators
-    - MedicalDoctor
   - type: Defibrillator
     chargeSound:
       path: /Audio/CMU14/Medical/MedicalDevices/AED/charging.ogg

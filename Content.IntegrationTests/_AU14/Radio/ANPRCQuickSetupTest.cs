@@ -19,7 +19,7 @@ public sealed class ANPRCQuickSetupTest
 {
     private static readonly EntProtoId Pack = "ANPRC117GRadio";
     private static readonly EntProtoId Squad = "SquadGovfor";
-    private static readonly ProtoId<JobPrototype> Rifleman = "AU14JobGOVFORSquadRifleman";
+    private static readonly string Rifleman = "AU14JobGOVFORSquadRifleman";
 
     private static readonly ProtoId<RadioChannelPrototype> SquadNet = "radioGovforAlpha";
     private static readonly ProtoId<RadioChannelPrototype> CommandNet = "radioGovforCommand";

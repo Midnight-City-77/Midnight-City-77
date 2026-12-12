@@ -17,9 +17,9 @@ namespace Content.IntegrationTests.CMU14.Lobby;
 [TestFixture]
 public sealed class CMULoadoutPreviewTest : GameTest
 {
-    private static readonly ProtoId<JobPrototype> Ambassador = "AU14JobCivilianAmbassadorCCA";
-    private static readonly ProtoId<JobPrototype> Recruiter = "AU14JobCivilianUSASFRecruiter";
-    private static readonly ProtoId<JobPrototype> Colonist = "AU14JobCivilianColonist";
+    private static readonly string Ambassador = "AU14JobCivilianAmbassadorCCA";
+    private static readonly string Recruiter = "AU14JobCivilianUSASFRecruiter";
+    private static readonly string Colonist = "AU14JobCivilianColonist";
 
     public override PoolSettings PoolSettings => new() { InLobby = true };
 
@@ -49,7 +49,7 @@ public sealed class CMULoadoutPreviewTest : GameTest
             editor = setup.FindControl<BoxContainer>("CharEditor").Children.OfType<HumanoidProfileEditor>().Single();
             tabs = editor.FindControl<TabContainer>("TabContainer");
             jobs = editor.FindControl<BoxContainer>("ColonyCivilianJobList");
-            jobName = LobbyHighJobPreview.GetDisplayJobName(CProtoMan.Index(Colonist));
+            jobName = LobbyHighJobPreview.GetDisplayJobName(CProtoMan.Index<JobPrototype>(Colonist));
             previousTab = tabs.CurrentTab;
             colonyTab = editor.FindControl<TabContainer>("ColonyFallTabs").Parent!.GetPositionInParent();
         });
@@ -104,7 +104,7 @@ public sealed class CMULoadoutPreviewTest : GameTest
         await Client.WaitAssertion(() =>
         {
             var profile = new HumanoidCharacterProfile();
-            var job = CProtoMan.Index(Ambassador);
+            var job = CProtoMan.Index<JobPrototype>(Ambassador);
             var loadout = new RoleLoadout($"Job{job.ID}");
             loadout.SelectedLoadouts["CMUCorporateSkirts"] = [new Loadout { Prototype = "CMULiaisonBlackSuitskirt" }];
             profile.SetLoadout(loadout);
@@ -131,7 +131,7 @@ public sealed class CMULoadoutPreviewTest : GameTest
         await Client.WaitAssertion(() =>
         {
             var profile = new HumanoidCharacterProfile();
-            var job = CProtoMan.Index(Recruiter);
+            var job = CProtoMan.Index<JobPrototype>(Recruiter);
             var loadout = new RoleLoadout($"Job{job.ID}");
             loadout.SelectedLoadouts["RecruiterSpecializationAU14"] =
                 [new Loadout { Prototype = "ColonyUSASFRecruiterSpecializationDefaultAU14" }];

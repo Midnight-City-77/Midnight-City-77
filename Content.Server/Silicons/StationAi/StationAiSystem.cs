@@ -68,7 +68,7 @@ public sealed partial class StationAiSystem : SharedStationAiSystem
     private readonly ProtoId<ChatNotificationPrototype> _aiCriticalPowerChatNotificationPrototype = "AiCriticalPower";
     private readonly ProtoId<ChatNotificationPrototype> _aiTakingDamageChatNotificationPrototype = "AiTakingDamage";
 
-    private readonly ProtoId<JobPrototype> _stationAiJob = "StationAi";
+    private readonly string _stationAiJob = "StationAi";
     private readonly EntProtoId _stationAiBrain = "StationAiBrain";
 
     private readonly ProtoId<AlertPrototype> _batteryAlert = "AiBattery";

@@ -1,13 +1,3 @@
-- type: job
-  parent: CMSurvivorCMBDeputy
-  id: RMCSurvivorShivasCMBDeputy
-  setPreference: false
-  hidden: true
-  name: rmc-job-name-survivor-cmb-deputy
-  startingGear: RMCGearSurvivorShivasCMBDeputy
-  spawnMenuRoleName: CMB Deputy (Shivas Survivor)
-  camouflageStartingGear: null
-
 - type: startingGear
   parent: RMCGearSurvivorCMBDeputy
   id: RMCGearSurvivorShivasCMBDeputy

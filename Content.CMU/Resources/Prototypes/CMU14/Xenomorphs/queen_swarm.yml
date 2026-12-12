@@ -90,6 +90,26 @@
     event: !type:CMUFollowSwarmActionEvent
 
 - type: entity
+  id: CMUSwarmGuardMarker
+  name: swarm guard marker
+  description: The queen has ordered her lesser swarm to defend this position.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Transform
+    anchored: true
+  - type: CMUSwarmOrderFlag
+
+- type: entity
+  parent: CMUActionGuardSwarm
+  id: CMUActionPlaceSwarmOrder
+  name: Place swarm order flag
+  description: Place the order or tactical marker prepared in the ovi swarm panel.
+  components:
+  - type: WorldTargetAction
+    event: !type:CMUPlaceSwarmOrderActionEvent
+
+- type: entity
   parent: CMXenoLesserDrone
   id: CMUSwarmLesser
   name: lesser swarm drone
@@ -112,23 +132,3 @@
     - ActionXenoRest
     - ActionLesserDronePlantWeeds
     - ActionXenoSecreteStructure
-
-- type: entity
-  id: CMUSwarmGuardMarker
-  name: swarm guard marker
-  description: The queen has ordered her lesser swarm to defend this position.
-  placement:
-    mode: SnapgridCenter
-  components:
-  - type: Transform
-    anchored: true
-  - type: CMUSwarmOrderFlag
-
-- type: entity
-  parent: CMUActionGuardSwarm
-  id: CMUActionPlaceSwarmOrder
-  name: Place swarm order flag
-  description: Place the order or tactical marker prepared in the ovi swarm panel.
-  components:
-  - type: WorldTargetAction
-    event: !type:CMUPlaceSwarmOrderActionEvent

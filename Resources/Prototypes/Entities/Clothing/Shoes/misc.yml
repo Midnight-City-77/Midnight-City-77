@@ -179,7 +179,7 @@
   - type: StaticPrice
     price: 75
   - type: Tag
-    tags: [ ]
+    tags: []
 
 - type: entity
   parent: ClothingShoesBase

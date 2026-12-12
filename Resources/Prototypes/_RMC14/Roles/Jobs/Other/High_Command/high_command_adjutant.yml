@@ -1,38 +1,3 @@
-- type: job
-  parent: CMJobBase
-  id: CMUNMCAdjutant
-  setPreference: false
-  name: rmc-job-name-unmc-adjutant
-  description: rmc-job-description-unmc-adjutant
-  playTimeTracker: CMJobUNMCAdjutant
-  ranks:
-    RMCRankFirstLT: []
-  startingGear: RMCGearUNMCAdjutant
-  icon: "RMCJobIconUNMCAdjutant"
-  joinNotifyCrew: false
-  supervisors: cm-job-supervisors-staff
-  accessGroups:
-  - ShipMasterAccess
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      skills:
-        RMCSkillConstruction: 2
-        RMCSkillEndurance: 1
-        RMCSkillEngineer: 2
-        RMCSkillFirearms: 2
-        RMCSkillFireman: 1
-        RMCSkillIntel: 1
-        RMCSkillJtac: 3
-        RMCSkillMedical: 2
-        RMCSkillOverwatch: 1
-        RMCSkillPolice: 1
-        RMCSkillPowerLoader: 1
-        RMCSkillSurgery: 1
-        RMCSkillVehicles: 2
-  hidden: true
-
 - type: startingGear
   id: RMCGearUNMCAdjutant
   equipment:
@@ -81,4 +46,3 @@
   icon:
     sprite: _RMC14/Interface/cm_job_icons.rsi
     state: rmc_adjutant
-

@@ -75,7 +75,6 @@
   - type: GuideHelp
     guides:
     - Chemicals
-    - Chemist
   - type: RequiresSkill
     skills:
       RMCSkillMedical: 3

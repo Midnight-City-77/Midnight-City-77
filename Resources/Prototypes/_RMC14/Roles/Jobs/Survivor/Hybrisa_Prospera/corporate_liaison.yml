@@ -1,33 +1,3 @@
-﻿- type: job
-  parent: CMSurvivorCorporate
-  id: RMCSurvivorHybrisaCorporateLiaison
-  setPreference: false
-  hidden: true
-  name: cm-job-name-liaison
-  description: cm-job-description-survivor
-  spawnMenuRoleName: Corporate Liaison (Hybrisa Survivor)
-  startingGear: RMCGearSurvivorHybrisaCorporateLiaison
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      skills:
-        RMCSkillConstruction: 1
-        RMCSkillEndurance: 2
-        RMCSkillFireman: 1
-        RMCSkillFirearms: 2
-    - type: EquipEntityPreset
-      preset: RMCSurvivorPresetHybrisaCorporateLiaison
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - WeYa
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-  useLoadoutOfJob: CMSurvivorCorporate # for inheritance
-
 - type: startingGear
   parent: RMCGearSurvivorBaseNoBackpack
   id: RMCGearSurvivorHybrisaCorporateLiaison
@@ -35,18 +5,6 @@
     ears: RMCHeadsetDistressWeYa
     id: CMIDCardLiaisonColony
     pocket2: CMClipboard # RMC14, replace with document pouch when fixed
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorHybrisaCorporateLiaison
-  name: hybrisa corporate liaison survivor spawn point
-  components:
-  - type: SpawnPoint
-    job_id: RMCSurvivorHybrisaCorporateLiaison
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: entity
   parent: RMCSurvivorPresetCorporate

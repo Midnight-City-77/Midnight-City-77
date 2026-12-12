@@ -226,7 +226,7 @@
   - type: ContainerContainer
     containers:
       storagebase: !type:Container
-        ents: [ ]
+        ents: []
   - type: FixedItemSizeStorage
   - type: UserInterface
     interfaces:

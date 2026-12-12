@@ -1,58 +1,4 @@
 - type: entity
-  parent: CMXenoLarva
-  id: CMUXenoLarvaHL
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Xeno
-    role: CMUXenoLarvaHL
-  - type: BurrowedLarvaSpawnBlocked
-  - type: XenoRegen
-    healOffWeeds: true
-  - type: XenoPlasma
-    plasmaRegenOffWeeds: 0.1
-  - type: Hiveless
-  - type: GhostRole
-    name: cmu-xeno-hiveless-name
-    description: cmu-xeno-hiveless-description
-    raffle:
-      settings: short
-    rules: cmu-xeno-hiveless-rules
-  - type: FixedIdentity
-    name: cmu-job-name-xeno-unknown
-
-- type: job
-  parent: CMXenoLarva
-  id: CMUXenoLarvaHL
-  setPreference: false
-  hidden: true
-  playTimeTracker: CMJobXenoLarva
-
-- type: entity
-  parent: CMXenoDrone
-  id: CMUXenoDroneHL
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: BurrowedLarvaSpawnBlocked
-  - type: XenoRegen
-    healOffWeeds: true
-  - type: XenoPlasma
-    plasmaRegenOffWeeds: 4.5
-  - type: Hiveless
-  - type: XenoConstruction
-    canOrderConstruction:
-    - HiveClusterXenoConstructionNode
-    - HiveRecoveryNodeXenoConstructionNode
-    - HivePlasmaTreeXenoConstructionNode
-  - type: GhostRole
-    name: cmu-xeno-hiveless-name
-    description: cmu-xeno-hiveless-description
-    raffle:
-      settings: short
-    rules: cmu-xeno-hiveless-rules
-  - type: FixedIdentity
-    name: cmu-job-name-xeno-unknown
-
-- type: entity
   parent: CMXenoDroneGardener
   id: CMUXenoDroneGardenerHL
   categories: [ HideSpawnMenu ]
@@ -103,26 +49,6 @@
     name: cmu-job-name-xeno-unknown
 
 - type: entity
-  parent: CMXenoDefender
-  id: CMUXenoDefenderHL
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: BurrowedLarvaSpawnBlocked
-  - type: XenoRegen
-    healOffWeeds: true
-  - type: XenoPlasma
-    plasmaRegenOffWeeds: 5
-  - type: Hiveless
-  - type: GhostRole
-    name: cmu-xeno-hiveless-name
-    description: cmu-xeno-hiveless-description
-    raffle:
-      settings: short
-    rules: cmu-xeno-hiveless-rules
-  - type: FixedIdentity
-    name: cmu-job-name-xeno-unknown
-
-- type: entity
   parent: CMXenoDefenderSteelcrest
   id: CMUXenoDefenderSteelcrestHL
   categories: [ HideSpawnMenu ]
@@ -163,26 +89,6 @@
     name: cmu-job-name-xeno-unknown
 
 - type: entity
-  parent: CMXenoSentinel
-  id: CMUXenoSentinelHL
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: BurrowedLarvaSpawnBlocked
-  - type: XenoRegen
-    healOffWeeds: true
-  - type: XenoPlasma
-    plasmaRegenOffWeeds: 3
-  - type: Hiveless
-  - type: GhostRole
-    name: cmu-xeno-hiveless-name
-    description: cmu-xeno-hiveless-description
-    raffle:
-      settings: short
-    rules: cmu-xeno-hiveless-rules
-  - type: FixedIdentity
-    name: cmu-job-name-xeno-unknown
-
-- type: entity
   parent: RMCXenoSentinelToxic
   id: CMUXenoSentinelToxicHL
   categories: [ HideSpawnMenu ]
@@ -203,8 +109,8 @@
     name: cmu-job-name-xeno-unknown
 
 - type: entity
-  parent: CMXenoRunner
-  id: CMUXenoRunnerHL
+  parent: RMCXenoRunnerAcider
+  id: CMUXenoRunnerAciderHL
   categories: [ HideSpawnMenu ]
   components:
   - type: BurrowedLarvaSpawnBlocked
@@ -221,8 +127,248 @@
     name: cmu-job-name-xeno-unknown
 
 - type: entity
-  parent: RMCXenoRunnerAcider
-  id: CMUXenoRunnerAciderHL
+  parent: RMCXenoCarrierEggsac
+  id: CMUXenoCarrierEggsacHL
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BurrowedLarvaSpawnBlocked
+  - type: XenoRegen
+    healOffWeeds: true
+  - type: XenoPlasma
+    plasmaRegenOffWeeds: 3.5
+  - type: Hiveless
+  - type: XenoConstruction
+    canOrderConstruction:
+    - HiveClusterXenoConstructionNode
+    - HiveRecoveryNodeXenoConstructionNode
+    - HivePlasmaTreeXenoConstructionNode
+  - type: GhostRole
+    name: cmu-xeno-hiveless-name
+    description: cmu-xeno-hiveless-description
+    raffle:
+      settings: short
+    rules: cmu-xeno-hiveless-rules
+  - type: FixedIdentity
+    name: cmu-job-name-xeno-unknown
+
+- type: entity
+  parent: CMXenoHivelordResinWhisperer
+  id: CMUXenoHivelordResinWhispererHL
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BurrowedLarvaSpawnBlocked
+  - type: XenoRegen
+    healOffWeeds: true
+  - type: XenoPlasma
+    plasmaRegenOffWeeds: 5.5
+  - type: Hiveless
+  - type: XenoConstruction
+    canOrderConstruction:
+    - HiveClusterXenoConstructionNode
+    - HiveRecoveryNodeXenoConstructionNode
+    - HivePlasmaTreeXenoConstructionNode
+  - type: GhostRole
+    name: cmu-xeno-hiveless-name
+    description: cmu-xeno-hiveless-description
+    raffle:
+      settings: short
+    rules: cmu-xeno-hiveless-rules
+  - type: FixedIdentity
+    name: cmu-job-name-xeno-unknown
+
+- type: entity
+  parent: CMXenoHivelordDesigner
+  id: CMUXenoHivelordDesignerHL
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BurrowedLarvaSpawnBlocked
+  - type: XenoRegen
+    healOffWeeds: true
+  - type: XenoPlasma
+    plasmaRegenOffWeeds: 5.5
+  - type: Hiveless
+  - type: XenoConstruction
+    canOrderConstruction:
+    - HiveClusterXenoConstructionNode
+    - HiveRecoveryNodeXenoConstructionNode
+    - HivePlasmaTreeXenoConstructionNode
+  - type: GhostRole
+    name: cmu-xeno-hiveless-name
+    description: cmu-xeno-hiveless-description
+    raffle:
+      settings: short
+    rules: cmu-xeno-hiveless-rules
+  - type: FixedIdentity
+    name: cmu-job-name-xeno-unknown
+
+- type: entity
+  parent: CMXenoWarriorBulwark
+  id: CMUXenoWarriorBulwarkHL
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BurrowedLarvaSpawnBlocked
+  - type: XenoRegen
+    healOffWeeds: true
+  - type: Hiveless
+  - type: GhostRole
+    name: cmu-xeno-hiveless-name
+    description: cmu-xeno-hiveless-description
+    raffle:
+      settings: short
+    rules: cmu-xeno-hiveless-rules
+  - type: FixedIdentity
+    name: cmu-job-name-xeno-unknown
+
+- type: entity
+  parent: CMXenoSpitterVenator
+  id: CMUXenoSpitterVenatorHL
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BurrowedLarvaSpawnBlocked
+  - type: XenoRegen
+    healOffWeeds: true
+  - type: XenoPlasma
+    plasmaRegenOffWeeds: 4.5
+  - type: Hiveless
+  - type: GhostRole
+    name: cmu-xeno-hiveless-name
+    description: cmu-xeno-hiveless-description
+    raffle:
+      settings: short
+    rules: cmu-xeno-hiveless-rules
+  - type: FixedIdentity
+    name: cmu-job-name-xeno-unknown
+
+- type: entity
+  parent: CMXenoSpitterAlchemist
+  id: CMUXenoSpitterAlchemistHL
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BurrowedLarvaSpawnBlocked
+  - type: XenoRegen
+    healOffWeeds: true
+  - type: XenoPlasma
+    plasmaRegenOffWeeds: 4
+  - type: Hiveless
+  - type: GhostRole
+    name: cmu-xeno-hiveless-name
+    description: cmu-xeno-hiveless-description
+    raffle:
+      settings: short
+    rules: cmu-xeno-hiveless-rules
+  - type: FixedIdentity
+    name: cmu-job-name-xeno-unknown
+
+- type: entity
+  parent: RMCXenoLurkerVampire
+  id: CMUXenoLurkerVampireHL
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BurrowedLarvaSpawnBlocked
+  - type: XenoRegen
+    healOffWeeds: true
+  - type: XenoPlasma
+    plasmaRegenOffWeeds: 4.5
+  - type: Hiveless
+  - type: GhostRole
+    name: cmu-xeno-hiveless-name
+    description: cmu-xeno-hiveless-description
+    raffle:
+      settings: short
+    rules: cmu-xeno-hiveless-rules
+  - type: FixedIdentity
+    name: cmu-job-name-xeno-unknown
+
+- type: entity
+  parent: CMXenoLarva
+  id: CMUXenoLarvaHL
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Xeno
+
+  - type: BurrowedLarvaSpawnBlocked
+  - type: XenoRegen
+    healOffWeeds: true
+  - type: XenoPlasma
+    plasmaRegenOffWeeds: 0.1
+  - type: Hiveless
+  - type: GhostRole
+    name: cmu-xeno-hiveless-name
+    description: cmu-xeno-hiveless-description
+    raffle:
+      settings: short
+    rules: cmu-xeno-hiveless-rules
+  - type: FixedIdentity
+    name: cmu-job-name-xeno-unknown
+
+- type: entity
+  parent: CMXenoDrone
+  id: CMUXenoDroneHL
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BurrowedLarvaSpawnBlocked
+  - type: XenoRegen
+    healOffWeeds: true
+  - type: XenoPlasma
+    plasmaRegenOffWeeds: 4.5
+  - type: Hiveless
+  - type: XenoConstruction
+    canOrderConstruction:
+    - HiveClusterXenoConstructionNode
+    - HiveRecoveryNodeXenoConstructionNode
+    - HivePlasmaTreeXenoConstructionNode
+  - type: GhostRole
+    name: cmu-xeno-hiveless-name
+    description: cmu-xeno-hiveless-description
+    raffle:
+      settings: short
+    rules: cmu-xeno-hiveless-rules
+  - type: FixedIdentity
+    name: cmu-job-name-xeno-unknown
+
+- type: entity
+  parent: CMXenoDefender
+  id: CMUXenoDefenderHL
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BurrowedLarvaSpawnBlocked
+  - type: XenoRegen
+    healOffWeeds: true
+  - type: XenoPlasma
+    plasmaRegenOffWeeds: 5
+  - type: Hiveless
+  - type: GhostRole
+    name: cmu-xeno-hiveless-name
+    description: cmu-xeno-hiveless-description
+    raffle:
+      settings: short
+    rules: cmu-xeno-hiveless-rules
+  - type: FixedIdentity
+    name: cmu-job-name-xeno-unknown
+
+- type: entity
+  parent: CMXenoSentinel
+  id: CMUXenoSentinelHL
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BurrowedLarvaSpawnBlocked
+  - type: XenoRegen
+    healOffWeeds: true
+  - type: XenoPlasma
+    plasmaRegenOffWeeds: 3
+  - type: Hiveless
+  - type: GhostRole
+    name: cmu-xeno-hiveless-name
+    description: cmu-xeno-hiveless-description
+    raffle:
+      settings: short
+    rules: cmu-xeno-hiveless-rules
+  - type: FixedIdentity
+    name: cmu-job-name-xeno-unknown
+
+- type: entity
+  parent: CMXenoRunner
+  id: CMUXenoRunnerHL
   categories: [ HideSpawnMenu ]
   components:
   - type: BurrowedLarvaSpawnBlocked
@@ -261,31 +407,6 @@
 - type: entity
   parent: CMXenoCarrier
   id: CMUXenoCarrierHL
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: BurrowedLarvaSpawnBlocked
-  - type: XenoRegen
-    healOffWeeds: true
-  - type: XenoPlasma
-    plasmaRegenOffWeeds: 3.5
-  - type: Hiveless
-  - type: XenoConstruction
-    canOrderConstruction:
-    - HiveClusterXenoConstructionNode
-    - HiveRecoveryNodeXenoConstructionNode
-    - HivePlasmaTreeXenoConstructionNode
-  - type: GhostRole
-    name: cmu-xeno-hiveless-name
-    description: cmu-xeno-hiveless-description
-    raffle:
-      settings: short
-    rules: cmu-xeno-hiveless-rules
-  - type: FixedIdentity
-    name: cmu-job-name-xeno-unknown
-
-- type: entity
-  parent: RMCXenoCarrierEggsac
-  id: CMUXenoCarrierEggsacHL
   categories: [ HideSpawnMenu ]
   components:
   - type: BurrowedLarvaSpawnBlocked
@@ -359,76 +480,8 @@
     name: cmu-job-name-xeno-unknown
 
 - type: entity
-  parent: CMXenoHivelordResinWhisperer
-  id: CMUXenoHivelordResinWhispererHL
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: BurrowedLarvaSpawnBlocked
-  - type: XenoRegen
-    healOffWeeds: true
-  - type: XenoPlasma
-    plasmaRegenOffWeeds: 5.5
-  - type: Hiveless
-  - type: XenoConstruction
-    canOrderConstruction:
-    - HiveClusterXenoConstructionNode
-    - HiveRecoveryNodeXenoConstructionNode
-    - HivePlasmaTreeXenoConstructionNode
-  - type: GhostRole
-    name: cmu-xeno-hiveless-name
-    description: cmu-xeno-hiveless-description
-    raffle:
-      settings: short
-    rules: cmu-xeno-hiveless-rules
-  - type: FixedIdentity
-    name: cmu-job-name-xeno-unknown
-
-- type: entity
-  parent: CMXenoHivelordDesigner
-  id: CMUXenoHivelordDesignerHL
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: BurrowedLarvaSpawnBlocked
-  - type: XenoRegen
-    healOffWeeds: true
-  - type: XenoPlasma
-    plasmaRegenOffWeeds: 5.5
-  - type: Hiveless
-  - type: XenoConstruction
-    canOrderConstruction:
-    - HiveClusterXenoConstructionNode
-    - HiveRecoveryNodeXenoConstructionNode
-    - HivePlasmaTreeXenoConstructionNode
-  - type: GhostRole
-    name: cmu-xeno-hiveless-name
-    description: cmu-xeno-hiveless-description
-    raffle:
-      settings: short
-    rules: cmu-xeno-hiveless-rules
-  - type: FixedIdentity
-    name: cmu-job-name-xeno-unknown
-
-- type: entity
   parent: CMXenoWarrior
   id: CMUXenoWarriorHL
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: BurrowedLarvaSpawnBlocked
-  - type: XenoRegen
-    healOffWeeds: true
-  - type: Hiveless
-  - type: GhostRole
-    name: cmu-xeno-hiveless-name
-    description: cmu-xeno-hiveless-description
-    raffle:
-      settings: short
-    rules: cmu-xeno-hiveless-rules
-  - type: FixedIdentity
-    name: cmu-job-name-xeno-unknown
-
-- type: entity
-  parent: CMXenoWarriorBulwark
-  id: CMUXenoWarriorBulwarkHL
   categories: [ HideSpawnMenu ]
   components:
   - type: BurrowedLarvaSpawnBlocked
@@ -465,68 +518,8 @@
     name: cmu-job-name-xeno-unknown
 
 - type: entity
-  parent: CMXenoSpitterVenator
-  id: CMUXenoSpitterVenatorHL
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: BurrowedLarvaSpawnBlocked
-  - type: XenoRegen
-    healOffWeeds: true
-  - type: XenoPlasma
-    plasmaRegenOffWeeds: 4.5
-  - type: Hiveless
-  - type: GhostRole
-    name: cmu-xeno-hiveless-name
-    description: cmu-xeno-hiveless-description
-    raffle:
-      settings: short
-    rules: cmu-xeno-hiveless-rules
-  - type: FixedIdentity
-    name: cmu-job-name-xeno-unknown
-
-- type: entity
-  parent: CMXenoSpitterAlchemist
-  id: CMUXenoSpitterAlchemistHL
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: BurrowedLarvaSpawnBlocked
-  - type: XenoRegen
-    healOffWeeds: true
-  - type: XenoPlasma
-    plasmaRegenOffWeeds: 4
-  - type: Hiveless
-  - type: GhostRole
-    name: cmu-xeno-hiveless-name
-    description: cmu-xeno-hiveless-description
-    raffle:
-      settings: short
-    rules: cmu-xeno-hiveless-rules
-  - type: FixedIdentity
-    name: cmu-job-name-xeno-unknown
-
-- type: entity
   parent: CMXenoLurker
   id: CMUXenoLurkerHL
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: BurrowedLarvaSpawnBlocked
-  - type: XenoRegen
-    healOffWeeds: true
-  - type: XenoPlasma
-    plasmaRegenOffWeeds: 4.5
-  - type: Hiveless
-  - type: GhostRole
-    name: cmu-xeno-hiveless-name
-    description: cmu-xeno-hiveless-description
-    raffle:
-      settings: short
-    rules: cmu-xeno-hiveless-rules
-  - type: FixedIdentity
-    name: cmu-job-name-xeno-unknown
-
-- type: entity
-  parent: RMCXenoLurkerVampire
-  id: CMUXenoLurkerVampireHL
   categories: [ HideSpawnMenu ]
   components:
   - type: BurrowedLarvaSpawnBlocked

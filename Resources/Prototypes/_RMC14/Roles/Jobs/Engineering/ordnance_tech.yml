@@ -1,45 +1,3 @@
-﻿- type: job
-  id: CMOrdnanceTech
-  parent: CMJobBase
-  name: cm-job-name-ordnance-tech
-  description: cm-job-description-ordnance-tech
-  setPreference: false
-  playTimeTracker: CMJobOrdnanceTech
-  requirements: []
-  startingGear: CMGearOrdnanceTech
-  icon: "CMJobIconOrdnanceTech"
-  joinNotifyCrew: false
-  supervisors: cm-job-supervisors-ce
-  ranks:
-    RMCRankLanceCorporal: []
-    RMCRankPrivateFirstClass: []
-    RMCRankPrivate: []
-  accessGroups:
-  - OT
-  roleWeight: 0.25
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      skills:
-        RMCSkillConstruction: 3
-        RMCSkillEndurance: 1
-        RMCSkillEngineer: 3
-        RMCSkillFirearms: 2
-        RMCSkillFireman: 1
-        RMCSkillPowerLoader: 2
-    - type: JobPrefix
-      prefix: cm-job-prefix-ordnance-tech
-    - type: TacticalMapIcon
-      icon:
-        sprite: /Textures/_RMC14/Interface/map_blips.rsi
-        state: ot
-      background:
-        sprite: /Textures/_RMC14/Interface/map_blips.rsi
-        state: background_shipside
-    - type: MutinyEligible
-  hidden: true # TODO RMC14
-
 - type: startingGear
   id: CMGearOrdnanceTech
   equipment:
@@ -51,16 +9,6 @@
     belt: CMBeltUtilityFilled
 #    pocket1: CMDemolitionsScanner TODO RMC14
     pocket2: RMCPouchGeneralMedium
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: CMSpawnPointOrdnanceTech
-  name: ordnance tech spawn point
-  components:
-  - type: SpawnPoint
-    job_id: CMOrdnanceTech
-  - type: Sprite
-    state: ot_spawn
 
 - type: playTimeTracker
   id: CMJobOrdnanceTech

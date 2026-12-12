@@ -1,21 +1,3 @@
-- type: job
-  id: Chaplain
-  setPreference: false
-  hidden: true
-  name: job-name-chaplain
-  description: job-description-chaplain
-  playTimeTracker: JobChaplain
-  startingGear: ChaplainGear
-  icon: "JobIconChaplain"
-  supervisors: job-supervisors-hop
-  access:
-  - Chapel
-  - Maintenance
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: BibleUser #Lets them heal with bibles
-
 - type: startingGear
   id: ChaplainGear
   equipment:
@@ -28,7 +10,6 @@
 
 - type: chameleonOutfit
   id: ChaplainChameleonOutfit
-  job: Chaplain
   equipment:
     head: ClothingHeadHatPlaguedoctor
     eyes: ClothingEyesGlasses
@@ -36,4 +17,3 @@
     neck: ClothingNeckStoleChaplain
     outerClothing: ClothingOuterPlagueSuit
     gloves: ClothingHandsGlovesColorBlack
-

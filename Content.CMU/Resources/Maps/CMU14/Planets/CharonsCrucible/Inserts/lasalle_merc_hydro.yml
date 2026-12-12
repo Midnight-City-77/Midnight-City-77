@@ -295,20 +295,6 @@ entities:
     - type: TileHistory
       chunkHistory: {}
     - type: ImplicitRoof
-- proto: CMUJobLasalleHIGMedicalSpecialist
-  entities:
-  - uid: 336
-    components:
-    - type: Transform
-      parent: 1
-      pos: 8.5,7.5
-- proto: CMUJobLasalleHIGSupportSynthetic
-  entities:
-  - uid: 337
-    components:
-    - type: Transform
-      parent: 1
-      pos: 5.5,5.5
 - proto: ChunkEntity
   entities:
   - uid: 72

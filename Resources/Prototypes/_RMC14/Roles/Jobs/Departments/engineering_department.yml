@@ -1,4 +1,4 @@
-﻿- type: department
+- type: department
   parent: CMDepartmentBase
   id: CMEngineering
   name: department-CMEngineering
@@ -6,5 +6,4 @@
   color: "#A66300"
   roles: []
   departmentRadio: MarineEngineer
-  headOfDepartment: CMChiefEngineer
   hidden: true

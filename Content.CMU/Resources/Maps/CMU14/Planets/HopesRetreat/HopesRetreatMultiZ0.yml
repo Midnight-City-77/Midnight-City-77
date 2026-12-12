@@ -336620,13 +336620,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 119.5,-41.5
-- proto: RuMCFoodLightTinIRPTrashStew
-  entities:
-  - uid: 19738
-    components:
-    - type: Transform
-      parent: 1
-      pos: 47.798157,3.6385064
 - proto: SalvageSpawnerBarrels
   entities:
   - uid: 10184

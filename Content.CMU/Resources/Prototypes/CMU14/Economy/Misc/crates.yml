@@ -164,7 +164,6 @@
         children:
         - id: XenoEgg
           weight: 2
-        - id: CMUXenoLarvaHL
         - id: CMUXenoDroneHL
         - id: CMUXenoDroneGardenerHL
           weight: 0.5

@@ -1,22 +1,3 @@
-﻿- type: job
-  id: MedicalIntern
-  setPreference: false
-  hidden: true
-  name: job-name-intern
-  description: job-description-intern
-  playTimeTracker: JobMedicalIntern
-  requirements:
-    - !type:DepartmentTimeRequirement
-      department: Medical
-      time: 10h
-      inverted: true # stop playing intern if you're good at med!
-  startingGear: MedicalInternGear
-  icon: "JobIconMedicalIntern"
-  supervisors: job-supervisors-medicine
-  access:
-  - Medical
-  - Maintenance
-
 - type: startingGear
   id: MedicalInternGear
   equipment:
@@ -27,7 +8,6 @@
 
 - type: chameleonOutfit
   id: MedicalInternChameleonOutfit
-  job: MedicalIntern
   equipment:
     head: ClothingHeadHatBeretMedic
     eyes: ClothingEyesHudMedical

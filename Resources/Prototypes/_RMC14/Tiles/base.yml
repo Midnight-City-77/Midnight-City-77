@@ -14,4 +14,4 @@
   abstract: true
   parent: CMTileBase
   id: CMTileBaseUnpryable
-  deconstructTools: [ ]
+  deconstructTools: []

@@ -12,7 +12,7 @@
     settings: RMCBravoCombatTech
 
 - type: randomHumanoidSettings
-  parent: [RMCCombatTech, RMCBravoBase]
+  parent: [RMCBravoBase]
   id: RMCBravoCombatTech
 
 # fireteam leader
@@ -29,7 +29,7 @@
     settings: RMCBravoFireteamLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCFireteamLeader, RMCBravoBase]
+  parent: [RMCBravoBase]
   id: RMCBravoFireteamLeader
 
 # hospital corpsman
@@ -46,7 +46,7 @@
     settings: RMCBravoHospitalCorpsman
 
 - type: randomHumanoidSettings
-  parent: [RMCHospitalCorpsman, RMCBravoBase]
+  parent: [RMCBravoBase]
   id: RMCBravoHospitalCorpsman
 
 # rifleman
@@ -63,7 +63,7 @@
     settings: RMCBravoRifleman
 
 - type: randomHumanoidSettings
-  parent: [RMCRifleman, RMCBravoBase]
+  parent: [RMCBravoBase]
   id: RMCBravoRifleman
 
 # smart gun operator
@@ -80,7 +80,7 @@
     settings: RMCBravoSmartGunOperator
 
 - type: randomHumanoidSettings
-  parent: [RMCSmartGunOperator, RMCBravoBase]
+  parent: [RMCBravoBase]
   id: RMCBravoSmartGunOperator
 
 # squad leader
@@ -97,7 +97,7 @@
     settings: RMCBravoSquadLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCSquadLeader, RMCBravoBase]
+  parent: [RMCBravoBase]
   id: RMCBravoSquadLeader
 
 # weapons specialist
@@ -114,5 +114,5 @@
     settings: RMCBravoWeaponsSpecialist
 
 - type: randomHumanoidSettings
-  parent: [RMCWeaponsSpecialist, RMCBravoBase]
+  parent: [RMCBravoBase]
   id: RMCBravoWeaponsSpecialist

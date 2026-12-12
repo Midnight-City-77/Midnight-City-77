@@ -50,17 +50,17 @@ public sealed class PaperIdentityMergeRegressionTest : GameTest
             var paper = SEntMan.Spawn("PaperMergeDocument");
             var mind = mindSystem.CreateMind(null, "Paper signer");
             mindSystem.TransferTo(mind, signer, mind: mind.Comp);
-            roleSystem.MindAddJobRole(mind, mind.Comp, jobPrototype: "CMHospitalCorpsman");
+            roleSystem.MindAddJobRole(mind, mind.Comp, jobPrototype: "MCCaptain");
 
             var presentedName = identity.GetEntityIdentity(signer);
-            var role = localization.GetString("cm-job-name-hospital-corpsman");
+            var role = localization.GetString("mc-job-name-6th-street-captain");
             var expectedSignature = $"PMR {presentedName}, {role}";
             Assert.Multiple(() =>
             {
                 Assert.That(presentedName, Is.Not.EqualTo("True Paper Signer"),
                     "a full identity blocker must hide the signer's true metadata name");
                 Assert.That(roleSystem.MindGetAllRoleInfo((mind.Owner, mind.Comp)).Single().Name,
-                    Is.EqualTo("cm-job-name-hospital-corpsman"));
+                    Is.EqualTo("mc-job-name-6th-street-captain"));
             });
 
             paperSystem.SetContent((paper, SEntMan.GetComponent<PaperComponent>(paper)),

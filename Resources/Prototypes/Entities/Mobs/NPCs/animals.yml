@@ -970,7 +970,6 @@
       task: RuminantCompound
   - type: GuideHelp
     guides:
-    - Chef
     - FoodRecipes
 
 - type: entity
@@ -1310,7 +1309,6 @@
     baseSprintSpeed: 0.8
   - type: GuideHelp
     guides:
-    - Chef
     - FoodRecipes
 
 - type: entity

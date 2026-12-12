@@ -12,8 +12,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/fireteam_leader_gear.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMFireteamLeader
+    jobs: []
     sections:
     - name: Explosives
       entries:
@@ -173,8 +172,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMFireteamLeader
+    jobs: []
     sections:
     - name: Standard Equipment
       takeAll: CMStandard

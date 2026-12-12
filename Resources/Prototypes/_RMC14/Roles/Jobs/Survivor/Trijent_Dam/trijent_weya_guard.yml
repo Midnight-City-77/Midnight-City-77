@@ -1,39 +1,3 @@
-﻿- type: job
-  parent: CMSurvivorSecurity
-  id: CMSurvivorTrijentGoon
-  setPreference: false
-  hidden: true
-  name: rmc-job-name-pmc-corporate-goon-secguard
-  startingGear: RMCGearSurvivorTrijentGoon
-  hasIcon: true
-  icon: RMCJobIconWeYaSec
-  spawnMenuRoleName: WeYa Security Guard (Trijent Survivor)
-  accessGroups:
-  - ColonistSec
-  - ColonistCorporate
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      preset: RMCSkillPresetSurvivorMarshal
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - WeYa
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-    - type: EquipEntityPreset
-      preset: RMCSurvivorPresetSecurity
-    - type: TacticalMapIcon
-      icon:
-        sprite: /Textures/_RMC14/Interface/map_blips.rsi
-        state: cmp
-      background:
-        sprite: /Textures/_RMC14/Interface/map_blips.rsi
-        state: background_goon
-
 - type: startingGear
   parent: RMCGearSurvivorSecurity
   id: RMCGearSurvivorTrijentGoon
@@ -43,18 +7,6 @@
     ears: RMCHeadsetDistressWeYa
     shoes: RMCBootsCorporate
     id: CMIDCardLiaisonColony
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorTrijentGoon
-  name: survivor trijent weya secguard spawn point
-  components:
-  - type: SpawnPoint
-    job_id: CMSurvivorTrijentGoon
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: jobIcon
   parent: CMJobIconBase

@@ -38,7 +38,6 @@
     - DoorBumpOpener
     - RMCSynthGrabbable
   - type: Xeno
-    role: CMXenoSpitter
     actionIds:
     - ActionXenoRest
     - ActionXenoRegurgitate
@@ -54,8 +53,7 @@
     unlockAt: 540 # 9 minutes
   - type: XenoHeavy
   - type: XenoDevolve
-    devolvesTo:
-    - CMXenoSentinel
+    devolvesTo: []
   - type: XenoAcid
   - type: XenoDevour
   - type: XenoPlasma
@@ -66,8 +64,6 @@
     max: 500
     evolvesTo:
     - RMCXenoBoiler
-    - CMXenoPraetorian
-    - RMCXenoDespoiler
     strains:
     - CMXenoSpitterVenator
     - CMXenoSpitterAlchemist

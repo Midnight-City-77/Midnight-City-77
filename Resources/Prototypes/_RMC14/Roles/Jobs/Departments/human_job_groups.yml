@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   id: CMDepartmentsHuman
   categories: [ HideSpawnMenu ]
   components:
@@ -11,10 +11,8 @@
     - CMEngineering
     - CMSquad
     - CMMedbay
-    - CMMilitaryPolice
     - CMOther
     - CMRequisitions
-    - CMSurvivor
 
 - type: entity
   id: CMJobsMedical
@@ -23,12 +21,7 @@
   - type: JobGroup
     name: role-timer-medical-roles
     color: "#008160"
-    jobs:
-    - CMHospitalCorpsman
-    - CMCMO
-    - CMDoctor
-    - CMNurse
-    - CMResearcher
+    jobs: []
 
 - type: entity
   id: CMJobsEngineering
@@ -37,11 +30,7 @@
   - type: JobGroup
     name: role-timer-engineering-roles
     color: "#A66300"
-    jobs:
-    - CMCombatTech
-    - CMChiefEngineer
-    - CMOrdnanceTech
-    - CMMaintTech
+    jobs: []
 
 - type: entity
   id: CMJobsDropship
@@ -50,10 +39,7 @@
   - type: JobGroup
     name: role-timer-dropship-roles
     color: "#C38312"
-    jobs:
-    - CMDropshipCrewChief
-    - CMPilotDropship
-    - CMPilotGunship
+    jobs: []
 
 - type: entity
   id: CMJobsDropshipPilot
@@ -62,9 +48,7 @@
   - type: JobGroup
     name: role-timer-dropship-pilot-roles
     color: "#C38312"
-    jobs:
-    - CMPilotDropship
-    - CMPilotGunship
+    jobs: []
 
 - type: entity
   id: RMCJobsCorporate
@@ -73,10 +57,7 @@
   - type: JobGroup
     name: role-timer-corporate-roles
     color: "#78ec0b"
-    jobs:
-    - CMLiaison
-    - CMSurvivorCorporate
-    - CMSurvivorICB
+    jobs: []
 
 # Survivor roles.
 
@@ -87,13 +68,4 @@
   - type: JobGroup
     name: role-timer-survivor-roles
     color: "#00b7ff"
-    jobs:
-    - RMCJobSyntheticColony
-    - CMSurvivor
-    - CMSurvivorDoctor
-    - CMSurvivorEngineer
-    - CMSurvivorSecurity
-    - CMSurvivorScientist
-    - CMSurvivorCorporate
-    - RMCSurvivorCommandingOfficer
-    - RMCSurvivorMilitary
+    jobs: []

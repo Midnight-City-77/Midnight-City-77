@@ -34,8 +34,7 @@
     unlockAt: 180 # 3 minutes
   - type: XenoHeavy
   - type: XenoDevolve
-    devolvesTo:
-    - CMXenoDrone
+    devolvesTo: []
   - type: XenoAcid
   - type: XenoDevour
   - type: XenoPheromones
@@ -141,7 +140,6 @@
   - type: Sprite
     sprite: CMU14/Mobs/Xenos/Hivelord/hivelord.rsi # AU14-Edit
   - type: Xeno
-    role: CMXenoHivelord
     actionIds:
     - ActionXenoRest
     - ActionXenoRegurgitate
@@ -198,7 +196,6 @@
   - type: Sprite
     sprite: CMU14/Mobs/Xenos/Hivelord/resin_whisperer_hivelord.rsi # AU14-Edit
   - type: Xeno
-    role: CMXenoHivelord
     actionIds:
     - ActionXenoRest
     - ActionXenoRegurgitate
@@ -239,7 +236,6 @@
     maxRemoteConstructDistance: 11
   - type: XenoStrain
     name: rmc-xeno-resin-whisperer-name
-    baseCaste: CMXenoHivelord # CMU14: allow returning to the unstrained caste.
     description: rmc-xeno-resin-whisperer-description
     popup: rmc-xeno-resin-whisperer-popup
   - type: XenoHidden
@@ -258,7 +254,6 @@
   - type: Sprite
     sprite: CMU14/Mobs/Xenos/Hivelord/designer_hivelord.rsi # AU14-Edit
   - type: Xeno
-    role: CMXenoHivelord
     actionIds:
     - ActionXenoRest
     - ActionXenoRegurgitate
@@ -329,7 +324,6 @@
   - type: XenoZoom
   - type: XenoStrain
     name: rmc-xeno-designer-name
-    baseCaste: CMXenoHivelord # CMU14: allow returning to the unstrained caste.
     description: rmc-xeno-designer-description
     popup: rmc-xeno-designer-popup
   - type: XenoHidden

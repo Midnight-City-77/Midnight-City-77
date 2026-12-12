@@ -69,8 +69,7 @@
   suffix: Yautja
   components:
   - type: EncryptionKey
-    channels:
-    - CMUYautjaBadBlood
+    channels: []
     defaultChannel: CMUYautjaBadBlood
   - type: Sprite
     layers:
@@ -639,8 +638,7 @@
   suffix: Yautja, Stranded
   components:
   - type: EncryptionKey
-    channels:
-    - CMUYautjaStranded
+    channels: []
     defaultChannel: CMUYautjaStranded
   - type: Sprite
     layers:

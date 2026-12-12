@@ -76,7 +76,7 @@
     containers:
       storagebase: !type:Container
         occludes: false
-        ents: [ ]
+        ents: []
       filter: !type:ContainerSlot
   - type: ItemSlots
     slots:

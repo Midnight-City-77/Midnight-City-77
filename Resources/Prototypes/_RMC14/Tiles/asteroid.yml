@@ -1,4 +1,4 @@
-﻿- type: tile
+- type: tile
   parent: CMFloorSteel
   id: CMFloorAsteroidFloor
   sprite: /Textures/_RMC14/Tiles/planet/asteroid/floor.png
@@ -18,7 +18,7 @@
   abstract: true
   id: RMCFloorAsteroidStripedBase
   name: tiles-cm-striped
-  deconstructTools: [ ]
+  deconstructTools: []
   footstepSounds:
     collection: FootstepFloor
   heatCapacity: 10000

@@ -41,15 +41,6 @@
   - Growl
 # Job of the natural Wendigo's mind (CMUWendigoJob), so Wendigo playtime is tracked. A hidden threat job, not a xeno
 # one; the IDs keep their old names so playtime already recorded under them carries over.
-- type: job
-  parent: AUThreatJobBase
-  id: CMXenoWendigo
-  name: Wendigo
-  supervisors: cm-job-supervisors-nobody
-  icon: "AU14JobIconThreatLeader"
-  setPreference: false
-  hidden: true
-  playTimeTracker: CMJobXenoWendigo
 - type: playTimeTracker
   id: CMJobXenoWendigo
 

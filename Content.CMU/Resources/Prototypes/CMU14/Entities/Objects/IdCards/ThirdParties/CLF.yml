@@ -5,7 +5,6 @@
   name: INSFOR engineer ID card
   components:
   - type: PresetIdCard
-    job: CMUJobCLFEngineer
   - type: ItemIFF
     factions:
     - FactionCLF
@@ -17,7 +16,6 @@
   name: INSFOR specialist ID card
   components:
   - type: PresetIdCard
-    job: CMUJobCLFSpecialist
   - type: ItemIFF
     factions:
     - FactionCLF

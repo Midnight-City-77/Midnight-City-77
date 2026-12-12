@@ -10,8 +10,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/intel.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMIntelOfficer
+    jobs: []
     sections:
     - name: Intelligence Set (Mandatory)
       takeAll: RMCIntelSet
@@ -121,8 +120,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/equipment.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMIntelOfficer
+    jobs: []
     sections:
     - name: Standard Equipment
       takeAll: RMCIntelEquipment
@@ -238,8 +236,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/guns.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMIntelOfficer
+    jobs: []
     sections:
     - name: Primary Firearms
       entries:

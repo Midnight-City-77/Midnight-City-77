@@ -38,13 +38,13 @@ public sealed partial class CMDistressSignalRuleComponent : Component
     public bool MarinesLanded;
 
     [DataField]
-    public ProtoId<JobPrototype> QueenJob = "CMXenoQueen";
+    public string QueenJob = "CMXenoQueen";
 
     [DataField]
     public EntProtoId QueenEnt = "CMXenoQueen";
 
     [DataField]
-    public ProtoId<JobPrototype> XenoSelectableJob = "CMXenoSelectableXeno";
+    public string XenoSelectableJob = "CMXenoSelectableXeno";
 
     [DataField]
     public EntProtoId LarvaEnt = "CMXenoLarva";
@@ -107,21 +107,15 @@ public sealed partial class CMDistressSignalRuleComponent : Component
     public EntProtoId? LandingZoneGas = "RMCLandingZoneGas";
 
     [DataField]
-    public ProtoId<JobPrototype> CivilianSurvivorJob = "CMSurvivor";
+    public string CivilianSurvivorJob = "CMSurvivor";
 
     [DataField]
     public List<(ProtoId<JobPrototype> Job, int Amount)> SurvivorJobs = new()
     {
-        ("CMSurvivorEngineer", 4),
-        ("CMSurvivorDoctor", 3),
-        ("CMSurvivorSecurity", 2),
-        ("CMSurvivorCorporate", 2),
-        ("CMSurvivorScientist", 2),
-        ("CMSurvivor", -1),
     };
 
     [DataField]
-    public List<ProtoId<JobPrototype>> IgnoreMaximumSurvivorJobs = new() { "RMCSurvivorCommandingOfficer" };
+    public List<ProtoId<JobPrototype>> IgnoreMaximumSurvivorJobs = new();
 
     [DataField]
     public Dictionary<ProtoId<JobPrototype>, List<(ProtoId<JobPrototype> Variant, int Amount)>>? SurvivorJobVariants;
@@ -179,7 +173,7 @@ public sealed partial class CMDistressSignalRuleComponent : Component
     };
 
     [DataField]
-    public ProtoId<JobPrototype> XenoSurvivorCorpseJob = "CMSurvivorHost";
+    public string XenoSurvivorCorpseJob = "CMSurvivorHost";
 
     [DataField]
     public TimeSpan XenoSurvivorCorpseBurstDelay = TimeSpan.FromSeconds(0);

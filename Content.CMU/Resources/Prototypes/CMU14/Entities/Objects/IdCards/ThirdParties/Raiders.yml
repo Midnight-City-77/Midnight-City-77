@@ -5,7 +5,6 @@
   name: raider's dogtags
   components:
   - type: PresetIdCard
-    job: CMUJobRaider
   - type: ItemIFF
     factions:
     - CMURaiders
@@ -17,7 +16,6 @@
   name: raider leader's dogtags
   components:
   - type: PresetIdCard
-    job: CMUJobRaiderLeader
   - type: ItemIFF
     factions:
     - CMURaiders

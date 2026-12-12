@@ -12,6 +12,4 @@
         - type: StationNameSetup
           mapNameTemplate: "Jeep Test"
         - type: StationJobs
-          availableJobs:
-            Passenger: [ -1, -1 ]
-            CMRifleman: [ -1, -1 ]
+          availableJobs: {}

@@ -1,45 +1,3 @@
-- type: job
-  parent: CMSurvivor
-  id: RMCSurvivorCommanderNewVaradero
-  setPreference: false
-  name: rmc-job-name-survivor-commander-new-varadero
-  description: cm-job-description-commanding-officer
-  playTimeTracker: RMCJobSurvivorCO
-  ranks:
-    RMCRankLieutenantColonel: []
-  startingGear: RMCGearSurvivorCommanderNewVaradero
-  supervisors: cm-job-supervisors-marine-high-command
-  roleWeight: 0.25
-  icon: "RMCJobIconSurvivorCommanderNewVaradero"
-  hasIcon: true
-  spawnMenuRoleName: Commander (NV Survivor)
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      preset: RMCSkillPresetCommander
-    - type: MarineOrders
-    - type: RMCPointing
-    - type: CommandAccent
-    - type: InnateCommandSpeech
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-    - type: NpcFactionMember
-      factions:
-      - UNMC
-      - Civilian
-    - type: TacticalMapIcon
-      icon:
-        sprite: /Textures/_RMC14/Interface/map_blips.rsi
-        state: xo
-      background:
-        sprite: /Textures/_RMC14/Interface/map_blips.rsi
-        state: background_shipside
-    - type: EquipEntityPreset
-      preset: RMCSurvivorPresetNoGun
-  hidden: true
-  useLoadoutOfJob: RMCSurvivorCommandingOfficer # for inheritance
-
 - type: startingGear
   id: RMCGearSurvivorCommanderNewVaradero
   equipment:
@@ -63,16 +21,6 @@
     contents:
     - id: CMClipboard
     - id: CMPenFountain
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: CMSpawnPointSurvivorCommanderNewVardero
-  name: new varadero commanding officer spawn point
-  components:
-  - type: SpawnPoint
-    job_id: RMCSurvivorCommanderNewVaradero
-  - type: Sprite
-    state: co_spawn
 
 - type: jobIcon
   parent: CMJobIconBase

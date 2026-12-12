@@ -34,7 +34,6 @@
     - DoorBumpOpener
     - RMCSynthGrabbable
   - type: Xeno
-    role: CMXenoRunner
     tier: 1
     hudOffset: -0.15,0.6
     unlockAt: 300 # 5 minutes
@@ -82,8 +81,7 @@
         Quantity: 1
   - type: XenoLight
   - type: XenoDevolve
-    devolvesTo:
-    - CMXenoLarva
+    devolvesTo: []
     canBeDevolvedByOther: false
   - type: XenoDevour
   - type: XenoHide
@@ -96,13 +94,10 @@
   - type: XenoEvolution
     canEvolveWithoutGranter: true
     max: 200
-    evolvesTo:
+    evolvesTo: []
     # CMU14
-    - CMXenoBull
     # CMU14
-    - CMXenoLurker
-    evolvesToWithoutPoints:
-    - CMXenoQueen
+    evolvesToWithoutPoints: []
   - type: XenoZoom
   - type: MeleeWeapon
     attackRate: 1.4
@@ -236,7 +231,6 @@
     - ActionXenoDevolve
   - type: XenoStrain
     name: rmc-xeno-acider-name
-    baseCaste: CMXenoRunner # CMU14: allow returning to the unstrained caste.
     description: rmc-xeno-acider-description
     popup: rmc-xeno-acider-popup
   - type: CMArmor

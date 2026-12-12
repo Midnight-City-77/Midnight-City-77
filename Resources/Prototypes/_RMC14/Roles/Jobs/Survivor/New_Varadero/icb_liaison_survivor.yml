@@ -1,37 +1,3 @@
-- type: job
-  parent: CMSurvivorICB
-  id: CMSurvivorVaraderoICB
-  setPreference: false
-  hidden: true
-  name: cm-job-name-survivor-icb
-  description: cm-job-description-survivor
-  playTimeTracker: CMJobSurvivorCorporate
-  spawnMenuRoleName: Interstellar Commerce Bureau Liaison (NV Survivor)
-  startingGear: RMCGearSurvivorVaraderoICB
-  ranks:
-    RMCRankICBCorporateLiaison: []
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      skills:
-        RMCSkillConstruction: 1
-        RMCSkillEndurance: 2
-        RMCSkillFireman: 1
-        RMCSkillFirearms: 2
-    - type: EquipEntityPreset
-      preset: RMCSurvivorPresetCorporate
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-    - type: JobPrefix
-      prefix: cm-job-prefix-survivor-icb
-  useLoadoutOfJob: CMSurvivorCorporate # for inheritance
-
 - type: startingGear
   parent: RMCGearSurvivorICB
   id: RMCGearSurvivorVaraderoICB
@@ -40,18 +6,6 @@
     eyes: RMCSunglasses
   inhand:
   - CMClipboard
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorVaraderoICB
-  name: survivor icb spawn point
-  components:
-  - type: SpawnPoint
-    job_id: CMSurvivor
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: entity
   parent: RMCSurvivorPresetCorporate

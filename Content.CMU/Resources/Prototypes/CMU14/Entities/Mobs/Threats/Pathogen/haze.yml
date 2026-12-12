@@ -52,7 +52,6 @@
       - ReagentId: CMUPathogenSporoplasmSpore
         Quantity: 1
   - type: Xeno
-    role: CMU14JobPathogenHaze
     tier: 1
     hudOffset: -0.1, 0.25
     emoteSounds: Pathogen
@@ -230,7 +229,6 @@
       sprite: _RMC14/Effects/xeno_shields.rsi
       visible: false
   - type: Xeno
-    role: CMU14JobPathogenHaze
     tier: 1
     hudOffset: -0.1, 0.25
     emoteSounds: Pathogen

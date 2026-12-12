@@ -1,44 +1,3 @@
-- type: job
-  parent: RMCJobRibbonBase
-  id: CMWeYaresponder
-  setPreference: false
-  name: rmc-job-name-weya-responder
-  description: rmc-job-description-weya-responder
-  playTimeTracker: CMJobWeYaResponder
-  ranks:
-    RMCRankWeYaExecutiveSpecialist: []
-  startingGear: RMCGearWeYaResponder
-  icon: "CMJobIconEmpty"
-  joinNotifyCrew: false
-  supervisors: cm-job-supervisors-staff
-  accessGroups:
-  - ShipMasterAccess
-  - RMCWeYa
-  spawnMenuRoleName: WEYA Communications Executive
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: NpcFactionMember
-      factions:
-      - WeYa
-    - type: Skills
-      skills:
-        RMCSkillConstruction: 2
-        RMCSkillEndurance: 1
-        RMCSkillEngineer: 2
-        RMCSkillFirearms: 2
-        RMCSkillFireman: 1
-        RMCSkillIntel: 1
-        RMCSkillJtac: 3
-        RMCSkillMedical: 2
-        RMCSkillOverwatch: 1
-        RMCSkillPolice: 1
-        RMCSkillPowerLoader: 1
-        RMCSkillSurgery: 1
-        RMCSkillVehicles: 2
-  hasIcon: false
-  hidden: true
-
 - type: startingGear
   id: RMCGearWeYaResponder
   equipment:
@@ -69,7 +28,6 @@
     - idcard
     sprite: _RMC14/Objects/CMIDs/gold_id.rsi
   - type: PresetIdCard
-    job: CMWeYaresponder
 
 - type: playTimeTracker
   id: CMJobWeYaResponder

@@ -40,12 +40,12 @@ public sealed partial class LarvaQueueSystem : EntitySystem
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private SharedUserInterfaceSystem _ui = default!;
 
-    private static readonly ProtoId<JobPrototype> LesserDroneRole = "CMXenoLesserDrone";
-    private static readonly ProtoId<JobPrototype> QueenRole = "CMXenoQueen";
+    private static readonly string LesserDroneRole = "CMXenoLesserDrone";
+    private static readonly string QueenRole = "CMXenoQueen";
     private static readonly ProtoId<TagPrototype> LarvaTag = "RMCXenoLarva";
-    private static readonly ProtoId<JobPrototype> LarvaRole = "CMXenoLarva";
-    private static readonly ProtoId<JobPrototype> BloodbursterRole = "CMUJobPathogenBloodburster";
-    private static readonly ProtoId<JobPrototype> PopperRole = "CMU14JobPathogenPopper";
+    private static readonly string LarvaRole = "CMXenoLarva";
+    private static readonly string BloodbursterRole = "CMUJobPathogenBloodburster";
+    private static readonly string PopperRole = "CMU14JobPathogenPopper";
     private static readonly TimeSpan ClaimConfirmDuration = TimeSpan.FromSeconds(30);
     private static readonly TimeSpan ClaimRetryInterval = TimeSpan.FromSeconds(5); // CMU14
 

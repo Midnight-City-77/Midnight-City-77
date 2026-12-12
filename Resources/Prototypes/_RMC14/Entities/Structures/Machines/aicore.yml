@@ -200,7 +200,7 @@
     drawdepth: SmallObjects
     sprite: _RMC14/Structures/Machines/AIStuff/aicoremachinery.rsi
     state: console
-    layers: [ ]
+    layers: []
   - type: ApcPowerReceiver
     powerLoad: 0
     needsPower: false # Intentional

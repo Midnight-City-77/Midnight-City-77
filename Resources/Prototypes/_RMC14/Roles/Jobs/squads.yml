@@ -6,14 +6,7 @@
     background:
       sprite: _RMC14/Interface/cm_job_icons.rsi
       state: hudsquad
-    maxRoles:
-      CMSquadLeader: 1
-      CMFireteamLeader: 2
-      CMWeaponsSpecialist: 1
-      CMSmartGunOperator: 1
-      CMCombatTech: 3
-      CMHospitalCorpsman: 4
-
+    maxRoles: {}
 - type: entity
   parent: SquadBase
   id: SquadAlpha
@@ -124,13 +117,7 @@
      sprite: /Textures/_RMC14/Interface/map_blips.rsi
      state: background_intel
     canSupplyDrop: false
-    maxRoles:
-      CMCombatTech: 3
-      CMHospitalCorpsman: 4
-      CMSmartGunOperator: 1 # for astor
-      CMWeaponsSpecialist: 1
-      CMFireteamLeader: 1
-      CMSquadLeader: 0
+    maxRoles: {}
   - type: Tag
     tags:
     - RMCSquadIntel

@@ -28,5 +28,4 @@
     tags:
     - DiscreteHealthAnalyzer
   - type: GuideHelp
-    guides:
-    - MedicalDoctor
+    guides: []

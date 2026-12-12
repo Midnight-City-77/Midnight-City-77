@@ -13,32 +13,12 @@
     Emerald: RMCMedalEmeraldService
     Prismatic: RMCMedalPrismaticService
 
-- type: job
-  abstract: true
-  parent: CMJobBase
-  id: CMJobSquadBase
-  hasSquad: true
-
 - type: department
   abstract: true
   id: CMDepartmentBase
   isCM: true
 
 # Xeno
-- type: job
-  abstract: true
-  parent: CMJobBase
-  id: CMJobXenoBase
-  description: null
-  joinNotifyCrew: false
-  icon: "CMJobIconEmpty"
-  supervisors: cm-job-supervisors-queen
-  accessGroups:
-  - CMAccessXeno
-  hasIcon: false
-  hidden: true
-  isXeno: true
-
 - type: entity
   parent: MarkerBase
   id: CMSpawnPointXeno
@@ -75,13 +55,3 @@
     Emerald: RMCMedalRibbonEmeraldService
     Amethyst: RMCMedalRibbonAmethystService
     Prismatic: RMCMedalRibbonPrismaticService
-
-- type: job
-  abstract: true
-  parent: CMJobBase
-  id: RMCJobNametagBase
-  medals:
-    Bronze: RMCMedalBronzeNametagService
-    Silver: RMCMedalSilverNametagService
-    Gold: RMCMedalGoldNametagService
-    Platinum: RMCMedalPlatinumNametagService

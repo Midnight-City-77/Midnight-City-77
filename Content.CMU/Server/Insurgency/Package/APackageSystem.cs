@@ -42,11 +42,6 @@ public sealed partial class APackageSystem : EntitySystem
     // who are not part of the organized cell's loadout plan. One place to change who qualifies.
     private static readonly HashSet<string> PackageJobIds = new(StringComparer.OrdinalIgnoreCase)
     {
-        "AU14JobCLFCellLeader",
-        "AU14JobCLFGuerilla",
-        "AU14JobCLFPhysician",
-        "AU14JobCLFSurgeon",
-        "AU14JobCLFSapper",
     };
 
     public override void Initialize()

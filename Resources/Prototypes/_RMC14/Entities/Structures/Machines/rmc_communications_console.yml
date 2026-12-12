@@ -14,7 +14,7 @@
     drawdepth: SmallObjects
     sprite: _RMC14/Structures/Machines/rmc_groundside_communications_console.rsi
     state: on
-    layers: [ ]
+    layers: []
   - type: Clickable
   - type: InteractionOutline
   - type: Corrodible

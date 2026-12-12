@@ -7,7 +7,6 @@
   name: WY directorate protection ID card
   components:
   - type: PresetIdCard
-    job: CMUJobWYDirectorateProtectionOfficer
   - type: ItemIFF
     factions:
     - FactionWEYU
@@ -19,7 +18,6 @@
   name: WY directorate protection ID card
   components:
   - type: PresetIdCard
-    job: CMUJobWYDirectorateProtectionSpecialist
   - type: ItemIFF
     factions:
     - FactionWEYU
@@ -31,7 +29,6 @@
   name: WY directorate protection ID card
   components:
   - type: PresetIdCard
-    job: CMUJobWYDirectorateProtectionCoordinator
   - type: ItemIFF
     factions:
     - FactionWEYU

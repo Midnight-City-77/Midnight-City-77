@@ -12,8 +12,6 @@
   spawnerPrototype: SpawnPointGhostSpaceNinja
   pickPlayer: false
   startingGear: SpaceNinjaGear
-  roleLoadout:
-  - RoleSurvivalSpaceNinja
   briefing:
     text: ninja-role-greeting
     color: Green

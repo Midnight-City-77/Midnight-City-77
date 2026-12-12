@@ -1,4 +1,4 @@
-﻿- type: department
+- type: department
   parent: CMDepartmentBase
   id: CMRequisitions
   name: department-CMRequisitions
@@ -6,5 +6,4 @@
   color: "#5F4519"
   roles: []
   departmentRadio: MarineRequisition
-  headOfDepartment: CMQuartermaster
   hidden: true

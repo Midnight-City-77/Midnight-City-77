@@ -1,37 +1,3 @@
-- type: job
-  parent: CMSurvivor
-  id: CMSurvivorSecurity
-  setPreference: false
-  hidden: true
-  name: cm-job-name-survivor-security
-  description: cm-job-description-survivor
-  playTimeTracker: CMJobSurvivorSecurity
-  ranks:
-    RMCRankCivilianSeniorOfficer:
-    - !type:RoleTimeRequirement
-      role: CMJobSurvivorSecurity
-      time: 252000 # 70 hours
-    RMCRankCivilianOfficer: []
-  startingGear: RMCGearSurvivorSecurity
-  accessGroups:
-  - ColonistSec
-  basePlaytimeTracker: true
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      preset: RMCSkillPresetSurvivorMarshal
-    - type: EquipEntityPreset
-      preset: RMCSurvivorPresetSecurity
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-  useLoadoutOfJob: CMSurvivorSecurity # for inheritance
-
 - type: startingGear
   id: RMCGearSurvivorSecurity
   equipment:
@@ -45,18 +11,6 @@
     back: CMSatchelSecuritySurvivorFill
     pocket1: RMCPouchSurvivalFill
     pocket2: RMCPouchMagazine
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorSecurity
-  name: survivor security spawn point
-  components:
-  - type: SpawnPoint
-    job_id: CMSurvivor
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: playTimeTracker
   id: CMJobSurvivorSecurity
@@ -76,21 +30,3 @@
     - [ CMBeltMarineBuckshot, RMCWeaponShotgunHG3712 ]
     - [ CMBeltMarineM16, WeaponRifleM16 ]
     primaryWeaponChance: 1
-
-- type: entity
-  parent: MarkerBase
-  id: RMCRandomHumanoidSurvivorSecurity
-  name: security colonist ghost role
-  components:
-  - type: Sprite
-    layers:
-    - state: red
-  - type: RandomHumanoidSpawner
-    settings: RMCSurvivorSecurity
-
-- type: randomHumanoidSettings
-  parent: RMCSettingsGhostRole
-  id: RMCSurvivorSecurity
-  components:
-  - type: RMCJobSpawner
-    job: CMSurvivorSecurity

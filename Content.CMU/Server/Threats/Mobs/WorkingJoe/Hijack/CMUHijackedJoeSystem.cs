@@ -68,7 +68,7 @@ public sealed partial class CMUHijackedJoeSystem : EntitySystem
     [Dependency] private SharedRoleSystem _role = default!;
 
     /// <summary>The job of a hijacked Joe ghost role; its playtime tracker records hijacked-Joe minutes.</summary>
-    public static readonly ProtoId<JobPrototype> HijackedJoeJob = "CMUJobHijackedJoe";
+    public static readonly string HijackedJoeJob = "CMUJobHijackedJoe";
 
     /// <summary>The shipment body whose ghost role a converted body copies.</summary>
     private static readonly EntProtoId ShipmentBody = "CMUMobHijackedJoe";

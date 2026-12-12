@@ -34,7 +34,7 @@ public sealed partial class YautjaMilitaryCasteSystem : EntitySystem
     [Dependency] private IRobustRandom _random = default!;
     [Dependency] private SatiationSystem _satiation = default!;
 
-    private static readonly ProtoId<JobPrototype> HunterJob = "CMUYautjaHunter";
+    private static readonly string HunterJob = "CMUYautjaHunter";
     private static readonly ProtoId<LocalizedDatasetPrototype> Codenames = "CMUNamesYautjaMilitaryCaste";
     private static readonly ProtoId<SatiationTypePrototype> Hunger = "Hunger";
 

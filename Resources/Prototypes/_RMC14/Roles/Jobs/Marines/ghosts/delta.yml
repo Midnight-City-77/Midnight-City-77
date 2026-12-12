@@ -12,7 +12,7 @@
     settings: RMCDeltaCombatTech
 
 - type: randomHumanoidSettings
-  parent: [RMCCombatTech, RMCDeltaBase]
+  parent: [RMCDeltaBase]
   id: RMCDeltaCombatTech
 
 # fireteam leader
@@ -29,7 +29,7 @@
     settings: RMCDeltaFireteamLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCFireteamLeader, RMCDeltaBase]
+  parent: [RMCDeltaBase]
   id: RMCDeltaFireteamLeader
 
 # hospital corpsman
@@ -46,7 +46,7 @@
     settings: RMCDeltaHospitalCorpsman
 
 - type: randomHumanoidSettings
-  parent: [RMCHospitalCorpsman, RMCDeltaBase]
+  parent: [RMCDeltaBase]
   id: RMCDeltaHospitalCorpsman
 
 # rifleman
@@ -63,7 +63,7 @@
     settings: RMCDeltaRifleman
 
 - type: randomHumanoidSettings
-  parent: [RMCRifleman, RMCDeltaBase]
+  parent: [RMCDeltaBase]
   id: RMCDeltaRifleman
 
 # smart gun operator
@@ -80,7 +80,7 @@
     settings: RMCDeltaSmartGunOperator
 
 - type: randomHumanoidSettings
-  parent: [RMCSmartGunOperator, RMCDeltaBase]
+  parent: [RMCDeltaBase]
   id: RMCDeltaSmartGunOperator
 
 # squad leader
@@ -97,7 +97,7 @@
     settings: RMCDeltaSquadLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCSquadLeader, RMCDeltaBase]
+  parent: [RMCDeltaBase]
   id: RMCDeltaSquadLeader
 
 # weapons specialist
@@ -114,5 +114,5 @@
     settings: RMCDeltaWeaponsSpecialist
 
 - type: randomHumanoidSettings
-  parent: [RMCWeaponsSpecialist, RMCDeltaBase]
+  parent: [RMCDeltaBase]
   id: RMCDeltaWeaponsSpecialist

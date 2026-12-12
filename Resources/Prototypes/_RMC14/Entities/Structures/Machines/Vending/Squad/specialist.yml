@@ -4,8 +4,7 @@
   id: RMCVendorWeaponsSpecialistGearBase
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - CMWeaponsSpecialist
+    jobs: []
     pointsType: Specialist
     sections:
     - name: Weapons Specialist Sets
@@ -189,8 +188,7 @@
     key: enum.CMAutomatedVendorUI.Key
   - type: ActivatableUIRequiresAccess
   - type: CMAutomatedVendor
-    jobs:
-    - CMWeaponsSpecialist
+    jobs: []
 
 - type: entity
   parent: ColMarTechBase
@@ -204,8 +202,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMWeaponsSpecialist
+    jobs: []
     sections:
     - name: Standard Equipment
       takeAll: CMStandard

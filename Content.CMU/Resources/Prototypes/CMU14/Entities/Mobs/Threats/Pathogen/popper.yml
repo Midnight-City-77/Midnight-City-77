@@ -39,7 +39,6 @@
       - ReagentId: CMUPathogenSporoplasmSpore
         Quantity: 1
   - type: Xeno
-    role: CMU14JobPathogenPopper
     tier: 0
     hudOffset: -0.1, 0.25
     emoteSounds: Pathogen

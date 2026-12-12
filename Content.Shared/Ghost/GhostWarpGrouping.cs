@@ -100,7 +100,6 @@ public static class GhostWarpGrouping
         "CMEngineering",
         "CMSquad",
         "CMMedbay",
-        "CMMilitaryPolice",
         "CMRequisitions",
         "AU14DepartmentGovernmentForces",
     };
@@ -269,9 +268,6 @@ public static class GhostWarpGrouping
                 "SeniorEnlistedAdvisor",
                 "AuxiliarySupportOfficer",
                 "ChiefMP",
-                "ChiefMedicalOfficer",
-                "ChiefEngineer",
-                "Quartermaster",
                 "Operations"))
         {
             return SectionCommand;

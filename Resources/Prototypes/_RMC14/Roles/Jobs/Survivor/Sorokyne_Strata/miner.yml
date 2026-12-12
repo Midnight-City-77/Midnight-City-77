@@ -1,29 +1,3 @@
-- type: job
-  parent: CMSurvivor
-  id: CMJobSurvivorSoroMiner
-  setPreference: false
-  hidden: true
-  name: rmc-job-name-survivor-soro-miner
-  description: cm-job-description-survivor
-  playTimeTracker: CMJobSurvivor
-  startingGear: RMCGearSurvivorSoroMiner
-  spawnMenuRoleName: Miner (Sorokyne Survivor)
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      preset: RMCSkillPresetSurvivorMiner
-    - type: EquipEntityPreset
-      preset: RMCSurvivorPresetCivilian
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - SPP
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-
 - type: startingGear
   parent: RMCGearSurvivorBase
   id: RMCGearSurvivorSoroMiner
@@ -39,15 +13,3 @@
     back:
     - CMSheetMetal20
     - RMCMaskGasSPP
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorSoroMiner
-  name: sorokyne miner spawn point
-  components:
-  - type: SpawnPoint
-    job_id: CMSurvivor
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv

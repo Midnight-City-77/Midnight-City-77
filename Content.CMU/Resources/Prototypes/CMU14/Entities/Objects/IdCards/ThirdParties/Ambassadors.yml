@@ -5,7 +5,6 @@
   name: UA ambassador ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianAmbassadorUA
   - type: ItemIFF
     factions:
     - FactionUASOF
@@ -17,7 +16,6 @@
   name: TWE ambassador ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianAmbassadorTWE
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -28,7 +26,6 @@
   name: UPP ambassador ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianAmbassadorUPP
   - type: ItemIFF
     factions:
     - FactionUPPSOF
@@ -39,7 +36,6 @@
   name: ICSC ambassador ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianAmbassadorICSC
   - type: ItemIFF
     factions:
     - FactionICSCSOF
@@ -50,7 +46,6 @@
   name: CCA ambassador ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianAmbassadorCCA
   - type: ItemIFF
     factions:
     - FactionCCASOF

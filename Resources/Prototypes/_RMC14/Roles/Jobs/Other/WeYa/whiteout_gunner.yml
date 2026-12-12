@@ -1,28 +1,3 @@
-- type: job
-  parent: RMCPMCWhiteout
-  id: RMCPMCWhiteoutGunner
-  setPreference: false
-  hidden: true
-  name: rmc-job-name-pmc-whiteout-gunner
-  startingGear: RMCPMCWhiteoutGunner
-  spawnMenuRoleName: WEYA Whiteout Combat Gunner Unit
-
-- type: entity
-  parent: RMCRandomHumanoidPMCWhiteout
-  id: RMCRandomHumanoidPMCWhiteoutGunner
-  name: DEATHSQUAD pmc ghost role whiteout gunner
-  components:
-  - type: RandomHumanoidSpawner
-    settings: RMCPMCWhiteoutGunner
-
-- type: randomHumanoidSettings
-  parent: RMCPMCWhiteout
-  id: RMCPMCWhiteoutGunner
-  components:
-  - type: GhostRole
-    name: rmc-ghost-name-pmc-whiteout-gunner
-    job: RMCPMCWhiteoutGunner
-
 - type: startingGear
   id: RMCPMCWhiteoutGunner
   equipment:

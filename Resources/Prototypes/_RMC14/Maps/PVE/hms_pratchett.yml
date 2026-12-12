@@ -12,17 +12,5 @@
         - type: StationNameSetup
           mapNameTemplate: 'HMS Pratchett'
         - type: StationJobs
-          availableJobs:
+          availableJobs: {}
             # Command
-            CMRoyalMarinesTroopCommanderPVE: [1, 1]
-
-            # Royal Marines
-            CMRoyalMarinesTroopSargePVE: [1, 1]
-            CMRoyalMarinesSectionLeaderPVE: [1, 1]
-            CMRoyalMarinesTeamLeaderPVE: [1, 1]
-            CMRoyalMarinesAssaultEngineerPVE: [2, 2]
-            CMRoyalMarinesSmartgunnerPVE: [1, 1]
-            CMRoyalMarinesBombSpecPVE: [1, 1]
-            CMRoyalMarinesScoutSniperPVE: [1, 1]
-            CMRoyalMarinesMedicPVE: [2, 2]
-            CMRoyalMarinesRiflemanPVE: [ 10, 10 ]

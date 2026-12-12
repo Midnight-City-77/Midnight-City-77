@@ -36,21 +36,12 @@ public readonly record struct YautjaYoungbloodEligibility(bool Allowed, YautjaYo
 
 public sealed partial class YautjaYoungbloodSystem : EntitySystem
 {
-    private static readonly ProtoId<JobPrototype> AdultJob = "CMUYautjaHunter";
-    private static readonly ProtoId<JobPrototype> YoungbloodJob = "CMUYautjaYoungblood";
+    private static readonly string AdultJob = "CMUYautjaHunter";
+    private static readonly string YoungbloodJob = "CMUYautjaYoungblood";
 
     private static readonly string[] SquadTrackers =
     {
         // OPFOR and faction variants are canonicalized to these GOVFOR trackers.
-        "AU14JobGOVFORSquadRifleman",
-        "AU14JobGOVFORPlatoonCorpsman",
-        "AU14JobGOVFORSquadCombatTech",
-        "AU14JobGOVFORSectionSergeant",
-        "AU14JobGOVFORWeaponsSpecialist",
-        "AU14JobGOVFORSquadAutomaticRifleman",
-        "AU14JobGOVFORSquadSergeant",
-        "AU14JobGOVFORRadioTelephoneOperator",
-        "CMUJobGOVFORDroneOperator",
         "CMJobRifleman",
         "CMJobHospitalCorpsman",
         "CMJobCombatTech",
@@ -85,20 +76,6 @@ public sealed partial class YautjaYoungbloodSystem : EntitySystem
         "CMJobXenoWarrior",
 
         // Pathogen castes keep their own trackers and count as xeno time.
-        "CMU14JobPathogenAberration",
-        "CMU14JobPathogenBlight",
-        "CMUJobPathogenBloodburster",
-        "CMU14JobPathogenBrute",
-        "CMU14JobPathogenConditor",
-        "CMU14JobPathogenHarbinger",
-        "CMU14JobPathogenHaze",
-        "CMU14JobPathogenMatriarch",
-        "CMU14JobPathogenNeomorph",
-        "CMU14JobPathogenOvermind",
-        "CMU14JobPathogenPopper",
-        "CMU14JobPathogenRoot",
-        "CMU14JobPathogenSprinter",
-        "CMU14JobPathogenVenator",
     };
 
     [Dependency] private ISharedAdminLogManager _adminLog = default!;

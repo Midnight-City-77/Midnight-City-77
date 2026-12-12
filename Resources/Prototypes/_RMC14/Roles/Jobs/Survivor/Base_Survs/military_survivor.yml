@@ -1,27 +1,3 @@
-- type: job
-  parent: CMSurvivor
-  id: RMCSurvivorMilitary
-  setPreference: false
-  name: rmc-job-name-survivor-military
-  description: rmc-job-description-survivor-military
-  playTimeTracker: RMCJobSurvivorMilitary
-  startingGear: RMCGearMilitarySurvivor
-  joinNotifyCrew: false
-  supervisors: cm-job-supervisors-nobody
-  spawnMenuRoleName: Military Survivor (Base)
-  useLoadoutOfJob: CMSurvivor
-  basePlaytimeTracker: true
-  hidden: true # Keep hidden, this role exists as a base for other military survivor roles and so playtimes are visible in the character stats menu
-  medals:
-    Bronze: RMCMedalBronzeService
-    Silver: RMCMedalSilverService
-    Gold: RMCMedalGoldService
-    Platinum: RMCMedalPlatinumService
-    Ruby: RMCMedalRubyService
-    Amethyst: RMCMedalAmethystService
-    Emerald: RMCMedalEmeraldService
-    Prismatic: RMCMedalPrismaticService
-
 - type: startingGear
   id: RMCGearMilitarySurvivor
   equipment:

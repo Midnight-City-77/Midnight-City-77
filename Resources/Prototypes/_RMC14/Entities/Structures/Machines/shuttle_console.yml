@@ -154,7 +154,7 @@
     drawdepth: Objects
     sprite: _RMC14/Structures/Machines/computer.rsi
     state: security_cam
-    layers: [ ]
+    layers: []
   - type: Clickable
   - type: Corrodible
     isCorrodible: false
@@ -197,7 +197,7 @@
     drawdepth: Objects
     sprite: _RMC14/Structures/Machines/computer.rsi
     state: security_cam
-    layers: [ ]
+    layers: []
   - type: Clickable
   - type: Corrodible
     isCorrodible: false
@@ -304,7 +304,7 @@
     drawdepth: Objects
     sprite: _RMC14/Structures/Machines/computer.rsi
     state: security_cam
-    layers: [ ]
+    layers: []
   - type: Clickable
   - type: Corrodible
     isCorrodible: false
@@ -528,7 +528,7 @@
     drawdepth: Objects
     sprite: _RMC14/Structures/Machines/computer.rsi
     state: security_cam
-    layers: [ ]
+    layers: []
   - type: Clickable
   - type: Corrodible
     isCorrodible: false

@@ -11,8 +11,7 @@
     # Auxiliary
     - name: Auxiliary Support Officer
       takeAll: RMCDresser
-      jobs:
-      - CMAuxiliarySupportOfficer
+      jobs: []
       entries:
       - id: RMCJumpsuitASOBlack
       - id: RMCJumpsuitASOBlackAlt
@@ -30,27 +29,22 @@
       - id: CMHeadBeretTan
     - name: Intelligence Officer
       takeAll: RMCDresser
-      jobs:
-      - CMIntelOfficer
+      jobs: []
       entries:
       - id: RMCUniformIntel
     - name: Pilot
       takeAll: RMCDresser
-      jobs:
-      - CMPilotDropship
-      - CMPilotGunship
+      jobs: []
       entries:
       - id: CMJumpsuitPilot
     - name: Dropship Crew Chief
       takeAll: RMCDresser
-      jobs:
-      - CMDropshipCrewChief
+      jobs: []
       entries:
       - id: CMJumpsuitDCC
     - name: Senior Enlisted Advisor
       takeAll: RMCDresser
-      jobs:
-      - CMSeniorEnlistedAdvisor
+      jobs: []
       entries:
       - id: CMHeadCapDrill
     # Command
@@ -74,8 +68,7 @@
       - id: RMCHeadBeret
     - name: Commanding Officer
       takeAll: RMCDresser
-      jobs:
-      - CMCommandingOfficer
+      jobs: []
       entries:
       - id: CMJumpsuitCOService
       - id: CMJumpsuitCOFormalBlack
@@ -93,8 +86,7 @@
       - id: CMShoesLaceupCommander
     - name: Commanding Officer (Lieutenant colonel)
       takeAll: RMCDresser
-      jobs:
-      - CMCommandingOfficer
+      jobs: []
       ranks:
       - RMCRankLieutenantColonel
       - RMCRankColonel
@@ -102,35 +94,27 @@
       - id: CMHeadBeretCOLtCol
     - name: Commanding Officer (Colonel)
       takeAll: RMCDresser
-      jobs:
-      - CMCommandingOfficer
+      jobs: []
       ranks:
       - RMCRankColonel
       entries:
       - id: CMHeadBeretCOCol
     - name: Ceremonial Weapon
       choices: { CMCeremonial: 1 }
-      jobs:
-      - CMCommandingOfficer
+      jobs: []
       entries:
       - id: RMCScabbardCeremonialFilled
         name: Commander's Ceremonial Sabre
     - name: Executive Officer
       takeAll: RMCDresser
-      jobs:
-      - CMCommandingOfficer
-      - CMExecutiveOfficer
+      jobs: []
       entries:
       - id: CMJumpsuitXOFormal
       - id: CMCoatXOFormal
       - id: CMHeadCapPeakedFormal
       - id: RMCSunglassesBig
     - name: Squad Colors
-      jobs:
-      - CMCommandingOfficer
-      - CMExecutiveOfficer
-      - CMAuxiliarySupportOfficer
-      - CMStaffOfficer
+      jobs: []
       entries:
       - id: RMCHeadBeretSquadAlpha
       - id: RMCAlphaArmband
@@ -163,10 +147,7 @@
     # Engineering
     - name: Engineering
       takeAll: RMCDresser
-      jobs:
-      - CMChiefEngineer
-      - CMMaintTech
-      - CMOrdnanceTech
+      jobs: []
       entries:
       # <Vests>
       - id: RMCHazardVestBlack
@@ -183,30 +164,23 @@
       - id: RMCEngiArmband
     - name: Chief Engineer
       takeAll: RMCDresser
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       entries:
       - id: CMJumpsuitChiefEngineer
     - name: Maintenance Technician
       takeAll: RMCDresser
-      jobs:
-      - CMMaintTech
+      jobs: []
       entries:
       - id: CMJumpsuitMaintTech
     - name: Ordnance Technician
       takeAll: RMCDresser
-      jobs:
-      - CMOrdnanceTech
+      jobs: []
       entries:
       - id: CMJumpsuitOrdnanceTech
     # Medical
     - name: Medical
       takeAll: RMCDresser
-      jobs:
-      - CMCMO
-      - CMDoctor
-      - CMNurse
-      - CMResearcher
+      jobs: []
       entries:
       # <Scrubs>
       - id: CMScrubsGreen
@@ -226,29 +200,25 @@
       - id: RMCMedArmband
     - name: Chief Medical Officer
       takeAll: RMCDresser
-      jobs:
-      - CMCMO
+      jobs: []
       entries:
       - id: CMJumpsuitCMO
       - id: RMCLabcoatCMO
       - id: CMHeadCapCMO
     - name: Doctor
       takeAll: RMCDresser
-      jobs:
-      - CMDoctor
+      jobs: []
       entries:
       - id: RMCJumpsuitDoctor
       - id: RMCLabcoat
     - name: Nurse
       takeAll: RMCDresser
-      jobs:
-      - CMNurse
+      jobs: []
       entries:
       - id: RMCNurseArmband
     - name: Researcher
       takeAll: RMCDresser
-      jobs:
-      - CMResearcher
+      jobs: []
       entries:
       - id: CMJumpsuitResearch
       - id: RMCLabcoatScience
@@ -256,16 +226,12 @@
     # Military Police
     - name: Military Police
       takeAll: RMCDresser
-      jobs:
-      - CMChiefMP
-      - CMMilitaryWarden
-      - CMMilitaryPolice
+      jobs: []
       entries:
       - id: RMCMPArmband
     - name: Chief MP
       takeAll: RMCDresser
-      jobs:
-      - CMChiefMP
+      jobs: []
       entries:
       - id: CMJumpsuitWO
       - id: CMCoatChiefMP
@@ -273,32 +239,26 @@
       - id: CMHeadBeretCMP
     - name: Military Warden
       takeAll: RMCDresser
-      jobs:
-      - CMMilitaryWarden
+      jobs: []
       entries:
       - id: CMJumpsuitWarden
       - id: CMCoatWarden
       - id: CMHeadCapWarden
     - name: Military Police Officer
       takeAll: RMCDresser
-      jobs:
-      - CMMilitaryPolice
+      jobs: []
       entries:
       - id: CMJumpsuitMP
       - id: CMCoatMP
     # Requisitions
     - name: Requisitions
       takeAll: RMCDresser
-      jobs:
-      - CMQuartermaster
-      - CMCargoTech
-      - CMMessTech
+      jobs: []
       entries:
       - id: RMCCargoArmband
     - name: Logistics Officer
       takeAll: RMCDresser
-      jobs:
-      - CMQuartermaster
+      jobs: []
       entries:
       - id: CMJumpsuitQM
       - id: RMCQuartermasterJacket
@@ -306,16 +266,14 @@
       - id: RMCHeadBeretQuartermaster
     - name: Requisitions Technician
       takeAll: RMCDresser
-      jobs:
-      - CMCargoTech
+      jobs: []
       entries:
       - id: CMJumpsuitCargoTech
       - id: CMHeadCapCargo
       - id: RMCHeadBeanieCargo
     - name: Mess Technician
       takeAll: RMCDresser
-      jobs:
-      - CMMessTech
+      jobs: []
       entries:
       - id: CMJumpsuitMessTech
       - id: CMCoatMessTech
@@ -409,16 +367,7 @@
       - id: RMCMaskBalaclavaSkullBlack
     # Squad
     - name: Squad Themed Apparel
-      jobs:
-      - CMIntelOfficer
-      - CMSquadLeader
-      - CMFireteamLeader
-      - CMWeaponsSpecialist
-      - CMSmartGunOperator
-      - CMHospitalCorpsman
-      - CMCombatTech
-      - CMRifleman
-      - RMCRecruit
+      jobs: []
       entries:
       - id: RMCHeadBeretSquad
       - id: RMCSquadArmband

@@ -12,7 +12,7 @@
     settings: RMCEchoCombatTech
 
 - type: randomHumanoidSettings
-  parent: [RMCCombatTech, RMCEchoBase]
+  parent: [RMCEchoBase]
   id: RMCEchoCombatTech
 
 # fireteam leader
@@ -29,7 +29,7 @@
     settings: RMCEchoFireteamLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCFireteamLeader, RMCEchoBase]
+  parent: [RMCEchoBase]
   id: RMCEchoFireteamLeader
 
 # hospital corpsman
@@ -46,7 +46,7 @@
     settings: RMCEchoHospitalCorpsman
 
 - type: randomHumanoidSettings
-  parent: [RMCHospitalCorpsman, RMCEchoBase]
+  parent: [RMCEchoBase]
   id: RMCEchoHospitalCorpsman
 
 # rifleman
@@ -63,7 +63,7 @@
     settings: RMCEchoRifleman
 
 - type: randomHumanoidSettings
-  parent: [RMCRifleman, RMCEchoBase]
+  parent: [RMCEchoBase]
   id: RMCEchoRifleman
 
 # smart gun operator
@@ -80,7 +80,7 @@
     settings: RMCEchoSmartGunOperator
 
 - type: randomHumanoidSettings
-  parent: [RMCSmartGunOperator, RMCEchoBase]
+  parent: [RMCEchoBase]
   id: RMCEchoSmartGunOperator
 
 # squad leader
@@ -97,7 +97,7 @@
     settings: RMCEchoSquadLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCSquadLeader, RMCEchoBase]
+  parent: [RMCEchoBase]
   id: RMCEchoSquadLeader
 
 # weapons specialist
@@ -114,5 +114,5 @@
     settings: RMCEchoWeaponsSpecialist
 
 - type: randomHumanoidSettings
-  parent: [RMCWeaponsSpecialist, RMCEchoBase]
+  parent: [RMCEchoBase]
   id: RMCEchoWeaponsSpecialist

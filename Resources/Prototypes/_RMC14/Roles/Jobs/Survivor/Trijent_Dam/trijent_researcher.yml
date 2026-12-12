@@ -1,16 +1,3 @@
-﻿- type: job
-  parent: CMSurvivorScientist
-  id: CMSurvivorTrijentResearcher
-  setPreference: false
-  hidden: true
-  name: cm-job-name-survivor-trijent-researcher
-  description: cm-job-description-survivor
-  startingGear: RMCGearSurvivorTrijentResearcher
-  spawnMenuRoleName: Trijent Dam Researcher (Trijent Survivor)
-  accessGroups:
-  - ColonistMedical
-  useLoadoutOfJob: CMSurvivorScientist # for inheritance
-
 - type: startingGear
   parent: RMCGearSurvivorScientist
   id: RMCGearSurvivorTrijentResearcher
@@ -20,18 +7,6 @@
     outerClothing: RMCLabcoatScience
     shoes: RMCShoesLaceupBrown
     back: RMCSatchelChemistryFill
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorTrijentResearcher
-  name: survivor trijent researcher spawn point
-  components:
-  - type: SpawnPoint
-    job_id: CMSurvivorTrijentResearcher
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: entity
   parent: RMCSurvivorPresetScientist

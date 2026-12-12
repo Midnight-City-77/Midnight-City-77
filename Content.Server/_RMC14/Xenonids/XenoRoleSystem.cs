@@ -41,8 +41,8 @@ public sealed partial class XenoRoleSystem : EntitySystem
     [Dependency] private RoleSystem _role = default!;
     [Dependency] private IGameTiming _timing = default!;
 
-    private static readonly ProtoId<JobPrototype> LesserDroneRole = "CMXenoLesserDrone";
-    private static readonly ProtoId<JobPrototype> LarvaRole = "CMXenoLarva";
+    private static readonly string LesserDroneRole = "CMXenoLesserDrone";
+    private static readonly string LarvaRole = "CMXenoLarva";
 
     private TimeSpan _disconnectedXenoGhostRoleTime;
     private float _larvaRankScaleFactor = 1.0f;

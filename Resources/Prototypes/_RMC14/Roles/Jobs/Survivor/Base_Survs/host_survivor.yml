@@ -1,14 +1,3 @@
-- type: job
-  parent: CMSurvivor
-  id: CMSurvivorHost
-  setPreference: false
-  hidden: true
-  name: cm-job-name-survivor
-  description: cm-job-description-survivor
-  playTimeTracker: CMJobSurvivorHost
-  startingGear: RMCGearHostSurvivorBase
-  spawnMenuRoleName: Civilian Survivor (Xenonid Host)
-
 - type: startingGear
   parent: RMCGearSurvivorBaseNoBackpack
   id: RMCGearHostSurvivorBase
@@ -18,4 +7,3 @@
 - type: playTimeTracker
   id: CMJobSurvivorHost
   isHumanoid: true
-

@@ -39,9 +39,7 @@
     threats:
     - XenoThreat
     - NeomorphsThreat
-    joboverrides:
-      AU14JobLEOLeaderBase: AU14JobCivilianNSPAInspector
-      AU14JobLEOBase: AU14JobCivilianNSPAConstable
+    joboverrides: {}
     jobScalingFof: DefaultGovforOpforScale
     jobScalingIns: DefaultInsurgencyScale
 

@@ -48,7 +48,6 @@
       - Flare
       - RMCFlare
       - RMCFlareCAS
-      - RuMCFlare # CMU14: UPP signal rounds
       - RMCFlareL96
     capacity: 1
     proto: CMFlare
@@ -57,7 +56,7 @@
   - type: ContainerContainer
     containers:
       ballistic-ammo: !type:Container
-        ents: [ ]
+        ents: []
   - type: RMCWeaponAccuracy
     accuracyMultiplier: 1
     accuracyMultiplierUnwielded: 0.5

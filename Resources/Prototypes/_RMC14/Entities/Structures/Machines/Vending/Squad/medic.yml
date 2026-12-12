@@ -12,8 +12,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/medical_gear.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMHospitalCorpsman
+    jobs: []
     sections:
     - name: Medical Set (Mandatory)
       takeAll: CMMedicalSet
@@ -226,9 +225,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMHospitalCorpsman
-    - CMPVEHospitalCorpsman
+    jobs: []
     sections:
     - name: Standard Equipment
       takeAll: CMStandard
@@ -346,13 +343,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/medical_gear.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMHospitalCorpsman
-    - CMPVEHospitalCorpsman
-    - CMPMCCorpsmanPVE
-    - RMCSPPCorpsmanPVE
-    - RMCFORECONPVECorpsman
-    - RMCCLFDoctorPVE
+    jobs: []
     sections:
     - name: Standard Equipment
       takeAll: CMStandard
@@ -585,8 +576,7 @@
   description: An automated gear rack for specialized chemicals for the medical assistants.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - CMRoyalMarinesMedicPVE
+    jobs: []
     pointsType: Chemicals
     sections:
     # TODO RMC14: newmed

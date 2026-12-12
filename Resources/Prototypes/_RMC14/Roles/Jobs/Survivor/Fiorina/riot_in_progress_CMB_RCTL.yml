@@ -1,43 +1,3 @@
-- type: job
-  parent: CMSurvivorSecurity
-  id: RMCSurvivorFiorinaRiotInProgressCMBRiotControlTeamLeader
-  setPreference: false
-  hidden: true
-  name: rmc-job-name-bureau-riot-control-team-leader
-  description: cm-job-description-survivor
-  playTimeTracker: CMJobSurvivorSecurity
-  startingGear: RMCGearSurvivorFiorinaRiotInProgressCMBRiotControlTeamLeader
-  accessGroups:
-  - ColonistSec
-  spawnMenuRoleName: CMB Riot Control Team Leader (Special Survivor)
-  icon: "RMCJobIconBureauDeputy"
-  hasIcon: true
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      preset: RMCSkillPresetSurvivorRiotControlTeamLeader
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - Bureau
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-    - type: EquipEntityPreset
-      preset: RMCSurvivorPresetRiotInProgressCMBRCTL
-    - type: TacticalMapIcon
-      icon:
-        sprite: /Textures/_RMC14/Interface/map_blips.rsi
-        state: deputy
-      background:
-        sprite: /Textures/_RMC14/Interface/map_blips.rsi
-        state: background_cmb
-    - type: JobPrefix
-      prefix: rmc-job-prefix-bureau-riot-control-team-leader
-  greeting: rmc-job-greeting-riot-in-progress-CMB-RCTL
-
 - type: startingGear
   parent: RMCGearSurvivorFiorinaRiotInProgressCMBRiotControlOfficer
   id: RMCGearSurvivorFiorinaRiotInProgressCMBRiotControlTeamLeader
@@ -48,18 +8,6 @@
     head: RMCArmorHelmetM10CMBVisorSWAT
     back: RMCSatchelSecuritySurvivorFillRiotControlOfficer
 
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorFiorinaRiotInProgressCMBRiotControlOfficer
-  name: special survivor fiorina riot in progress colony marshal bureau riot control team leader spawn point
-  components:
-  - type: SpawnPoint
-    job_id: RMCSurvivorFiorinaRiotInProgressCMBRiotControlTeamLeader
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: entity
   id: RMCSurvivorPresetRiotInProgressCMBRCTL

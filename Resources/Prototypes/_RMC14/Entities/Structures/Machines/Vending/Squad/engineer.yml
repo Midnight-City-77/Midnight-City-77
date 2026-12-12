@@ -11,8 +11,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/combat_technician_gear.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMCombatTech
+    jobs: []
     sections:
     - name: Engineer Set (Mandatory)
       takeAll: CMEngineerSet
@@ -215,8 +214,7 @@
   - type: AccessReader
     access: [["CMAccessCombatTechPrep"], ["AU14AccessGovforEngineering"], ["AU14AccessOpforEngineering"]]
   - type: CMAutomatedVendor
-    jobs:
-    - CMCombatTech
+    jobs: []
     sections:
     - name: Standard Equipment
       takeAll: CMStandard
@@ -347,8 +345,7 @@
   - type: CMAutomatedVendor
     access: ["CMAccessCombatTechPrep", "AU14AccessGovforEngineering", "AU14AccessOpforEngineering"]
     hackable: true
-    jobs:
-    - CMCombatTech
+    jobs: []
     sections:
     - name: Equipment
       entries:

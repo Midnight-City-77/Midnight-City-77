@@ -1,46 +1,3 @@
-﻿- type: job
-  parent: CMSurvivorSecurity
-  id: RMCSurvivorHybrisaTSEPAConstable
-  setPreference: false
-  hidden: true
-  name: rmc-job-name-tsepa-constable
-  description: cm-job-description-survivor
-  ranks:
-    RMCRankTSEPASergeant:
-    - !type:RoleTimeRequirement
-      role: CMJobSurvivorSecurity
-      time: 630000 # 175 hours
-    RMCRankTSEPASeniorConstable:
-    - !type:RoleTimeRequirement
-      role: CMJobSurvivorSecurity
-      time: 252000 # 70 hours
-    RMCRankTSEPAConstable: []
-  startingGear: RMCGearSurvivorHybrisaTSEPAConstable
-  accessGroups:
-  - ColonistAllAccessNoArmory
-  - ColonistTSEPA
-  # cmu edit start: TSEPA renamed to NSPA
-  spawnMenuRoleName: NSPA Constable (Hybrisa Survivor)
-  # cmu edit end
-  icon: "RMCJobIconTSEPAConstable"
-  hasIcon: true
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      preset: RMCSkillPresetSurvivorMarshal
-    - type: EquipEntityPreset
-      preset: RMCSurvivorPresetHybrisaConstable
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - TSE
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-  useLoadoutOfJob: CMSurvivorSecurity # for inheritance
-
 - type: startingGear
   parent: RMCGearSurvivorBase
   id: RMCGearSurvivorHybrisaTSEPAConstable
@@ -60,7 +17,7 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: EntityPreset
-    primaryWeapons: [ ]
+    primaryWeapons: []
     randomOutfits:
     - [ RMCHeadCapTSEPAPeaked, RMCCoatTSEPA, RMCPouchMagazineFilledMP5, WeaponSMGMP5 ]
     - [ RMCHeadCapTSEPAPeaked, RMCCoatTSEPAFormal, RMCPouchMagazineFilledMP5, WeaponSMGMP5 ]

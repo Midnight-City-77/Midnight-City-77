@@ -1,4 +1,4 @@
-﻿# generic "highly illegal" contraband; Syndicate/magical contraband are already considered highly illegal under Space Law,
+# generic "highly illegal" contraband; Syndicate/magical contraband are already considered highly illegal under Space Law,
 # so this is mostly for stuff that should be equally illegal but doesn't need its own unique contraband tier added
 - type: entity
   id: BaseHighlyIllegalContraband
@@ -30,8 +30,8 @@
   components:
   - type: Contraband
     severity: Syndicate
-    allowedDepartments: [  ]
-    allowedJobs: [  ]
+    allowedDepartments: []
+    allowedJobs: []
 
 # minor contraband not departmentally restricted -- improvised weapons etc
 - type: entity
@@ -56,8 +56,8 @@
   components:
   - type: Contraband
     severity: Restricted
-    allowedDepartments: [  ]
-    allowedJobs: [  ]
+    allowedDepartments: []
+    allowedJobs: []
 
 # one department restricted contraband
 - type: entity
@@ -189,7 +189,7 @@
   components:
   - type: Contraband
     allowedDepartments: [ Security ]
-    allowedJobs: [ Bartender ]
+    allowedJobs: []
 
 - type: entity
   id: BaseSecurityLawyerContraband
@@ -198,7 +198,7 @@
   components:
   - type: Contraband
     allowedDepartments: [ Security ]
-    allowedJobs: [ Lawyer ]
+    allowedJobs: []
 
 - type: entity
   id: BaseJanitorContraband
@@ -206,7 +206,7 @@
   abstract: true
   components:
   - type: Contraband
-    allowedJobs: [ Janitor ]
+    allowedJobs: []
 
 # for ~objective items
 - type: entity

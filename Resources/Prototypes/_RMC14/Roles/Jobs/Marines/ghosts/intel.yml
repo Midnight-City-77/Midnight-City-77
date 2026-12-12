@@ -12,7 +12,7 @@
     settings: RMCIntelCombatTech
 
 - type: randomHumanoidSettings
-  parent: [RMCCombatTech, RMCIntelBase]
+  parent: [RMCIntelBase]
   id: RMCIntelCombatTech
 
 # fireteam leader
@@ -29,7 +29,7 @@
     settings: RMCIntelFireteamLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCFireteamLeader, RMCIntelBase]
+  parent: [RMCIntelBase]
   id: RMCIntelFireteamLeader
 
 # hospital corpsman
@@ -46,7 +46,7 @@
     settings: RMCIntelHospitalCorpsman
 
 - type: randomHumanoidSettings
-  parent: [RMCHospitalCorpsman, RMCIntelBase]
+  parent: [RMCIntelBase]
   id: RMCIntelHospitalCorpsman
 
 # rifleman
@@ -63,7 +63,7 @@
     settings: RMCIntelRifleman
 
 - type: randomHumanoidSettings
-  parent: [RMCRifleman, RMCIntelBase]
+  parent: [RMCIntelBase]
   id: RMCIntelRifleman
 
 # smart gun operator
@@ -80,7 +80,7 @@
     settings: RMCIntelSmartGunOperator
 
 - type: randomHumanoidSettings
-  parent: [RMCSmartGunOperator, RMCIntelBase]
+  parent: [RMCIntelBase]
   id: RMCIntelSmartGunOperator
 
 # squad leader
@@ -97,7 +97,7 @@
     settings: RMCIntelSquadLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCSquadLeader, RMCIntelBase]
+  parent: [RMCIntelBase]
   id: RMCIntelSquadLeader
 
 # weapons specialist
@@ -114,5 +114,5 @@
     settings: RMCIntelWeaponsSpecialist
 
 - type: randomHumanoidSettings
-  parent: [RMCWeaponsSpecialist, RMCIntelBase]
+  parent: [RMCIntelBase]
   id: RMCIntelWeaponsSpecialist

@@ -73,7 +73,7 @@ public sealed partial class CMUSlotMachineComponent : Component
     public bool ColonyOwned = true;
 
     [DataField, AutoNetworkedField]
-    public List<ProtoId<JobPrototype>> ColonyOwnerJobs = new() { "AU14JobCivilianColonyAdministrator", "AU14JobCivilianColonyAdminAssistant" };
+    public List<ProtoId<JobPrototype>> ColonyOwnerJobs = new();
 
     [DataField, AutoNetworkedField]
     public EntityUid? Owner;

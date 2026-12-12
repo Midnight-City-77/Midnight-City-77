@@ -12,25 +12,15 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/medical_equipment.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMNurse
-    - CMDoctor
-    - RMCFieldDoctor
-    - CMResearcher
-    - CMCMO
+    jobs: []
     sections:
     - name: Medical Set (Mandatory)
-      jobs:
-      - CMDoctor
-      - RMCFieldDoctor
-      - CMResearcher
-      - CMCMO
+      jobs: []
       takeAll: CMMedicalSet
       entries:
       - id: RMCVendorBundleCrewMedicalEssentialsDoctor
     - name: Medical Set (Mandatory)
-      jobs:
-      - CMNurse
+      jobs: []
       takeAll: CMMedicalSet
       entries:
       - id: CMVendorBundleCrewMedicalEssentialsNurse
@@ -54,14 +44,12 @@
       - id: RMCScrubsOlive
       - id: RMCScrubsGrey
     - name: Suit
-      jobs:
-      - CMNurse
+      jobs: []
       choices: { CMSuit: 1 }
       entries:
       - id: RMCMedicalApron
     - name: Suit
-      jobs:
-      - CMDoctor
+      jobs: []
       choices: { CMSuit: 1 }
       entries:
       - id: RMCLabcoat

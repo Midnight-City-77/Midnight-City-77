@@ -1,27 +1,3 @@
-- type: job
-  id: MedicalDoctor
-  setPreference: false
-  hidden: true
-  name: job-name-doctor
-  description: job-description-doctor
-  playTimeTracker: JobMedicalDoctor
-  requirements:
-    - !type:DepartmentTimeRequirement
-      department: Medical
-      time: 2.5h
-  startingGear: DoctorGear
-  icon: "JobIconMedicalDoctor"
-  supervisors: job-supervisors-cmo
-  access:
-  - Medical
-  - Maintenance
-  extendedAccess:
-  - Chemistry
-  special:
-  - !type:GiveItemOnHolidaySpecial
-    holiday: DoctorDay
-    prototype: WehMedipen
-
 - type: startingGear
   id: DoctorGear
   equipment:
@@ -29,7 +5,6 @@
 
 - type: chameleonOutfit
   id: MedicalDoctorChameleonOutfit
-  job: MedicalDoctor
   equipment:
     head: ClothingHeadNurseHat
     eyes: ClothingEyesHudMedical

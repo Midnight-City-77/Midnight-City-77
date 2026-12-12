@@ -1,4 +1,4 @@
-﻿- type: tile
+- type: tile
   parent: CMTileBase
   id: RMCFloorAI
   name: tiles-cm-ai
@@ -13,7 +13,7 @@
 - type: tile
   parent: RMCFloorAIGlowing
   id: RMCFloorAIGlowingNoBuild
-  deconstructTools: [ ]
+  deconstructTools: []
   blockAnchoring: true
   blockConstruction: true
   weedsSpreadable: false
@@ -31,7 +31,7 @@
 - type: tile
   parent: RMCFloorAI
   id: RMCFloorAINoBuild
-  deconstructTools: [ ]
+  deconstructTools: []
   blockAnchoring: true
   blockConstruction: true
   weedsSpreadable: false

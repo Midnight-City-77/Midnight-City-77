@@ -54,7 +54,6 @@
       650: Critical
       750: Dead
   - type: Xeno
-    role: CMXenoBoiler
     actionIds:
     - ActionXenoRest
     - ActionXenoRegurgitate
@@ -72,8 +71,7 @@
     unlockAt: 900 # 15 minutes
   - type: XenoHeavy
   - type: XenoDevolve
-    devolvesTo:
-    - CMXenoSpitter
+    devolvesTo: []
   - type: XenoPlasma
     plasma: 400
     maxPlasma: 400
@@ -198,6 +196,7 @@
     id: CMXenoBoiler
 
     #CMXenoBoiler
+
 - type: entity
   parent: CMXenoBoiler
   id: RMCXenoBoiler

@@ -61,7 +61,7 @@
   - type: Corrodible
     isCorrodible: false
   - type: Destructible
-    thresholds: [ ]
+    thresholds: []
   - type: WallMount
     arc: 360
   - type: Sprite

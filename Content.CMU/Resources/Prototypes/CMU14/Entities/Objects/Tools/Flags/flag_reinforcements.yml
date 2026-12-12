@@ -70,10 +70,7 @@
   - USCM
   - CWPS
   # The colony's CMB patrol
-  jobs:
-  - AU14JobCivilianCMBMarshal
-  - AU14JobCivilianCMBDetective
-  - AU14JobCivilianCMBDeputy
+  jobs: []
 
 # Royal Marines: the IASF and its Paramarines, SAS, RMC, NSPA and TWE ambassador units.
 - type: cmuFlagReinforcements

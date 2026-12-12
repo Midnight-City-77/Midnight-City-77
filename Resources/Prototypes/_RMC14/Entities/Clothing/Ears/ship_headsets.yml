@@ -144,8 +144,7 @@
     - MarineCommand
   - type: GrantSquadLeaderTracker
     defaultMode: Quartermaster
-    trackerModes:
-    - Quartermaster
+    trackerModes: []
 
 - type: entity
   parent: CMHeadsetRequisition
@@ -174,8 +173,7 @@
       - CMEncryptionKeyEngineer
   - type: GrantSquadLeaderTracker
     defaultMode: ChiefEngineer
-    trackerModes:
-    - ChiefEngineer
+    trackerModes: []
 
 - type: entity
   parent: RMCHeadsetShip
@@ -192,8 +190,7 @@
       - CMEncryptionKeyMedical
   - type: GrantSquadLeaderTracker
     defaultMode: ChiefMedicalOfficer
-    trackerModes:
-    - ChiefMedicalOfficer
+    trackerModes: []
 
 - type: entity
   parent: RMCHeadsetShip
@@ -210,8 +207,7 @@
       - CMEncryptionKeyResearcher
   - type: GrantSquadLeaderTracker
     defaultMode: ChiefMedicalOfficer
-    trackerModes:
-    - ChiefMedicalOfficer
+    trackerModes: []
 
 # ├──[ DEPARTMENT HEADS & COMMAND ]──────────────────────────────────┤
 - type: entity

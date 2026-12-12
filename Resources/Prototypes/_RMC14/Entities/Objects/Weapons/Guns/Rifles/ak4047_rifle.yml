@@ -23,12 +23,9 @@
       mag-1:
         whitelist:
           tags:
-          - RuMCMagazineRifleAK4047bakelite
-          - RuMCMagazineRifleAK4047APbakelite
       mag-2:
         whitelist:
           tags:
-          - RuMCMagazineRifleAK4047buben
   - type: Clothing
     sprite: _RMC14/Objects/Weapons/Guns/Rifles/ak4047.rsi
   - type: ContainerContainer
@@ -70,9 +67,6 @@
           - RMCMagazineRifleAK4047AP
           - RMCMagazineRifleAK4047Incendiary
           - RMCMagazineRifleAK4047HEAP
-          - RuMCMagazineRifleAK4047bakelite
-          - RuMCMagazineRifleAK4047APbakelite
-          - RuMCMagazineRifleAK4047buben
   - type: GunDamageModifier
     multiplier: 1.1
   - type: AttachableHolder

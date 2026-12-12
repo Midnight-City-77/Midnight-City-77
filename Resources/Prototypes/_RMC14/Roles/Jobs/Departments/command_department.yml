@@ -1,4 +1,4 @@
-﻿- type: department
+- type: department
   parent: CMDepartmentBase
   id: CMCommand
   name: department-CMCommand
@@ -7,5 +7,4 @@
   roles: []
   primary: false
   departmentRadio: MarineCommand
-  headOfDepartment: CMCommandingOfficer
   hidden: true

@@ -1,0 +1,158 @@
+# Bases that the deleted job content used to define and other content still inherits.
+
+- type: npcFaction
+  id: THREAT
+  hostile:
+  - GOVFOR
+  - OPFOR
+  - CLF
+  - AUColonist # covers Civilian via inheritance
+  - CMUYautja
+  - CMUAPE
+  - Biomorph
+  - RMCXeno
+  - SimpleNeutral # small hosts (e.g. neutral monkeys to be targeted by acehuggers)
+  - UNMC # legacy
+  - NanoTrasen # legacy
+  - SPP # legacy
+  - Halcyon # legacy
+  - TSE # legacy
+  - WeYa # legacy
+
+- type: entity
+  parent: CMMobHuman
+  id: CMUBaseMobSpeciesFreelancers
+  abstract: true
+  suffix: CM14, Freelancers
+  components:
+  - type: GhostTakeoverAvailable
+  - type: NpcFactionMember
+    factions:
+    - CMUFreelancers
+  - type: RandomHumanoidAppearance
+  - type: RandomHumanoidAppearanceWhitelisted
+    allowedMaleHairStyles:
+    - RMCHumanHairCrew
+    - RMCHumanHairAviator
+    - RMCHumanHairJensen
+    - RMCHumanHairAverageJoe
+    - AU14HumanHairCIA5
+    - RMCHumanHairCombover
+    - RMCHumanHairCombover2
+    - RMCHumanHairCplDietrich
+    - RMCHumanHairCut
+    - RMCHumanHairHeadStubble
+    - RMCHumanHairHighAndTight
+    - RMCHumanHairHighfade
+    - RMCHumanHairHighlight
+    - AU14HumanHairIRS
+    - RMCHumanHairLtRasczak
+    - RMCHumanHairMarineFade
+    - RMCHumanHairMarineFlatTop
+    - RMCHumanHairMedfade
+    - RMCHumanHairNofade
+    - RMCHumanHairShavedpart
+    - RMCHumanHairShavedHead
+    - RMCHumanHairShort
+    - RMCHumanHairSideUndercutHang
+    - RMCHumanHairSkinhead
+    - RMCHumanHairTaper
+    - RMCHumanHairWardaddy
+    - RMCHumanHairUndercut
+    - RMCHumanHairUndercutTop
+    allowedFemaleHairStyles:
+    - RMCHumanHairShortbangs
+    - RMCHumanHairBobcurl
+    - RMCHumanHairMarineBun
+    - RMCHumanHairBun
+    - RMCHumanHairFringetail
+    - AU14HumanHairLowBun
+    - AU14HumanHairLowPonyTail
+    - AU14HumanHairLowPonyTailAlt
+    - RMCHumanHairPonytail1
+    - RMCHumanHairPonytail7
+    - RMCHumanHairPvtRedding
+    - RMCHumanHairPvtVasquez
+    - RMCHumanHairLong
+    - RMCHumanHairPixieCutLeft
+    - RMCHumanHairPixieCutRight
+    allowedHairColorsHex:
+    - "#0B0B0B"
+    - "#1A1A1A"
+    - "#222222"
+    - "#2B1B0F"
+    - "#3B2314"
+    - "#4A2E1A"
+    - "#5A3A22"
+    - "#6B4A2F"
+    - "#9C8651"
+    - "#B79A5A"
+    - "#4A1F12"
+    - "#7A5E42"
+    allowedEyeColorsHex: [ "#000000" ]
+    beardChance: 0.1
+    allowedBeardStyles:
+    - HumanFacialHairSmallstache
+    - HumanFacialHairChinlessbeard
+    - HumanFacialHairCroppedfullbeard
+    - HumanFacialHair5oclockmoustache
+    - HumanFacialHairFiveoclock
+    - HumanFacialHairJensen
+    - HumanFacialHair7oclockmoustache
+    - HumanFacialHair7oclock
+    - HumanFacialHair3oclock
+    - HumanFacialHairSelleck
+    - HumanFacialHairSideburn
+    - HumanFacialHairElvis
+    - HumanFacialHairMutton
+    - HumanFacialHairMoustache
+    - HumanFacialHairPencilstache
+    - HumanFacialHairWalrus
+    - HumanFacialHairFumanchu
+    - HumanFacialHairHogan
+    - HumanFacialHairVandyke
+    - RMCHumanFacialHairSoulfulSelleck
+    - HumanFacialHairGt
+
+- type: entity
+  parent: RMCSatchelMarineLogisticsBig
+  id: AU14UACGPatrolRucksack
+  suffix: UACG, Backpack
+  components:
+  - type: StorageFill
+    contents:
+    - id: CMMRE
+      amount: 2
+    - id: CMCanteen
+      amount: 1
+    - id: BedrollFolded
+      amount: 1
+    - id: CMPackFlare
+      amount: 2
+    - id: CMEntrenchingTool
+      amount: 1
+
+- type: startingGear
+  id: AU14GearWorkingJoeBase
+  equipment:
+    shoes: CMBootsBlack
+    jumpsuit: CMJumpsuitAverageJoe
+    belt: CMBeltUtilityFilled
+    back: AU14IMPBackpackWorkingJoe
+    pocket1: RMCPouchElectronicsFill
+    pocket2: RMCPouchConstructionFillFull
+  storage:
+      belt:
+      - AU14MaintenanceJackSpecial
+      - RMCSynthResetKeySeegson
+      back:
+      - AU14SprayCleanerExperimental
+      - RMCBucketJanitorial
+      - CMMop
+      - CMWetSign
+      - RMCLightReplacer
+      - CMFireExtinguisher
+      - AU14StampJoe
+  inhand:
+  - TrashBag
+

@@ -29,11 +29,9 @@
 - type: accessGroup
   id: Security
   tags:
-  - HeadOfSecurity
   - Security
   - Armory
   - Brig
-  - Detective
   - Cryogenics
 
 - type: accessGroup

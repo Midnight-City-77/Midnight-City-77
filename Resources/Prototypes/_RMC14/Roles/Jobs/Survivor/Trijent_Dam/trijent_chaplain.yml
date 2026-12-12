@@ -1,34 +1,3 @@
-﻿- type: job
-  parent: CMSurvivorPriest
-  id: CMSurvivorTrijentChaplain
-  setPreference: false
-  hidden: true
-  name: rmc-job-name-survivor-trijent-chaplain
-  description: cm-job-description-survivor
-  startingGear: RMCGearSurvivorTrijentChaplain
-  spawnMenuRoleName: Trijent Chaplain (Trijent Survivor)
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      skills:
-        RMCSkillConstruction: 1
-        RMCSkillEndurance: 2
-        RMCSkillFireman: 2
-        RMCSkillFirearms: 2
-        RMCSkillLeadership: 1
-    - type: EquipEntityPreset
-      preset: RMCGearSurvivorPresetTrijentChaplain
-    - type: MarineOrders
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-  useLoadoutOfJob: CMSurvivor # for inheritance
-
 - type: startingGear
   parent: RMCGearSurvivorEquipped
   id: RMCGearSurvivorTrijentChaplain
@@ -38,18 +7,6 @@
     outerClothing: RMCClothingNunRobes
     back: CMSatchelFillSurvivorPriest
     shoes: RMCShoesLaceup
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorTrijentChaplain
-  name: survivor trijent chaplain spawn point
-  components:
-  - type: SpawnPoint
-    job_id: CMSurvivor
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: entity
   parent: [RMCSurvivorPresetCivilianRareItem, RMCSurvivorPresetCivilian]

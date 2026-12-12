@@ -1,0 +1,293 @@
+Resources\Prototypes\tags.yml:301: id: ChefPilot # Tagged entity can control someone wearing a Chef's hat if inside their hat.
+Resources\Prototypes\Actions\types.yml:493: name: Toggle Paramedic Siren
+Resources\Prototypes\Catalog\Fills\Crates\service.yml:163: - !type:AllSelector # Clown starter kit
+Resources\Prototypes\Catalog\Fills\Crates\service.yml:174: - !type:AllSelector # Mime starter kit
+Resources\Prototypes\Catalog\Fills\Items\belt.yml:123: suffix: Paramedic, Filled
+Resources\Prototypes\Catalog\Fills\Items\toolboxes.yml:257: - id: ClothingUniformJumpsuitBartender # Bartender
+Resources\Prototypes\Catalog\Fills\Items\toolboxes.yml:258: - id: ClothingHeadHatChef # Chef
+Resources\Prototypes\Catalog\Fills\Items\toolboxes.yml:260: - id: ClothingHandsGlovesJanitor # Janitor
+Resources\Prototypes\Catalog\Fills\Items\toolboxes.yml:261: - id: ClothingUniformJumpsuitReporter # Reporter
+Resources\Prototypes\Catalog\Fills\Items\toolboxes.yml:262: - id: ClothingOuterWinterMime # Mime
+Resources\Prototypes\Catalog\Fills\Lockers\biohazard.yml:54: suffix: Filled, Janitor
+Resources\Prototypes\Catalog\Fills\Lockers\dressers.yml:4: suffix: Filled, Captain
+Resources\Prototypes\Catalog\Fills\Lockers\dressers.yml:120: suffix: Filled, Warden
+Resources\Prototypes\Catalog\Fills\Lockers\suit_storage.yml:303: suffix: Pirate Captain
+Resources\Prototypes\Catalog\UplinkCatalog\job.yml:151: - !type:BuyerJobCondition # We can't use BuyerDepartmentCondition here since Chef can also get this
+Resources\Prototypes\Entities\Clothing\Back\duffel.yml:256: name: CBURN duffel bag
+Resources\Prototypes\Entities\Clothing\Back\duffel.yml:267: - Backpack # ignore "WhitelistChameleon" tag. Maybe make a unique CBURN duffel sprite?
+Resources\Prototypes\Entities\Clothing\Hands\gloves.yml:548: description: "24karat gold infused with plasteel and branded with the Nanotrasen logo. A true symbol of the Quartermaster's might."
+Resources\Prototypes\Entities\Clothing\Head\hardsuit-helmets.yml:626: name: CBURN exosuit helmet
+Resources\Prototypes\Entities\Clothing\Head\hats.yml:1177: description: A grand, stylish cap worn by the Captain. Shows the station who's in charge.
+Resources\Prototypes\Entities\Clothing\Head\hats.yml:1202: description: An extravagant, stylish cap worn by CentComm officials. Shows the Captain who's in charge.
+Resources\Prototypes\Entities\Clothing\Head\soft.yml:91: description: A baseball cap colored to match the Quartermaster's uniform.
+Resources\Prototypes\Entities\Clothing\OuterClothing\bio.yml:59: description: A suit that protects against biological contamination, in Scientist colors.
+Resources\Prototypes\Entities\Clothing\OuterClothing\hardsuits.yml:496: description: A refurbished mining hardsuit, fashioned after the Quartermaster's colors. Graphene lining provides less protection, but is much easier to move.
+Resources\Prototypes\Entities\Clothing\OuterClothing\hardsuits.yml:1007: name: CBURN exosuit
+Resources\Prototypes\Entities\Clothing\Uniforms\Jumpskirts\command.yml:5: description: It's a blue jumpskirt with some gold markings denoting the rank of "Captain".
+Resources\Prototypes\Entities\Clothing\Uniforms\Jumpsuits\command.yml:5: description: It's a blue jumpsuit with some gold markings denoting the rank of "Captain".
+Resources\Prototypes\Entities\Markers\Spawners\Mobs\pets.yml:5: suffix: Chef Pet
+Resources\Prototypes\Entities\Markers\Spawners\Mobs\pets.yml:151: suffix: Captain Pet
+Resources\Prototypes\Entities\Markers\Spawners\Mobs\pets.yml:165: suffix: Warden Pet
+Resources\Prototypes\Entities\Markers\Spawners\Mobs\pets.yml:210: suffix: Bartender Pet
+Resources\Prototypes\Entities\Markers\Spawners\Mobs\pets.yml:283: suffix: Librarian Pet
+Resources\Prototypes\Entities\Mobs\Cyborgs\borg_chassis.yml:381: moduleWhitelist: # Note - the Derelict Assault Borg does not have a traversal module. This is intentional as Assault Borgs have space traversal with their c20 and free space movement, and they can navigate to the station using the pinpointer.
+Resources\Prototypes\Entities\Mobs\NPCs\pets.yml:592: description: Chef's finest colleague.
+Resources\Prototypes\Entities\Mobs\Player\humanoid.yml:522: name: CBURN Agent
+Resources\Prototypes\Entities\Mobs\Player\ShuttleRoles\roles.yml:9: name: visiting Captain ghost role
+Resources\Prototypes\Entities\Mobs\Player\ShuttleRoles\roles.yml:465: name: disaster victim Captain ghost role
+Resources\Prototypes\Entities\Objects\Consumable\Drinks\drinks_bottles_glass.yml:356: name: Captain Pete's Cuban spiced rum
+Resources\Prototypes\Entities\Objects\Consumable\Food\produce.yml:405: description: Mime's favorite.
+Resources\Prototypes\Entities\Objects\Consumable\Smokeables\Cigarettes\cigarette.yml:289: name: Clown Adjacency Bonus
+Resources\Prototypes\Entities\Objects\Devices\pda.yml:1208: name: ERT Chaplain PDA
+Resources\Prototypes\Entities\Objects\Devices\pda.yml:1228: name: ERT Janitor PDA
+Resources\Prototypes\Entities\Objects\Devices\pda.yml:1258: name: CBURN PDA
+Resources\Prototypes\Entities\Objects\Devices\station_beacon.yml:162: suffix: Captain's Quarters
+Resources\Prototypes\Entities\Objects\Devices\station_beacon.yml:203: suffix: Warden's Office
+Resources\Prototypes\Entities\Objects\Devices\station_beacon.yml:235: suffix: Detective's Room
+Resources\Prototypes\Entities\Objects\Devices\station_beacon.yml:633: suffix: Janitor's Closet
+Resources\Prototypes\Entities\Objects\Devices\Electronics\door_access.yml:5: suffix: Captain, Locked
+Resources\Prototypes\Entities\Objects\Devices\Electronics\door_access.yml:13: suffix: HeadOfPersonnel, Locked
+Resources\Prototypes\Entities\Objects\Devices\Electronics\door_access.yml:86: suffix: Janitor, Locked
+Resources\Prototypes\Entities\Objects\Devices\Electronics\door_access.yml:94: suffix: Lawyer, Locked
+Resources\Prototypes\Entities\Objects\Devices\Electronics\door_access.yml:119: suffix: Quartermaster, Locked
+Resources\Prototypes\Entities\Objects\Devices\Electronics\door_access.yml:144: suffix: ChiefEngineer, Locked
+Resources\Prototypes\Entities\Objects\Devices\Electronics\door_access.yml:177: suffix: ResearchDirector, Locked
+Resources\Prototypes\Entities\Objects\Devices\Electronics\door_access.yml:202: suffix: HeadOfSecurity, Locked
+Resources\Prototypes\Entities\Objects\Devices\Electronics\door_access.yml:218: suffix: Detective, Locked
+Resources\Prototypes\Entities\Objects\Devices\Electronics\door_access.yml:234: suffix: Security/Lawyer, Locked
+Resources\Prototypes\Entities\Objects\Devices\Electronics\door_access.yml:251: suffix: ChiefMedicalOfficer, Locked
+Resources\Prototypes\Entities\Objects\Fun\weapons.yml:12: clumsyProof: true # Clown proficiency
+Resources\Prototypes\Entities\Objects\Fun\Figurines\figurines.yml:109: description: A figurine depicting a Musician, his music was electrifying.
+Resources\Prototypes\Entities\Objects\Fun\Figurines\figurines.yml:153: description: A figurine depicting a Warden, ready to jail someone at any moment.
+Resources\Prototypes\Entities\Objects\Fun\Figurines\figurines.yml:164: description: A figurine depicting a Detective wearing their iconic trench coat.
+Resources\Prototypes\Entities\Objects\Fun\Figurines\figurines.yml:186: description: A figurine depicting a Lawyer sporting a freshly tailored suit.
+Resources\Prototypes\Entities\Objects\Fun\Figurines\figurines.yml:274: description: A figurine depicting a Scientist donning a labcoat.
+Resources\Prototypes\Entities\Objects\Fun\Figurines\figurines.yml:296: description: A figurine depicting a Chemist probably planning to make meth.
+Resources\Prototypes\Entities\Objects\Fun\Figurines\figurines.yml:307: description: A figurine depicting a Paramedic wearing their void suit.
+Resources\Prototypes\Entities\Objects\Fun\Figurines\figurines.yml:340: description: A figurine depicting a Chaplain hopefully praying for good things.
+Resources\Prototypes\Entities\Objects\Fun\Figurines\figurines.yml:362: description: A figurine depicting a Bartender looking stylish with their rockin shades and tophat.
+Resources\Prototypes\Entities\Objects\Fun\Figurines\figurines.yml:373: description: A figurine depicting a Botanist that surely won't let kudzu get out of control.
+Resources\Prototypes\Entities\Objects\Fun\Figurines\figurines.yml:384: description: A figurine depicting a Janitor with their galoshes.
+Resources\Prototypes\Entities\Objects\Misc\books_author.yml:89: description: The book looks new, with a glossy cover featuring Chuckles the clown and Snuggles the sloth floating in space with a backdrop of stars and planets. Chuckles is dressed in his banana costume and Snuggles is sleeping on a hammock made of space ropes. The title "The Sloth and the Clown - Space Station Shenanigans" is written in bold and colorful letters.
+Resources\Prototypes\Entities\Objects\Misc\books_author.yml:133: description: The book looks new and vibrant, with an image of Chuckles and Snuggles standing in front of the changing maze on the cover. The title "The Sloth and the Clown - Maze Maze Danger" is written in bold, colorful letters that pop against a background of space and stars.
+Resources\Prototypes\Entities\Objects\Misc\identification_cards.yml:1284: name: CBURN ID card
+Resources\Prototypes\Entities\Objects\Specific\Janitorial\janitor.yml:76: description: Motorized mop that has a bigger reservoir and quickly replaces reagents inside with water. Automatic Clown Countermeasure not included.
+Resources\Prototypes\Entities\Objects\Specific\Janitorial\janitor.yml:180: path: /Audio/Items/Janitor/floor_sign_beep.ogg
+Resources\Prototypes\Entities\Objects\Specific\Security\evidence-marker.yml:9: sprite: Objects/Specific/Detective/evidence_marker.rsi
+Resources\Prototypes\Entities\Objects\Specific\Security\evidence-marker.yml:11: sprite: Objects/Specific/Detective/evidence_marker.rsi
+Resources\Prototypes\Entities\Objects\Specific\Service\vending_machine_restock.yml:155: name: Plasteel Chef's restock box
+Resources\Prototypes\Entities\Objects\Specific\Service\vending_machine_restock.yml:156: description: It's never raw in this kitchen! Drop into the restock slot on the Plasteel Chef to begin.
+Resources\Prototypes\Entities\Objects\Weapons\Melee\knife.yml:58: description: A general purpose Chef's Knife made by Asters Merchant Guild. Guaranteed to stay sharp for years to come..
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:18: suffix: Lawyer, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:54: suffix: Janitor, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:329: suffix: Captain, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:338: suffix: ChiefMedicalOfficer, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:347: suffix: ChiefEngineer, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:356: suffix: HeadOfSecurity, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:365: suffix: ResearchDirector, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:374: suffix: HeadOfPersonnel, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:383: suffix: Quartermaster, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:401: suffix: Detective, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:419: suffix: Security/Lawyer, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:469: suffix: Lawyer, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:588: suffix: Janitor, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:743: suffix: Captain, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:752: suffix: ChiefMedicalOfficer, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:761: suffix: ChiefEngineer, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:770: suffix: HeadOfSecurity, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:779: suffix: ResearchDirector, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:788: suffix: HeadOfPersonnel, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:797: suffix: Quartermaster, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:815: suffix: Detective, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:833: suffix: Security/Lawyer, Locked
+Resources\Prototypes\Entities\Structures\Doors\Airlocks\access.yml:1292: suffix: Captain, Locked
+Resources\Prototypes\Entities\Structures\Doors\Windoors\windoor.yml:124: suffix: Detective, Locked
+Resources\Prototypes\Entities\Structures\Doors\Windoors\windoor.yml:155: suffix: HeadOfPersonnel, Locked
+Resources\Prototypes\Entities\Structures\Doors\Windoors\windoor.yml:173: suffix: Janitor, Locked
+Resources\Prototypes\Entities\Structures\Doors\Windoors\windoor.yml:220: suffix: ResearchDirector, Locked
+Resources\Prototypes\Entities\Structures\Doors\Windoors\windoor.yml:249: suffix: Security/Lawyer, Locked
+Resources\Prototypes\Entities\Structures\Doors\Windoors\windoor.yml:365: suffix: Janitor, Locked, Plasma
+Resources\Prototypes\Entities\Structures\Machines\fax_machine.yml:145: name: "Captain's Office"
+Resources\Prototypes\Entities\Structures\Machines\holopad.yml:937: suffix: Clown/Mime
+Resources\Prototypes\Entities\Structures\Machines\vending_machines.yml:759: name: Plasteel Chef's Dinnerware Vendor
+Resources\Prototypes\Entities\Structures\Machines\vending_machines.yml:1334: description: Vends things that the Captain and Head of Personnel are probably not going to appreciate you fiddling with instead of your job...
+Resources\Prototypes\Entities\Structures\Wallmounts\Signs\paintings.yml:183: name: Sad Clown
+Resources\Prototypes\Entities\Structures\Wallmounts\Signs\posters.yml:87: name: "Clown"
+Resources\Prototypes\Entities\Structures\Wallmounts\Signs\posters.yml:213: name: "Borg Fancy"
+Resources\Prototypes\Entities\Structures\Wallmounts\Signs\posters.yml:222: name: "Borg Fancy v2"
+Resources\Prototypes\Entities\Structures\Wallmounts\Signs\posters.yml:223: description: "Borg Fancy, Now only taking the most fancy."
+Resources\Prototypes\Entities\Structures\Wallmounts\Signs\posters.yml:980: name: "Mime Postmodern"
+Resources\Prototypes\Entities\Structures\Wallmounts\Signs\signs.yml:704: description: A sign indicating where the Reporter works.
+Resources\Prototypes\Entities\Structures\Wallmounts\Signs\signs.yml:740: description: A sign labelling an area where the Psychologist works.
+Resources\Prototypes\GameRules\events.yml:52: id: DerelictBorgEventTable #For Derelict Borg spawns
+Resources\Prototypes\Guidebook\medical.yml:12: text: "/ServerInfo/Guidebook/Medical/MedicalDoctor.xml"
+Resources\Prototypes\Guidebook\medical.yml:27: text: "/ServerInfo/Guidebook/Medical/Chemist.xml"
+Resources\Prototypes\Guidebook\service.yml:13: text: "/ServerInfo/Guidebook/Service/Bartender.xml"
+Resources\Prototypes\Guidebook\service.yml:24: text: "/ServerInfo/Guidebook/Service/Chef.xml"
+Resources\Prototypes\Recipes\Lathes\clothing.yml:408: id: ClothingUniformJumpskirtColorLightBrown #Librarian
+Resources\Prototypes\Recipes\Lathes\clothing.yml:409: result: ClothingUniformJumpskirtColorLightBrown #Librarian
+Resources\Prototypes\Roles\MindRoles\mind_roles.yml:117: name: Borg Brain Role
+Resources\Prototypes\_RMC14\Access\Groups\mp_access_groups.yml:48: name: Military Warden
+Resources\Prototypes\_RMC14\Catalog\Fills\Clothing\satchels.yml:103: suffix: Bartender Synth, Filled
+Resources\Prototypes\_RMC14\Catalog\Fills\Lockers\biohazard.yml:43: suffix: Filled, Janitor, RMC
+Resources\Prototypes\_RMC14\Catalog\Fills\Lockers\biohazard.yml:48: - id: RMCSuitBioGeneral # TODO Janitor Biosuit
+Resources\Prototypes\_RMC14\Entities\operation_names.yml:244: - "Warden"
+Resources\Prototypes\_RMC14\Entities\Areas\areas_almayer.yml:465: name: Brig Warden Office
+Resources\Prototypes\_RMC14\Entities\Areas\areas_almayer.yml:1058: name: Captain's Mess
+Resources\Prototypes\_RMC14\Entities\Areas\areas_fiorina.yml:324: name: Fiorina - Warden's Office
+Resources\Prototypes\_RMC14\Entities\Areas\areas_hybrisa.yml:275: name: TMCC Interstellar Freight Hub - Passenger Departures - Lounge North
+Resources\Prototypes\_RMC14\Entities\Areas\areas_hybrisa.yml:313: name: TMCC Interstellar Freight Hub - Passenger Departures - Lounge South
+Resources\Prototypes\_RMC14\Entities\Areas\areas_hybrisa.yml:332: name: TMCC Interstellar Freight Hub - Passenger Departures - Hallway
+Resources\Prototypes\_RMC14\Entities\Areas\areas_hybrisa.yml:351: name: TMCC Interstellar Freight Hub - Passenger Departures - South Office
+Resources\Prototypes\_RMC14\Entities\Areas\areas_hybrisa.yml:370: name: TMCC Interstellar Freight Hub - Passenger Departures - Maintenance
+Resources\Prototypes\_RMC14\Entities\Areas\areas_hybrisa.yml:1606: name: Nova Medica Hospital Complex - Paramedic's Garage
+Resources\Prototypes\_RMC14\Entities\Areas\areas_trijent.yml:1292: name: Security Warden's Office
+Resources\Prototypes\_RMC14\Entities\Areas\areas_trijent.yml:1324: name: Security Detective's Office
+Resources\Prototypes\_RMC14\Entities\Areas\savannah.yml:125: name: Warden Office
+Resources\Prototypes\_RMC14\Entities\Clothing\Accessory\helmet_garbs.yml:490: description: A Chaplain's patch.
+Resources\Prototypes\_RMC14\Entities\Clothing\Head\Helmets\biohoods.yml:40: suffix: Scientist, RMC
+Resources\Prototypes\_RMC14\Entities\Clothing\OuterClothing\biosuits.yml:44: suffix: Scientist, RMC
+Resources\Prototypes\_RMC14\Entities\Clothing\OuterClothing\coats.yml:976: name: EMT - Paramedic utility fatigues
+Resources\Prototypes\_RMC14\Entities\Clothing\OuterClothing\coats.yml:977: description: A set of EMT - Paramedic utility fatigues, this one is red.
+Resources\Prototypes\_RMC14\Entities\Clothing\OuterClothing\coats.yml:987: description: A set of EMT - Paramedic utility fatigues, this one is green.
+Resources\Prototypes\_RMC14\Entities\Clothing\Uniforms\other.yml:425: name: EMT - Paramedic uniform
+Resources\Prototypes\_RMC14\Entities\Clothing\Uniforms\other.yml:426: description: A set of EMT - Paramedic fatigues, this one is red.
+Resources\Prototypes\_RMC14\Entities\Clothing\Uniforms\other.yml:436: description: A set of EMT - Paramedic fatigues, this one is green.
+Resources\Prototypes\_RMC14\Entities\Clothing\Uniforms\police.yml:38: description: Standard-issue Military Warden uniform. It has shards of light Kevlar to help protect against stabbing weapons and bullets.
+Resources\Prototypes\_RMC14\Entities\Clothing\Uniforms\police.yml:60: description: The insignia on this uniform tells you that this uniform belongs to the Warden.
+Resources\Prototypes\_RMC14\Entities\Clothing\Uniforms\police.yml:63: sprite: _RMC14/Objects/Clothing/Uniforms/MP/Warden/blue.rsi
+Resources\Prototypes\_RMC14\Entities\Clothing\Uniforms\police.yml:72: sprite: _RMC14/Objects/Clothing/Uniforms/MP/Warden/red.rsi
+Resources\Prototypes\_RMC14\Entities\Clothing\Uniforms\police.yml:81: sprite: _RMC14/Objects/Clothing/Uniforms/MP/Warden/corporate.rsi
+Resources\Prototypes\_RMC14\Entities\Clothing\Uniforms\police.yml:90: sprite: _RMC14/Objects/Clothing/Uniforms/MP/Warden/navy.rsi
+Resources\Prototypes\_RMC14\Entities\Clothing\Uniforms\police.yml:99: sprite: _RMC14/Objects/Clothing/Uniforms/MP/Warden/tan.rsi
+Resources\Prototypes\_RMC14\Entities\Markers\Inserts\kutjevo.yml:33: name: Trapped Clown
+Resources\Prototypes\_RMC14\Entities\Markers\Spawners\aegis_corpse_spawner.yml:4: name: AEGIS corpse spawn - Scientist
+Resources\Prototypes\_RMC14\Entities\Markers\Spawners\Corpses\civilians.yml:12: name: Corpse Spawner - Chef
+Resources\Prototypes\_RMC14\Entities\Markers\Spawners\Corpses\civilians.yml:36: name: Corpse Spawner - Scientist
+Resources\Prototypes\_RMC14\Entities\Markers\Spawners\Corpses\civilians.yml:44: name: Corpse Spawner - Aegis Scientist
+Resources\Prototypes\_RMC14\Entities\Objects\Consumables\Drinks\alcohol.yml:268: description: Named after the famed Captain 'Cuban' Pete, this rum is about as volatile as his final mission.
+Resources\Prototypes\_RMC14\Entities\Objects\Misc\prewritten_papers.yml:601: name: Captain's Log
+Resources\Prototypes\_RMC14\Entities\Objects\Misc\prewritten_papers.yml:614: [head=2]Captain's Log[/head]
+Resources\Prototypes\_RMC14\Entities\Objects\Misc\stamps.yml:73: name: Military Warden's rubber stamp
+Resources\Prototypes\_RMC14\Entities\Objects\Misc\Books\guidebook.yml:85: description: A book discussing investigation procedure and police work. Written by Lawyer Ruben Knight, Weyland-Yutani Corporation.
+Resources\Prototypes\_RMC14\Entities\Objects\Misc\Books\misc_books.yml:100: description: This is a classic entry into the "Prendergast" series of detective novels, popular in the TWE and read across the galaxy. This one has the Detective investigating the murder of an important colonial administrator on an isolated moorland in the outer rim, with a full complement of suspicious characters. Written by Jiya Patel.
+Resources\Prototypes\_RMC14\Entities\Objects\Misc\Books\misc_books.yml:110: description: Another entry into the "Prendergast" series of detective novels, popular in the TWE and read across the galaxy. In this one, the Detective must find out who stole the shuttle of an important UPP diplomat before an important summit between the interstellar superpowers. Written by Jiya Patel.
+Resources\Prototypes\_RMC14\Entities\Objects\Tools\kitchen.yml:5: description: Used to knock out the Bartender.
+Resources\Prototypes\_RMC14\Entities\Objects\Weapons\Melee\kitchen.yml:67: description: A general purpose Chef's Knife made by SpaceCook Incorporated. Guaranteed to stay sharp for years to come.
+Resources\Prototypes\_RMC14\Entities\Structures\Machines\Vending\dress.yml:240: - name: Military Warden
+Resources\Prototypes\_RMC14\Entities\Structures\Machines\Vending\Crew\combat_correspondent.yml:7: description: An automated rack hooked up to a colossal storage of Reporter standard-issue equipment.
+Resources\Prototypes\_RMC14\Entities\Structures\Machines\Vending\Crew\combat_correspondent.yml:21: name: Essential Reporter's Set
+Resources\Prototypes\_RMC14\Entities\Structures\Machines\Vending\Crew\command.yml:249: - name: Captain's Primary
+Resources\Prototypes\_RMC14\Entities\Structures\Machines\Vending\Crew\police.yml:101: name: ColMarTech Military Warden Equipment Rack
+Resources\Prototypes\_RMC14\Roles\Jobs\Departments\military_police_department.yml:4: name: department-CMMilitaryPolice
+Resources\Prototypes\_RMC14\Roles\Jobs\Departments\survivor_department.yml:5: name: department-CMSurvivor
+Resources\Prototypes\_RMC14\Roles\Jobs\MilitaryPolice\military_warden.yml:33: name: Military Warden
+Resources\Prototypes\_RMC14\Roles\Jobs\MilitaryPolice\military_warden.yml:34: description: Military Warden
+Resources\Prototypes\_RMC14\Roles\Jobs\Survivor\Base_Survs\civilian_survivor.yml:140: - [ RMCJumpsuitCivilianJanitor, RMCShoesGaloshes, RMCHipsterGlasses, RMCHandsPurple, ClothingHeadHatPurplesoft, RMCHazardVest ] # Janitor
+Resources\Prototypes\_RMC14\Roles\Jobs\Survivor\Base_Survs\civilian_survivor.yml:141: - [ RMCJumpsuitLiaisonGreenWorkwear, RMCShoesLaceupBrown, RMCHydroApron ] # Botanist (TODO: Add Hatchet)
+Resources\Prototypes\_RMC14\Roles\Jobs\Survivor\Base_Survs\civilian_survivor.yml:142: - [ CMJumpsuitLiaisonBlack, RMCShoesLaceup, RMCJacketCorporateBlue, ClothingHeadHatBowlerHat ] # Bartender
+Resources\Prototypes\_RMC14\Roles\SkillPresets\civilian.yml:16: name: Survivor Chaplain
+Content.CMU\Resources\Prototypes\CMU14\Catalog\Jukebox\old_cassettes.yml:525: name: Iggy Pop - The Passenger
+Content.CMU\Resources\Prototypes\CMU14\Catalog\Jukebox\old_cassettes.yml:527: path: /Audio/CMU14/Private/Music/Cassette/TWE/Passenger.ogg
+Content.CMU\Resources\Prototypes\CMU14\Economy\Vendors\civilianvendors.yml:353: name: Civilian Paramedic Vendor
+Content.CMU\Resources\Prototypes\CMU14\Entities\Objects\IdCards\Colony.yml:620: name: Warden ID card
+Content.CMU\Resources\Prototypes\CMU14\Entities\Objects\IdCards\fakeID.yml:87: jobTitle: Emergency Response Paramedic
+Content.CMU\Resources\Prototypes\CMU14\Entities\Objects\Items\Cassettes\aucasettes.yml:201: - /Audio/CMU14/Private/Music/Cassette/TWE/Passenger.ogg
+Content.CMU\Resources\Prototypes\CMU14\Entities\Objects\Items\Objectives\events.yml:34: name: AEGIS corpse spawn - Scientist
+Content.CMU\Resources\Prototypes\CMU14\Entities\Structures\Atmos\atmos_piping.yml:603: description: The Bartender, mirrored. Same recipes, bottles on the other side.
+Content.CMU\Resources\Prototypes\CMU14\Entities\Structures\CharonsCrucible\structures.yml:92: name: "Passenger Seat"
+Content.CMU\Resources\Prototypes\CMU14\Entities\Structures\CharonsCrucible\structures.yml:102: name: "Passenger Seat"
+Content.CMU\Resources\Prototypes\CMU14\Entities\Structures\CharonsCrucible\structures.yml:112: name: "Passenger Seat"
+Content.CMU\Resources\Prototypes\CMU14\Entities\Structures\CharonsCrucible\structures.yml:122: name: "Passenger Seat"
+Content.CMU\Resources\Prototypes\CMU14\Entities\Structures\CharonsCrucible\structures.yml:132: name: "Passenger Seat"
+Content.CMU\Resources\Prototypes\CMU14\Entities\Structures\Machines\cash_vendors.yml:381: name: Chef's Knife
+Content.CMU\Resources\Prototypes\CMU14\Entities\Structures\Machines\cash_vendors.yml:433: name: Chef's Apron
+Content.CMU\Resources\Prototypes\CMU14\Maps\Planets\BarkersLament\areas_lament.yml:862: name: Weyland-Yutani Facility - Scientist Dorms
+Content.CMU\Resources\Prototypes\CMU14\Maps\Planets\ChancesClaim\chances_claim.yml:102: AU14JobCivilianColonySecurityLeader : [1, 1]
+Content.CMU\Resources\Prototypes\CMU14\Maps\Planets\ChancesClaim\chances_claim.yml:103: AU14JobCivilianHeadPhysician : [1, 1]
+Content.CMU\Resources\Prototypes\CMU14\Maps\Planets\HopesRetreat\areas_retreat.yml:442: name: Octanis Complex Starport - Passenger Terminal
+Content.CMU\Resources\Prototypes\CMU14\Maps\Planets\Legacy\stable_garrison.yml:105: AU14JobCivilianHeadPhysician : [1, 1]
+Content.CMU\Resources\Prototypes\CMU14\Maps\Planets\PortNereid\port_nereid.yml:104: AU14JobCivilianHeadPhysician : [1, 1]
+Content.CMU\Resources\Prototypes\CMU14\Maps\Planets\ShepherdsPride\shepherds_pride.yml:112: AU14JobCivilianHeadPhysician : [1, 1]
+Content.CMU\Resources\Prototypes\CMU14\Maps\Planets\ShepherdsPride\shepherds_pride.yml:113: AU14JobMobBoss : [1, 1]
+Content.CMU\Resources\Prototypes\CMU14\Maps\Planets\StableGarrison\stable_garrison_redux.yml:111: AU14JobCivilianHeadPhysician : [1, 1]
+Content.CMU\Resources\Prototypes\CMU14\Maps\Ships\HunterShip\huntership_visuals.yml:25962: description: "A general purpose Chef's Knife made by SpaceCook Incorporated. Guaranteed to stay sharp for years to come."
+Content.CMU\Resources\Prototypes\CMU14\Maps\Ships\HunterShip\huntership_visuals.yml:26008: description: "A general purpose Chef's Knife made by SpaceCook Incorporated. Guaranteed to stay sharp for years to come."
+Content.CMU\Resources\Prototypes\CMU14\Maps\Ships\HunterShip\huntership_visuals.yml:34226: description: "Used to knock out the Bartender."
+Content.CMU\Resources\Prototypes\CMU14\Roles\Colony\Administration\AU14JobCivilianEthicsAndWellnessAdvisor.yml:14: name: Spawn Point Civilian Psychologist
+Content.CMU\Resources\Prototypes\CMU14\Roles\Colony\General\CMUJobColonyChaplain.yml:16: name: Spawn Point Colony Chaplain
+Content.CMU\Resources\Prototypes\CMU14\Roles\Colony\LawEnforcement\AU14JobCivilianEmergencyResponseOfficer.yml:9: name: Spawn Point Civilian Paramedic
+Content.CMU\Resources\Prototypes\CMU14\Roles\Colony\LawEnforcement\AU14JobCivilianKellandWarden.yml:14: name: Spawn Point Kelland Warden
+Content.CMU\Resources\Prototypes\CMU14\Roles\Colony\Orbital\AU14JobCivilianOrbitalLawyer.yml:36: name: Spawn Point Orbital Lawyer
+Content.CMU\Resources\Prototypes\CMU14\Roles\Shared\Ranks\Civilian\Orbital.yml:46: name: Flight Captain
+Content.CMU\Resources\Prototypes\CMU14\Roles\Shared\Ranks\Military\LACN.yml:4: name: Captain General of the Navy
+Content.CMU\Resources\Prototypes\CMU14\Roles\Shared\Ranks\Military\LACN.yml:40: name: Frigate Captain
+Content.CMU\Resources\Prototypes\CMU14\Roles\Shared\Ranks\Military\LACN.yml:46: name: Corvette Captain
+Content.CMU\Resources\Prototypes\CMU14\Roles\Shared\Ranks\Military\RMC.yml:127: name: Captain General Royal Marines
+Content.CMU\Resources\Prototypes\CMU14\Roles\WeYu\Scientist.yml:17: name: Spawn Point Civilian Scientist
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\atnr.yml:376: - role: AU14JobCLFRadioOperator
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\atnr.yml:380: - role: AU14JobCLFCellLeader
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\black_candle.yml:14: - role: AU14JobCLFCellLeader
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\black_candle.yml:470: - role: AU14JobCLFCellLeader
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\children_of_neroid.yml:13: - role: AU14JobCLFCellLeader
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\children_of_neroid.yml:252: - role: AU14JobCLFCellLeader
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\children_of_neroid.yml:255: - role: AU14JobCLFGuerilla
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\neroid_freelancer_guild.yml:12: - role: AU14JobCLFCellLeader
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\neroid_freelancer_guild.yml:270: - role: AU14JobCLFCellLeader
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\neroid_freelancer_guild.yml:274: - role: AU14JobCLFGuerilla
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\neroid_region_mob.yml:14: - role: AU14JobCLFSurgeon
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\neroid_region_mob.yml:16: - role: AU14JobCLFPhysician
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\neroid_region_mob.yml:18: - role: AU14JobCLFCellLeader
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\neroid_region_mob.yml:383: - role: AU14JobCLFCellLeader
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\new_neroid_coalition.yml:13: - role: AU14JobCLFCellLeader
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\true_clf.yml:13: - role: AU14JobCLFCellLeader
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\true_clf.yml:15: - role: AU14JobCLFPhysician
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\true_clf.yml:17: - role: AU14JobCLFSurgeon
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\true_clf.yml:440: - role: AU14JobCLFCellLeader
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\true_clf.yml:445: - role: AU14JobCLFGuerilla
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\true_clf.yml:448: - role: AU14JobCLFRadioOperator
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\GameModes\Insurgency\upp_clf.yml:476: - role: AU14JobCLFCellLeader
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:69: AU14JobGOVFOREngineeringTech: CMUGearLACNGOVFOREngineeringTech
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:70: AU14JobOPFOREngineeringTech: CMUGearLACNOPFOREngineeringTech
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:71: AU14JobGOVFORAuxTech: CMUGearLACNGOVFORAuxTech
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:72: AU14JobOPFORAuxTech: CMUGearLACNOPFORAuxTech
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:73: AU14JobGOVFOROfficerEngi: CMUGearLACNGOVFOROfficerEngi
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:74: AU14JobOPFOROfficerEngi: CMUGearLACNOPFOROfficerEngi
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:75: AU14JobGOVFOROfficerLogistics: CMUGearLACNGOVFOROfficerLogistics
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:76: AU14JobOPFOROfficerLogistics: CMUGearLACNOPFOROfficerLogistics
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:77: AU14JobGOVFORNurse: CMUGearLACNGOVFORNurse
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:78: AU14JobOPFORNurse: CMUGearLACNOPFORNurse
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:79: AU14JobGOVFORMilitaryDoctor: CMUGearLACNGOVFORMilitaryDoctor
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:80: AU14JobOPFORMilitaryDoctor: CMUGearLACNOPFORMilitaryDoctor
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:81: AU14JobGOVFORDSPilot: CMUGearLACNGOVFORDSPilot
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:82: AU14JobGOVFORDCC: CMUGearLACNGOVFORDCC
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:83: AU14JobGOVFORGunshipPilot: CMUGearLACNGOVFORGunshipPilot
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:84: AU14JobGOVFOROfficerMedical: CMUGearLACNGOVFOROfficerMedical
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:85: AU14JobGOVFORPlatCo: CMUGearLACNGOVFORPlatCo
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:86: AU14JobGOVFORAdjutant: CMUGearLACNGOVFORAdjutant
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:87: AU14JobGOVFORadvisor: CMUGearLACNGOVFORadvisor
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:88: AU14JobGOVFOROfficerIntel: CMUGearLACNGOVFOROfficerIntel
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:89: AU14JobGOVFOROfficerMP: CMUGearLACNGOVFOROfficerMP
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:90: AU14JobOPFORDSPilot: CMUGearLACNOPFORDSPilot
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:91: AU14JobOPFORDCC: CMUGearLACNOPFORDCC
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:92: AU14JobOPFORGunshipPilot: CMUGearLACNOPFORGunshipPilot
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:93: AU14JobOPFOROfficerMedical: CMUGearLACNOPFOROfficerMedical
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:94: AU14JobOPFORPlatCo: CMUGearLACNOPFORPlatCo
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:95: AU14JobOPFORAdjutant: CMUGearLACNOPFORAdjutant
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:96: AU14JobOPFORadvisor: CMUGearLACNOPFORadvisor
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:97: AU14JobOPFOROfficerIntel: CMUGearLACNOPFOROfficerIntel
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:98: AU14JobOPFOROfficerMP: CMUGearLACNOPFOROfficerMP
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:187: AU14JobGOVFORRadioTelephoneOperator: CMUGearUPPGOVFORRadioTelephoneOperator
+Content.CMU\Resources\Prototypes\CMU14\RoundSetup\Platoons\platoons.yml:188: AU14JobOPFORRadioTelephoneOperator: CMUGearUPPOPFORRadioTelephoneOperator
+Content.CMU\Resources\Prototypes\CMU14\ThirdParties\Civilian\OneOffs\NewsCrew\package.yml:163: name: News Reporter
+Content.CMU\Resources\Prototypes\CMU14\ThirdParties\Civilian\OneOffs\NewsCrew\package.yml:171: name: News Reporter
+Content.CMU\Resources\Prototypes\CMU14\ThirdParties\Corporate\ProdigySecurityCorp\Lawyer\Roles\lawyer.yml:17: name: Prodigy Lawyer (3rd party)
+Content.CMU\Resources\Prototypes\CMU14\ThirdParties\Corporate\ProdigySecurityCorp\Lawyer\Roles\lawyer.yml:26: name: Prodigy Lawyer
+Content.CMU\Resources\Prototypes\CMU14\ThirdParties\Corporate\ProdigySecurityCorp\Lawyer\Roles\lawyer.yml:35: name: Spawn Point Civilian Prodigy Lawyer
+Content.CMU\Resources\Prototypes\CMU14\ThirdParties\Corporate\WeYu\Executives\Roles\Lawyer.yml:4: name: WY Corporate Lawyer
+Content.CMU\Resources\Prototypes\CMU14\ThirdParties\Corporate\WeYu\HazardTransport\Roles\HTScientist.yml:4: name: WY Hazard Transport Scientist (3rd party)
+Content.CMU\Resources\Prototypes\CMU14\ThirdParties\Corporate\WeYu\IPIE\Roles\IPIELiaison.yml:4: name: WY IPIE Lawyer (3rd party)
+Content.CMU\Resources\Prototypes\CMU14\ThirdParties\Corporate\WeYu\IPIE\Roles\IPIELiaison.yml:13: name: IPIE Lawyer
+Content.CMU\Resources\Prototypes\CMU14\ThirdParties\Corporate\WeYu\IPIE\Roles\IPIELiaison.yml:23: name: WY IPIE Lawyer (3rd party, synth)
+Content.CMU\Resources\Prototypes\CMU14\ThirdParties\Corporate\WeYu\IPIE\Roles\IPIELiaison.yml:38: name: IPIE Lawyer (!!!synth role, role knowledge required!!)
+Content.CMU\Resources\Prototypes\CMU14\ThirdParties\Corporate\WeYu\Survivors\Roles\SurvScientist.yml:4: name: WY Scientist (Survivor)

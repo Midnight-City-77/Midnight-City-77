@@ -30,7 +30,6 @@
       450: Critical
       550: Dead
   - type: Xeno
-    role: CMXenoBull
     actionIds:
     - ActionXenoRest
     - ActionXenoRegurgitate
@@ -48,8 +47,7 @@
     restHealMultiplier: 1.35
   - type: XenoLight
   - type: XenoDevolve
-    devolvesTo:
-    - CMXenoRunner
+    devolvesTo: []
   - type: XenoDevour
   - type: XenoPlasma
     plasma: 340

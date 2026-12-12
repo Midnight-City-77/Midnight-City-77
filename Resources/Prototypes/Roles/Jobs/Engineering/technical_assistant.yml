@@ -1,25 +1,3 @@
-﻿- type: job
-  id: TechnicalAssistant
-  setPreference: false
-  hidden: true
-  name: job-name-technical-assistant
-  description: job-description-technical-assistant
-  playTimeTracker: JobTechnicalAssistant
-  requirements:
-    - !type:OverallPlaytimeRequirement
-      time: 1h
-    - !type:DepartmentTimeRequirement
-      department: Engineering
-      time: 10h
-      inverted: true # stop playing intern if you're good at engineering!
-  startingGear: TechnicalAssistantGear
-  icon: "JobIconTechnicalAssistant"
-  supervisors: job-supervisors-engineering
-  access:
-  - Maintenance
-  - Engineering
-  - External
-
 - type: startingGear
   id: TechnicalAssistantGear
   equipment:
@@ -34,7 +12,6 @@
 
 - type: chameleonOutfit
   id: TechnicalAssistantChameleonOutfit
-  job: TechnicalAssistant
   equipment:
     head: ClothingHeadHatHardhatOrange
     eyes: ClothingEyesGlassesMeson

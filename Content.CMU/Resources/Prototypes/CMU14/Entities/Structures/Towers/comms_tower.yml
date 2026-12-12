@@ -68,7 +68,6 @@
     - radioOpforMILP
     - CMUYautja
 #   - CMUYautjaOverseer
-    - CMUYautjaBadBlood
     - radioVAI
     - CCASOF
     - ICSCSOF
@@ -133,7 +132,6 @@
     - PART
     - CMUYautja
 #   - CMUYautjaOverseer
-    - CMUYautjaBadBlood
 
 # ├──[ COLONY COMMS ]────────────────────────────────────────────────┤
 - type: entity

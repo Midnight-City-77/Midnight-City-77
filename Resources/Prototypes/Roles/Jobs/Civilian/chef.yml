@@ -1,25 +1,3 @@
-- type: job
-  id: Chef
-  setPreference: false
-  hidden: true
-  name: job-name-chef
-  description: job-description-chef
-  playTimeTracker: JobChef
-  requirements:
-    - !type:DepartmentTimeRequirement
-      department: Civilian
-      time: 0.5h
-  startingGear: ChefGear
-  icon: "JobIconChef"
-  supervisors: job-supervisors-hop
-  access:
-  - Service
-  - Maintenance
-  - Kitchen
-  extendedAccess:
-  - Hydroponics
-  - Bar
-
 - type: startingGear
   id: ChefGear
   equipment:
@@ -33,7 +11,6 @@
 
 - type: chameleonOutfit
   id: ChefChameleonOutfit
-  job: Chef
   equipment:
     head: ClothingHeadHatChef
     eyes: ClothingEyesGlassesCheapSunglasses

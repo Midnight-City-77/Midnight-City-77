@@ -250,7 +250,6 @@
   - type: Sprite
     sprite: CMU14/Structures/Vendors/assortedequipment.rsi
   - type: CMAutomatedVendor
-    jobs: [ AU14JobOPFORPlatOp, AU14JobGOVFORPlatOp, AU14JobPlatOpBase ]
     sections:
     # - name: Senior Officer
     #   choices: { CMUJOLoadoutVendorKit: 1 }
@@ -372,15 +371,7 @@
   - type: Sprite
     sprite: CMU14/Structures/Vendors/assortedequipment.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORMilitaryDoctor
-    - AU14JobGOVFOROfficerMedical
-    - AU14JobGOVFORAuxSupportSynth
-    - AU14JobGOVFORNurse
-    - AU14JobOPFORMilitaryDoctor
-    - AU14JobOPFOROfficerMedical
-    - AU14JobOPFORAuxSupportSynth
-    - AU14JobOPFORNurse
+    jobs: []
     sections:
     - name: cmu-vendor-section-pressurized-canisters
       entries:
@@ -472,9 +463,7 @@
   id: AU14VendorWeaponsSpecialistGearBase
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORWeaponsSpecialist
-    - AU14JobOPFORWeaponsSpecialist
+    jobs: []
     pointsType: Specialist
     sections:
     - name: Weapons Specialist Sets

@@ -2770,10 +2770,7 @@
     kind: Youngblood
   - type: CMAutomatedVendor
     uiStyle: Yautja
-    jobs:
-    - CMUYautjaYoungblood
-    - CMUYautjaHunter
-    - CMUYautjaAncient
+    jobs: []
     sections:
     - name: Essential Hunting Supplies
       entries:

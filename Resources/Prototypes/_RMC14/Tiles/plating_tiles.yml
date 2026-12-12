@@ -2,7 +2,7 @@
   abstract: true
   id: CMFloorStripedBase
   name: tiles-cm-striped
-  deconstructTools: [ ]
+  deconstructTools: []
   footstepSounds:
     collection: FootstepFloor
   heatCapacity: 10000

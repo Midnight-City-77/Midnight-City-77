@@ -100878,13 +100878,6 @@ entities:
       pos: 42.5,45.5
     - type: Sprite
       offset: 0.125,0.46875
-- proto: RuMCHammer
-  entities:
-  - uid: 127591
-    components:
-    - type: Transform
-      parent: 1
-      pos: 168.5,149.5
 - proto: CMSeatPassenger
   entities:
   - uid: 131002

@@ -13,8 +13,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/equipment.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMStaffOfficer
+    jobs: []
     sections:
     - name: Standard Equipment
       takeAll: CMStandard
@@ -116,8 +115,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/guns.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMStaffOfficer
+    jobs: []
     sections:
     - name: Combat Equipment
       takeAll: CMCombatEquipment
@@ -245,8 +243,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/guns.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMExecutiveOfficer
+    jobs: []
     pointsType: Specialist
     sections:
     - name: Captain's Primary
@@ -369,8 +366,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMCommandingOfficer
+    jobs: []
     sections:
     - name: Utility
       entries:
@@ -442,8 +438,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/equipment.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMCommandingOfficer
+    jobs: []
     sections:
     - name: Standard Equipment
       takeAll: CMStandard
@@ -560,8 +555,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/guns.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMCommandingOfficer
+    jobs: []
     sections:
     - name: Commander's Primary
       takeOne: CMProtagGun
@@ -740,36 +734,27 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/equipment.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMExecutiveOfficer
-    - CMChiefMP
-    - CMChiefEngineer
-    - CMQuartermaster
-    - CMCMO
-    - CMAuxiliarySupportOfficer
+    jobs: []
     sections:
     # ////////////////////////////////////
     # Executive Officer
     # ////////////////////////////////////
     - name: Standard Equipment
-      jobs:
-      - CMExecutiveOfficer
+      jobs: []
       takeAll: CMStandard
       entries:
       - id: CMHeadsetSeniorCommand
       - id: CMSatchel
       - id: CMMRE
     - name: Uniform # TODO: Port this.
-      jobs:
-      - CMExecutiveOfficer
+      jobs: []
       choices: { CMUniform: 1 }
       entries:
       - id: CMJumpsuitBO
       - id: CMJumpsuitOperations
       - id: RMCVendorBundleXOFormal
     - name: Personal Weapon
-      jobs:
-      - CMExecutiveOfficer
+      jobs: []
       choices: { CMWeapon: 1 }
       entries:
       - id: RMCMK80BeltFilled
@@ -782,8 +767,7 @@
       - id: RMCM44BeltFilled
         name: M44 revolver
     - name: Belt
-      jobs:
-      - CMExecutiveOfficer
+      jobs: []
       choices: { CMBelt: 1 }
       entries:
       - id: RMCBeltUtilityGeneral
@@ -802,8 +786,7 @@
       - id: CMBeltUtilityCombat
         recommended: true
     - name: Combat Equipment
-      jobs:
-      - CMExecutiveOfficer
+      jobs: []
       takeAll: CMEquipment
       entries:
       - id: RMCArmorVestSeniorOfficer
@@ -813,8 +796,7 @@
       - id: CMHandsBlackMarine
       - id: RMCM82FHolsterFilled
     - name: Eyewear
-      jobs:
-      - CMExecutiveOfficer
+      jobs: []
       choices: { CMEyewear: 1 }
       entries:
       - id: RMCGlassesMedicalHUDGlasses
@@ -824,8 +806,7 @@
         recommended: true
       - id: RMCGlassesAviators
     - name: Patches
-      jobs:
-      - CMExecutiveOfficer
+      jobs: []
       takeAll: RMCPatch
       entries:
       - id: RMCPatchFallingFalcons
@@ -839,8 +820,7 @@
       - id: RMCPatchUnitedNations
         name: United Nations shoulder patch
     - name: Pouches
-      jobs:
-      - CMExecutiveOfficer
+      jobs: []
       choices: { CMPouches: 2 }
       entries:
       - id: RMCPouchFirstAidInjectors
@@ -864,8 +844,7 @@
       - id: RMCPouchFlareFilled
       - id: RMCPouchFuelTank
     - name: Accessories
-      jobs:
-      - CMExecutiveOfficer
+      jobs: []
       choices: { CMAccessories: 1 }
       entries:
       - id: CMWebbingBrown
@@ -880,8 +859,7 @@
       - id: CMWebbingHolster
       - id: RMCWebbingHolsterBlack
     - name: Hats
-      jobs:
-      - CMExecutiveOfficer
+      jobs: []
       choices: { CMHat: 1 }
       entries:
       - id: RMCHeadBeret # TODO: Port Officer Beret
@@ -892,14 +870,12 @@
     # Chief MP
     # ////////////////////////////////////
     - name: Police Set (Mandatory)
-      jobs:
-      - CMChiefMP
+      jobs: []
       takeAll: CMStandard
       entries:
       - id: RMCVendorBundleMilitaryPoliceApparelCMP
     - name: Standard Equipment
-      jobs:
-      - CMChiefMP
+      jobs: []
       takeAll: CMStandard
       entries:
       - id: CMHandsBlackMarine
@@ -907,28 +883,24 @@
       - id: CMHeadsetCMP
       - id: CMBootsBlackFilled
     - name: Helmet
-      jobs:
-      - CMChiefMP
+      jobs: []
       choices: { CMHelmet: 1 }
       entries:
       - id: CMArmorHelmetM10ChiefMP
     - name: Armor
-      jobs:
-      - CMChiefMP
+      jobs: []
       choices: { CMArmor: 1 }
       entries:
       - id: CMArmorM3WO
       - id: RMCArmorVestMP
     - name: Hat
-      jobs:
-      - CMChiefMP
+      jobs: []
       choices: { CMHat: 1 }
       entries:
       - id: CMHeadBeretCMP
       - id: CMCMPFlatBeret
     - name: Handgun Case
-      jobs:
-      - CMChiefMP
+      jobs: []
       choices: { CMWeapon: 1 }
       entries:
       - id: RMCGunCaseRevolverRSh9
@@ -936,22 +908,19 @@
       - id: RMCGunCasePistolM44
       - id: RMCGunCasePistolM1984
     - name: Backpack
-      jobs:
-      - CMChiefMP
+      jobs: []
       choices: { CMBackpack: 1 }
       entries:
       - id: CMSatchelSecurity
     - name: Belt
-      jobs:
-      - CMChiefMP
+      jobs: []
       choices: { CMBelt: 1 }
       entries:
       - id: RMCBeltHolsterPistol
       - id: RMCBeltHolsterRevolver
       - id: RMCBeltUtilityGeneral
     - name: Patches
-      jobs:
-      - CMChiefMP
+      jobs: []
       takeAll: RMCPatch
       entries:
       - id: RMCPatchFallingFalcons
@@ -965,8 +934,7 @@
       - id: RMCPatchUnitedNations
         name: United Nations shoulder patch
     - name: Pouches
-      jobs:
-      - CMChiefMP
+      jobs: []
       choices: { CMPouches: 2 }
       entries:
       - id: RMCPouchGeneralMedium
@@ -981,16 +949,14 @@
       - id: RMCPouchPistol
       - id: RMCPouchGeneralLarge
     - name: Mask
-      jobs:
-      - CMChiefMP
+      jobs: []
       choices: { CMMask: 1 }
       entries:
       - id: CMMaskGas
       - id: CMMaskCoif
       - id: RMCMaskRebreather
     - name: Accessories
-      jobs:
-      - CMChiefMP
+      jobs: []
       choices: { CMAccessories: 1 }
       entries:
       - id: CMWebbingBrown
@@ -1005,8 +971,7 @@
       - id: CMWebbing
       - id: RMCWebbingBlackSmall
     - name: Books
-      jobs:
-      - CMChiefMP
+      jobs: []
       entries:
       - id: AU14GuidebookLawMarine
         amount: 10
@@ -1017,12 +982,10 @@
     # ////////////////////////////////////
     # CE Shipside Gear
     - name: Shipside Gear
-      entries: [ ]
-      jobs:
-      - CMChiefEngineer
+      entries: []
+      jobs: []
     - name: Standard Equipment
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       takeAll: CMStandard
       entries:
       - id: CMHeadsetCE
@@ -1031,23 +994,20 @@
       - id: RMCNailgunTactical
       # TODO KN5500/2 PDA
     - name: Uniform
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       choices: { CMUniform: 1 }
       entries:
       - id: CMJumpsuitChiefEngineer
         recommended: true
       - id: CMJumpsuitBO
     - name: Gloves
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       choices: { CMHands: 1 }
       entries:
       - id: CMHandsInsulated
       - id: CMHandsBlackInsulated
     - name: Helmet
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       choices: { CMHelmet: 1 }
       entries:
       - id: CMHeadBeretEngineer
@@ -1055,8 +1015,7 @@
       - id: RMCHeadCapFlippable
       - id: RMCHelmetWelding
     - name: Suit
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       choices: { CMSuit: 1 }
       entries:
       - id: RMCHazardVestBlack
@@ -1066,8 +1025,7 @@
       - id: RMCCoatService
       - id: RMCCoatAllWeather # RMC Addition
     - name: Backpack
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       choices: { CMBackpack: 1 }
       entries:
       - id: CMSatchel
@@ -1076,8 +1034,7 @@
       - id: RMCSatchelWelderChestrig
       - id: CMBackpackWelder
     - name: Belt
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       choices: { CMBelt: 1 }
       entries:
       - id: RMCBeltConstruction
@@ -1085,8 +1042,7 @@
       - id: CMBeltUtilityFilled
         name: M276 pattern toolbelt rig (Full)
     - name: Patches
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       takeAll: RMCPatch
       entries:
       - id: RMCPatchFallingFalcons
@@ -1100,8 +1056,7 @@
       - id: RMCPatchUnitedNations
         name: United Nations shoulder patch
     - name: Pouches
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       choices: { CMPouches: 2 }
       entries:
       - id: RMCPouchFirstAidInjectors
@@ -1125,8 +1080,7 @@
       - id: RMCPouchEngineerKit
       - id: RMCPouchSling
     - name: Personal Sidearms
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       choices: { CMWeapon: 1 }
       entries:
       - id: RMCM1984BeltFilled
@@ -1139,8 +1093,7 @@
         name: M44 revolver
         recommended: true
     - name: Accessories
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       choices: { CMAccessories: 1 }
       entries:
       - id: CMWebbingBlack
@@ -1157,12 +1110,10 @@
         name: small tool webbing (Full)
     # CE Deployment Gear
     - name: Deployment Gear
-      entries: [ ]
-      jobs:
-      - CMChiefEngineer
+      entries: []
+      jobs: []
     - name: Combat Equipment
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       takeAll: CMStandard
       entries:
       - id: RMCArmorVestOfficer
@@ -1170,23 +1121,20 @@
       - id: CMBootsBlackFilled
       - id: RMCLaserDesignator
     - name: Combat Helmet
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       choices: { CMCombatHelmet: 1 }
       entries:
       - id: RMCArmorHelmetM10SO
       - id: CMArmorHelmetM10Tech
     - name: Mask
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       choices: { CMMask: 1 }
       entries:
       - id: CMMaskGas
       - id: CMMaskCoif
       - id: RMCMaskRebreather
     - name: Primary Firearms
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       choices: { CMWeaponPrimary: 1 }
       entries:
       - id: RMCM42A2ShotgunCase
@@ -1196,8 +1144,7 @@
       - id: RMCCaseFlamer
         name: M240 incinerator unit #cmu14
     - name: Spare Equipment
-      jobs:
-      - CMChiefEngineer
+      jobs: []
       entries:
       - id: CMHeadsetEngineer
         points: 15
@@ -1207,29 +1154,25 @@
     # Logistics Officer
     # ////////////////////////////////////
     - name: Standard Equipment
-      jobs:
-      - CMQuartermaster
+      jobs: []
       takeAll: CMStandard
       entries:
       - id: CMSatchel
       - id: RMCQuartermasterJacket
     - name: Gloves
-      jobs:
-      - CMQuartermaster
+      jobs: []
       choices: { CMHands: 1 }
       entries:
       - id: CMHandsBlackInsulated
     - name: Headgear
-      jobs:
-      - CMQuartermaster
+      jobs: []
       choices: { CMHelmet: 1 }
       entries:
       - id: RMCHeadBeretQuartermaster
         recommended: true
       - id: CMHeadCapCargo
     - name: Personal Sidearm
-      jobs:
-      - CMQuartermaster
+      jobs: []
       choices: { CMWeapon: 1 }
       entries:
       - id: RMCM1984BeltFilled
@@ -1242,16 +1185,14 @@
         name: M44 revolver
         recommended: true
     - name: Combat Equipment
-      jobs:
-      - CMQuartermaster
+      jobs: []
       takeAll: CMStandard
       entries:
       - id: RMCArmorVestOfficer
       - id: RMCArmorM3SO
       - id: RMCArmorHelmetM10SO
     - name: Patches
-      jobs:
-      - CMQuartermaster
+      jobs: []
       takeAll: RMCPatch
       entries:
       - id: RMCPatchFallingFalcons
@@ -1265,8 +1206,7 @@
       - id: RMCPatchUnitedNations
         name: United Nations shoulder patch
     - name: Pouches
-      jobs:
-      - CMQuartermaster
+      jobs: []
       choices: { CMPouches: 2 }
       entries:
       - id: RMCPouchFirstAidInjectors
@@ -1281,8 +1221,7 @@
         name: tools pouch (empty)
       - id: RMCPouchConstruction
     - name: Accessories
-      jobs:
-      - CMQuartermaster
+      jobs: []
       choices: { CMAccessories: 1 }
       entries:
       - id: CMWebbingBlack
@@ -1292,8 +1231,7 @@
       - id: RMCWebbingLegPouchBlack
       - id: CMWebbing
     - name: Spare Equipment
-      jobs:
-      - CMQuartermaster
+      jobs: []
       entries:
       - id: CMStampApproved
         amount: 10
@@ -1301,21 +1239,18 @@
     # Chief Medical Officer
     # ////////////////////////////////////
     - name: Medical Set (Mandatory)
-      jobs:
-      - CMCMO
+      jobs: []
       takeAll: CMMedicalSet
       entries:
       - id: RMCVendorBundleCrewMedicalEssentialsDoctor
     - name: Standard Equipment
-      jobs:
-      - CMCMO
+      jobs: []
       takeAll: CMStandard
       entries:
       - id: CMHandsLatex
       - id: CMHeadsetCMO
     - name: Eyewear
-      jobs:
-      - CMCMO
+      jobs: []
       choices: { CMEyewear: 1 }
       entries:
       - id: RMCGlassesMedicalHUDGlasses
@@ -1323,8 +1258,7 @@
       # - id: RMCGlasesReagentScannerHUD TODO
       # - id: RMCGlasesReagentScannerHUDPrescription TODO
     - name: Uniform
-      jobs:
-      - CMCMO
+      jobs: []
       choices: { CMUniform: 1 }
       entries:
       - id: CMJumpsuitCMO
@@ -1336,8 +1270,7 @@
       - id: RMCScrubsOlive
       - id: RMCScrubsGrey
     - name: Suit
-      jobs:
-      - CMCMO
+      jobs: []
       choices: { CMSuit: 1 }
       entries:
       - id: RMCLabcoatCMO
@@ -1346,8 +1279,7 @@
         recommended: true
       - id: RMCMedicalApron
     - name: Headwear
-      jobs:
-      - CMCMO
+      jobs: []
       choices: { CMHelmet: 1 }
       entries:
       - id: CMHeadCapCMO
@@ -1356,8 +1288,7 @@
       - id: CMHeadCapSurgPurple
       - id: CMHeadCapSurgGreen
     - name: Bag
-      jobs:
-      - CMCMO
+      jobs: []
       choices: { CMBag: 1 }
       entries:
       - id: CMSatchelMarine
@@ -1367,8 +1298,7 @@
       - id: CMBackpackMedical
         recommended: true
     - name: Belt
-      jobs:
-      - CMCMO
+      jobs: []
       choices: { CMBelt: 1 }
       entries:
       - id: CMBeltMedicBagFilled
@@ -1376,8 +1306,7 @@
       - id: CMBeltMedicalFilled
         name: M276 medical storage rig (Full)
     - name: Personal Sidearm
-      jobs:
-      - CMCMO
+      jobs: []
       choices: { CMWeapon: 1 }
       entries:
       - id: RMCM1984BeltFilled
@@ -1388,8 +1317,7 @@
         name: M44 revolver
         recommended: true
     - name: Combat Equipment (Combat Use Only)
-      jobs:
-      - CMCMO
+      jobs: []
       takeAll: CMStandard
       entries:
       - id: RMCArmorVestOfficer
@@ -1397,8 +1325,7 @@
       - id: RMCArmorHelmetM10SO
       - id: CMBootsBlackFilled
     - name: Patches
-      jobs:
-      - CMCMO
+      jobs: []
       takeAll: RMCPatch
       entries:
       - id: RMCPatchFallingFalcons
@@ -1412,8 +1339,7 @@
       - id: RMCPatchUnitedNations
         name: United Nations shoulder patch
     - name: Pouches
-      jobs:
-      - CMCMO
+      jobs: []
       choices: { CMPouches: 2 }
       entries:
       - id: RMCPouchAutoinjector
@@ -1447,8 +1373,7 @@
       - id: RMCPouchGeneralLarge
       - id: RMCPouchSling
     - name: Accessories
-      jobs:
-      - CMCMO
+      jobs: []
       choices: { CMAccessories: 1 }
       entries:
       - id: CMWebbingBrown
@@ -1460,8 +1385,7 @@
       - id: RMCWebbingDropPouch
       - id: RMCWebbingDropPouchBlack
     - name: Spare Equipment
-      jobs:
-      - CMCMO
+      jobs: []
       entries:
       - id: CMHeadsetMedical
         amount: 15
@@ -1471,8 +1395,7 @@
     # Auxiliary Support Officer
     # ////////////////////////////////////
     - name: Uniform
-      jobs:
-      - CMAuxiliarySupportOfficer
+      jobs: []
       choices: { CMUniform: 1 }
       entries:
       - id: CMJumpsuitBO
@@ -1482,8 +1405,7 @@
       - id: RMCJumpsuitASOBlackAlt
       - id: RMCJumpsuitASOOperations
     - name: Outer Wear
-      jobs:
-      - CMAuxiliarySupportOfficer
+      jobs: []
       choices: { CMSuit: 1 }
       entries:
       - id: CMCoatASO
@@ -1492,28 +1414,24 @@
       - id: RMCCoatASOBlackAlt
       - id: RMCCoatASOWhiteAlt
     - name: Headset
-      jobs:
-      - CMAuxiliarySupportOfficer
+      jobs: []
       takeAll: CMStandard
       entries:
       - id: CMHeadsetSeniorCommand
     - name: Gloves
-      jobs:
-      - CMAuxiliarySupportOfficer
+      jobs: []
       choices: { CMHands: 1 }
       entries:
       - id: CMHandsInsulated
       - id: CMHandsBlackInsulated
     - name: Bag
-      jobs:
-      - CMAuxiliarySupportOfficer
+      jobs: []
       choices: { CMBag: 1 }
       entries:
       - id: CMSatchelMarineTech
       - id: CMSatchel
     - name: Personal Sidearm
-      jobs:
-      - CMAuxiliarySupportOfficer
+      jobs: []
       choices: { CMWeapon: 1 }
       entries:
       - id: RMCM1984BeltFilled
@@ -1526,8 +1444,7 @@
         name: M44 revolver
         recommended: true
     - name: Hat
-      jobs:
-      - CMAuxiliarySupportOfficer
+      jobs: []
       choices: { CMHelmet: 1 }
       entries:
       - id: RMCHeadCapASO
@@ -1539,8 +1456,7 @@
       - id: CMHeadCapPeakedService
       - id: CMHeadBeretTan
     - name: Combat Equipment
-      jobs:
-      - CMAuxiliarySupportOfficer
+      jobs: []
       takeAll: CMStandard
       entries:
       - id: RMCArmorVestOfficer
@@ -1548,8 +1464,7 @@
       - id: RMCArmorHelmetM10SO
       - id: CMBootsBlackFilled
     - name: Patches
-      jobs:
-      - CMAuxiliarySupportOfficer
+      jobs: []
       takeAll: RMCPatch
       entries:
       - id: RMCPatchFallingFalcons
@@ -1563,8 +1478,7 @@
       - id: RMCPatchUnitedNations
         name: United Nations shoulder patch
     - name: Pouches
-      jobs:
-      - CMAuxiliarySupportOfficer
+      jobs: []
       choices: { CMPouches: 2 }
       entries:
       - id: RMCPouchDocument
@@ -1581,8 +1495,7 @@
       - id: RMCPouchConstruction
       - id: RMCPouchSling
     - name: Accessories
-      jobs:
-      - CMAuxiliarySupportOfficer
+      jobs: []
       choices: { CMAccessories: 1 }
       entries:
       - id: CMWebbingBrown

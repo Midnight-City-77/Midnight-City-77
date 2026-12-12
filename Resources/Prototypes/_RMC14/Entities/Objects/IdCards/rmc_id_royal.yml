@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   id: FactionRoyalMarines
   categories: [ HideSpawnMenu ]
   components:
@@ -26,7 +26,6 @@
   name: Commando's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesCommando
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -34,7 +33,6 @@
   name: Breacher's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesBreacher
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -42,7 +40,6 @@
   name: SGO's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesSGO
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -50,7 +47,6 @@
   name: Marksman's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesMarksman
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -58,7 +54,6 @@
   name: Medic's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesMedic
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -66,7 +61,6 @@
   name: Team Leader's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesTeamlead
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -74,7 +68,6 @@
   name: Rifleman's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesRiflemanPVE
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -82,7 +75,6 @@
   name: Bombardment Specialist's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesBombSpecPVE
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -90,7 +82,6 @@
   name: Medical Assistant's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesMedicPVE
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -98,7 +89,6 @@
   name: Troop Sergeant's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesTroopSargePVE
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -106,7 +96,6 @@
   name: Section Leader's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesSectionLeaderPVE
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -114,7 +103,6 @@
   name: Team Leader's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesSectionLeaderPVE
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -122,7 +110,6 @@
   name: GPMG Gunner's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesSmartgunnerPVE
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -130,7 +117,6 @@
   name: Scout Sniper's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesScoutSniperPVE
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -138,7 +124,6 @@
   name: Assault Engineer's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesAssaultEngineerPVE
 
 - type: entity
   parent: RMCIDRoyalMarines
@@ -146,4 +131,3 @@
   name: Troop Commander's dogtags
   components:
   - type: PresetIdCard
-    job: CMRoyalMarinesTroopCommanderPVE

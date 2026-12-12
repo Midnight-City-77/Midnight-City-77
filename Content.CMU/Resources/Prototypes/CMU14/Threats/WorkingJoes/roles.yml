@@ -1,34 +1,6 @@
 # The hijacked Working Joe's job. It reads as a colony Working Joe (name, access, radio, icon) but is not a
 # synthetic-whitelisted job: anyone may play it, with no whitelist, playtime or job gate. It is only reached
 # through the shipment's seats and ghost roles. Its tracker records every hijacked-Joe minute.
-- type: job
-  parent: RMCJobRibbonBase
-  id: CMUJobHijackedJoe
-  hidden: true
-  name: au14-job-name-workingjoe
-  description: au14-job-description-workingjoe
-  playTimeTracker: CMUJobHijackedJoe
-  setPreference: false
-  canBeAntag: false
-  whitelisted: false
-  isSynthetic: false
-  joinNotifyCrew: false
-  requireAdminNotify: false
-  roundSide: Civilian
-  roundForce: WORKING_JOE
-  roundProfiles:
-  - AU14RoundJobProfileColonyWorkingJoe
-  icon: "AU14JobIconColonyWorkingJoe"
-  supervisors: au14-job-supervisors-workingjoe-colony
-  usePlayerProfile: false
-  jobPreviewEntity: AU14MobWorkingJoeDummy
-  hasIcon: false
-  accessGroups:
-  - auadmin
-  - Colonist
-  - AUPrisonStaff
-  - auwy
-
 - type: playTimeTracker
   id: CMUJobHijackedJoe
   isHumanoid: true

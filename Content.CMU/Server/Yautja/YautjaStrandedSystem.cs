@@ -38,8 +38,8 @@ namespace Content.Server.CMU14.Yautja;
 // care whether there's a hunt
 public sealed partial class YautjaStrandedSystem : EntitySystem
 {
-    public static readonly ProtoId<JobPrototype> StrandedJob = "CMUYautjaStranded";
-    public static readonly ProtoId<JobPrototype> HunterJob = "CMUYautjaHunter";
+    public static readonly string StrandedJob = "CMUYautjaStranded";
+    public static readonly string HunterJob = "CMUYautjaHunter";
 
     private const string HutFloor = "CMUYautjaTileHunterFloorsFloor";
     private const string HutPadFloor = "CMUYautjaTileHunterFloorsHunterGlow";
@@ -119,7 +119,7 @@ public sealed partial class YautjaStrandedSystem : EntitySystem
         _slotRound == _gameTicker.RoundId &&
         _slotStation is { } station &&
         !TerminatingOrDeleted(station) &&
-        _stationJobs.TryGetJobSlot(station, StrandedJob.Id, out var slots) &&
+        _stationJobs.TryGetJobSlot(station, StrandedJob, out var slots) &&
         slots is null or > 0;
 
     private void OnRulePlayerSpawning(RulePlayerSpawningEvent ev)
@@ -140,7 +140,7 @@ public sealed partial class YautjaStrandedSystem : EntitySystem
             return false;
 
         _stationJobs.SetRoundStartJobSlot(station, StrandedJob, slots);
-        _stationJobs.TrySetJobSlot(station, StrandedJob.Id, slots, true);
+        _stationJobs.TrySetJobSlot(station, StrandedJob, slots, true);
         _slotRound = _gameTicker.RoundId;
         _slotStation = station;
         Log.Info($"Opened {slots} stranded Yautja slot(s) on {ToPrettyString(station)}");
@@ -198,7 +198,7 @@ public sealed partial class YautjaStrandedSystem : EntitySystem
 
     private void OnPlayerSpawnComplete(PlayerSpawnCompleteEvent ev)
     {
-        if (ev.JobId == StrandedJob.Id)
+        if (ev.JobId == StrandedJob)
         {
             _strandedPlayers.Add(ev.Player.UserId);
             _strandedMobs.Add(ev.Mob);
@@ -209,7 +209,7 @@ public sealed partial class YautjaStrandedSystem : EntitySystem
                 jobs.Remove(StrandedJob);
             _popup.PopupEntity(Loc.GetString("cmu-yautja-stranded-greeting"), ev.Mob, ev.Mob, PopupType.Large);
         }
-        else if (ev.JobId == HunterJob.Id)
+        else if (ev.JobId == HunterJob)
         {
             _hunterPlayers.Add(ev.Player.UserId);
         }

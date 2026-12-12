@@ -1,4 +1,4 @@
-﻿- type: department
+- type: department
   parent: CMDepartmentBase
   id: CMAuxiliarySupport
   name: department-CMAuxiliarySupport
@@ -6,5 +6,4 @@
   color: "#C38312"
   roles: []
   departmentRadio: MarineJTAC
-  headOfDepartment: CMAuxiliarySupportOfficer
   hidden: true

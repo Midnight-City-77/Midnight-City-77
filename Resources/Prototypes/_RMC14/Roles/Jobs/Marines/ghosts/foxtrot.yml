@@ -12,7 +12,7 @@
     settings: RMCFoxtrotCombatTech
 
 - type: randomHumanoidSettings
-  parent: [RMCCombatTech, RMCFoxtrotBase]
+  parent: [RMCFoxtrotBase]
   id: RMCFoxtrotCombatTech
 
 # fireteam leader
@@ -29,7 +29,7 @@
     settings: RMCFoxtrotFireteamLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCFireteamLeader, RMCFoxtrotBase]
+  parent: [RMCFoxtrotBase]
   id: RMCFoxtrotFireteamLeader
 
 # hospital corpsman
@@ -46,7 +46,7 @@
     settings: RMCFoxtrotHospitalCorpsman
 
 - type: randomHumanoidSettings
-  parent: [RMCHospitalCorpsman, RMCFoxtrotBase]
+  parent: [RMCFoxtrotBase]
   id: RMCFoxtrotHospitalCorpsman
 
 # rifleman
@@ -63,7 +63,7 @@
     settings: RMCFoxtrotRifleman
 
 - type: randomHumanoidSettings
-  parent: [RMCRifleman, RMCFoxtrotBase]
+  parent: [RMCFoxtrotBase]
   id: RMCFoxtrotRifleman
 
 # smart gun operator
@@ -80,7 +80,7 @@
     settings: RMCFoxtrotSmartGunOperator
 
 - type: randomHumanoidSettings
-  parent: [RMCSmartGunOperator, RMCFoxtrotBase]
+  parent: [RMCFoxtrotBase]
   id: RMCFoxtrotSmartGunOperator
 
 # squad leader
@@ -97,7 +97,7 @@
     settings: RMCFoxtrotSquadLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCSquadLeader, RMCFoxtrotBase]
+  parent: [RMCFoxtrotBase]
   id: RMCFoxtrotSquadLeader
 
 # weapons specialist
@@ -114,7 +114,7 @@
     settings: RMCFoxtrotWeaponsSpecialist
 
 - type: randomHumanoidSettings
-  parent: [RMCWeaponsSpecialist, RMCFoxtrotBase]
+  parent: [RMCFoxtrotBase]
   id: RMCFoxtrotWeaponsSpecialist
   components:
   - type: IgnoreSpecLimits

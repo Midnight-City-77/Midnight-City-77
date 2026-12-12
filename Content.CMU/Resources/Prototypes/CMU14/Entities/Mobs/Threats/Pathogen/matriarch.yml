@@ -55,7 +55,6 @@
     range: 3.0
     canInjectLiving: true
   - type: Xeno
-    role: CMU14JobPathogenMatriarch
     tier: 4
     hudOffset: -0.1, 0.25
     emoteSounds: Pathogen

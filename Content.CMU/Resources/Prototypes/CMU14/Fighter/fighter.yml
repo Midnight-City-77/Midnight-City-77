@@ -83,6 +83,7 @@
     drawFov: false
   - type: ContentEye
 
+# Kept after the MC77-only preset cleanup: Tools/fighter/start-fighter.ps1 boots this dev preset.
 - type: gamePreset
   id: CMUFighterDev
   alias: [ fighterdev ]
@@ -109,5 +110,4 @@
       - type: StationNameSetup
         mapNameTemplate: Trijent fighter flight trial
       - type: StationJobs
-        availableJobs:
-          Passenger: [ -1, -1 ]
+        availableJobs: {}

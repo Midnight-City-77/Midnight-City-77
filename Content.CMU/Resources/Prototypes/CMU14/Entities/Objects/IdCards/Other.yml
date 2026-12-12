@@ -4,7 +4,6 @@
   name: delivery pizza boy ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianDeliveryPizzaBoy
 
 - type: entity
   parent: CMIDCardSilver
@@ -12,7 +11,6 @@
   name: professor von bandolier ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianProfessorVonBandolier
 
 - type: entity
   parent: CMIDCardBase
@@ -20,7 +18,6 @@
   name: times shares saleperson ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianTimesSharesSalesman
 
 - type: entity
   parent: CMIDCardBase
@@ -28,7 +25,6 @@
   name: icrc medical staff cmo ID card
   components:
   - type: PresetIdCard
-    job: AU14JobRedCrossCMO
 
 - type: entity
   parent: CMIDCardBase
@@ -36,7 +32,6 @@
   name: icrc medical staff doctor ID card
   components:
   - type: PresetIdCard
-    job: AU14JobRedCrossDoctor
 
 - type: entity
   parent: CMIDCardBase
@@ -44,7 +39,6 @@
   name: icrc medical staff nurse ID card
   components:
   - type: PresetIdCard
-    job: AU14JobRedCrossNurse
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -52,7 +46,6 @@
   name: rights observer ID card
   components:
   - type: PresetIdCard
-    job: AU14JobInvestigationCMBRightsObserver
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -60,7 +53,6 @@
   name: interstellar commerce commission liaison ID card
   components:
   - type: PresetIdCard
-    job: AU14JobInvestigationICCLiaison
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -68,7 +60,6 @@
   name: commercial pilot ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianColonyPilot
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -76,7 +67,6 @@
   name: commercial pilot ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianOrbitalManager
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -84,7 +74,6 @@
   name: marine guard watch stander ID card
   components:
   - type: PresetIdCard
-    job: AU14MSGWatchStander
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -92,4 +81,3 @@
   name: marine guard commander ID card
   components:
   - type: PresetIdCard
-    job: AU14MSGCommander

@@ -1,38 +1,3 @@
-- type: job
-  parent: [ RMCJobRibbonBase, CMSurvivorCorporate ] # Halcyon CL shouldn't spawn with WY badges
-  id: CMJobSurvivorHalcyonDynamicsLiaison
-  setPreference: false
-  hidden: true
-  name: rmc-job-name-survivor-halcyon-dynamics-liaison
-  description: cm-job-description-survivor
-  playTimeTracker: CMJobSurvivorCorporate
-  startingGear: RMCGearSurvivorHalcyonDynamicsLiaison
-  accessGroups:
-  - ColonistCorporate
-  spawnMenuRoleName: Halcyon Dynamics Liaison (Sorokyne Survivor)
-  icon: "RMCJobIconHalcyonExec"
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      skills:
-        RMCSkillConstruction: 1
-        RMCSkillEndurance: 2
-        RMCSkillFireman: 1
-        RMCSkillFirearms: 2
-    - type: EquipEntityPreset
-      preset: RMCGearSurvivorPresetHalcyonDynamicsLiaison
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - Halcyon
-      - SPP
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-  useLoadoutOfJob: CMSurvivorCorporate # for inheritance
-
 - type: startingGear
   parent: RMCGearSurvivorBase
   id: RMCGearSurvivorHalcyonDynamicsLiaison
@@ -47,18 +12,6 @@
     back:
     - CMSheetMetal20
     - RMCMaskGasSPP
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorHalcyonDynamicsLiaison
-  name: halcyon dynamics liaison spawn point
-  components:
-  - type: SpawnPoint
-    job_id: CMSurvivor
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: entity
   parent: RMCSurvivorPresetCivilian

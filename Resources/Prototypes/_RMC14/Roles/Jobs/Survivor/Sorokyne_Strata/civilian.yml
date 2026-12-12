@@ -1,47 +1,8 @@
-- type: job
-  parent: CMSurvivor
-  id: CMJobSurvivorSoroCivilian
-  setPreference: false
-  hidden: true
-  name: rmc-job-name-survivor-soro-civilian
-  description: cm-job-description-survivor
-  playTimeTracker: CMJobSurvivor
-  startingGear: RMCGearSurvivorSoroCivilian
-  spawnMenuRoleName: Civilian (Sorokyne Survivor)
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      preset: RMCSkillPresetSurvivor
-    - type: EquipEntityPreset
-      preset: RMCGearSurvivorPresetSoroCivilian
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - SPP
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-  useLoadoutOfJob: CMSurvivor # for inheritance
-
 - type: startingGear
   parent: RMCGearSurvivorBaseNoBackpack
   id: RMCGearSurvivorSoroCivilian
   equipment:
     head: RMCHeadCapSPPCivilianPlantWorker
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorSoroCivilian
-  name: sorokyne civilian spawn point
-  components:
-  - type: SpawnPoint
-    job_id: CMSurvivor
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: entity
   parent: [RMCSurvivorPresetCivilianRareItem, RMCSurvivorPresetCivilian]

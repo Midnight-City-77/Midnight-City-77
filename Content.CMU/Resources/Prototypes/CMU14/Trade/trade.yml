@@ -32,7 +32,6 @@
 
 - type: jobStartingCrate
   id: RUMCJobStartingCrateForeman
-  job: AU14JobCivilianForeman
   crate: RUMCCrateTradeStart
 
 # ---------------------------------------------------------------- the kit of the administrator
@@ -56,7 +55,6 @@
 
 - type: jobStartingCrate
   id: RUMCJobStartingCrateAdministrator
-  job: AU14JobCivilianColonyAdministrator
   crate: RUMCCrateAdministrationStart
 
 # ---------------------------------------------------------------- the kit of the chief engineer
@@ -88,5 +86,4 @@
 
 - type: jobStartingCrate
   id: RUMCJobStartingCrateHeadOfEngineering
-  job: AU14JobCivilianHeadOfEngineering
   crate: RUMCCrateEngineeringStart

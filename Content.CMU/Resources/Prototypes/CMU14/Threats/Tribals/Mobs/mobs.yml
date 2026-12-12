@@ -14,7 +14,6 @@
     name: au14-job-name-tribal-leader
     description: au14-job-description-tribal-leader
     reregister: false
-    job: AU14JobTribalLeader
     raffle:
       settings: short
     rules: au14-job-description-tribal-leader
@@ -33,7 +32,6 @@
     name: au14-job-name-tribal-spear
     description: au14-job-description-tribal-spear
     reregister: false
-    job: AU14JobTribalSpear
     raffle:
       settings: short
     rules: au14-job-description-tribal-spear
@@ -52,7 +50,6 @@
     name: au14-job-name-tribal-bowman
     description: au14-job-description-tribal-bowman
     reregister: false
-    job: AU14JobTribalBowman
     raffle:
       settings: short
     rules: au14-job-description-tribal-bowman
@@ -71,7 +68,6 @@
     name: au14-job-name-tribal-shaman
     description: au14-job-description-tribal-shaman
     reregister: false
-    job: AU14JobTribalShaman
     raffle:
       settings: short
     rules: au14-job-description-tribal-shaman

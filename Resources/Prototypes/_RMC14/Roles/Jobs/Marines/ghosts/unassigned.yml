@@ -12,7 +12,7 @@
     settings: RMCUnassignedCombatTech
 
 - type: randomHumanoidSettings
-  parent: [RMCCombatTech, RMCUnassignedBase]
+  parent: [RMCUnassignedBase]
   id: RMCUnassignedCombatTech
 
 # fireteam leader
@@ -29,7 +29,7 @@
     settings: RMCUnassignedFireteamLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCFireteamLeader, RMCUnassignedBase]
+  parent: [RMCUnassignedBase]
   id: RMCUnassignedFireteamLeader
 
 # hospital corpsman
@@ -46,7 +46,7 @@
     settings: RMCUnassignedHospitalCorpsman
 
 - type: randomHumanoidSettings
-  parent: [RMCHospitalCorpsman, RMCUnassignedBase]
+  parent: [RMCUnassignedBase]
   id: RMCUnassignedHospitalCorpsman
 
 # rifleman
@@ -63,7 +63,7 @@
     settings: RMCUnassignedRifleman
 
 - type: randomHumanoidSettings
-  parent: [RMCRifleman, RMCUnassignedBase]
+  parent: [RMCUnassignedBase]
   id: RMCUnassignedRifleman
 
 # smart gun operator
@@ -80,7 +80,7 @@
     settings: RMCUnassignedSmartGunOperator
 
 - type: randomHumanoidSettings
-  parent: [RMCSmartGunOperator, RMCUnassignedBase]
+  parent: [RMCUnassignedBase]
   id: RMCUnassignedSmartGunOperator
 
 # squad leader
@@ -97,7 +97,7 @@
     settings: RMCUnassignedSquadLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCSquadLeader, RMCUnassignedBase]
+  parent: [RMCUnassignedBase]
   id: RMCUnassignedSquadLeader
 
 # weapons specialist
@@ -114,5 +114,5 @@
     settings: RMCUnassignedWeaponsSpecialist
 
 - type: randomHumanoidSettings
-  parent: [RMCWeaponsSpecialist, RMCUnassignedBase]
+  parent: [RMCUnassignedBase]
   id: RMCUnassignedWeaponsSpecialist

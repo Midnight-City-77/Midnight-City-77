@@ -12,8 +12,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMCorrespondent
+    jobs: []
     sections:
     - name: Standard Equipment
       takeAll: CMStandard

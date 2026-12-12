@@ -33,9 +33,7 @@
     - XenoThreat
     # - NeomorphsThreat
     # - BadBloodClanThreat
-    joboverrides:
-      AU14JobLEOLeaderBase: AU14JobCivilianCMBMarshal
-      AU14JobLEOBase: AU14JobCivilianCMBDeputy
+    joboverrides: {}
     jobScalingFof: DefaultGovforOpforScale
     jobScalingIns: DefaultInsurgencyScale
 

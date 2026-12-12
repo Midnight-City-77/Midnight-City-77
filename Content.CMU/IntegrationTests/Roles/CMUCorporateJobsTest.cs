@@ -15,12 +15,6 @@ public sealed class CMUCorporateJobsTest
 {
     private static readonly string[] OfficeJobs =
     {
-        "CMUJobCorporateExecutive",
-        "AU14JobCivilianCorporateAssistant",
-        "CMUJobCorporateLegalSpecialist",
-        "CMUJobCorporateLegalSupervisor",
-        "CMUJobCorporateDivisionManager",
-        "CMUJobCorporateChiefExecutive",
     };
 
     [TestCase("AU14JobCivilianCorporateLiaison")]

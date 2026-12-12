@@ -1,10 +1,9 @@
-﻿- type: entity
+- type: entity
   parent: CMIDCardSilver
   id: CMIDCardQuartermaster
   name: Logistics Officer ID card
   components:
   - type: PresetIdCard
-    job: CMQuartermaster
 
 - type: entity
   parent: CMIDCardBase
@@ -12,4 +11,3 @@
   name: req tech's ID card
   components:
   - type: PresetIdCard
-    job: CMCargoTech

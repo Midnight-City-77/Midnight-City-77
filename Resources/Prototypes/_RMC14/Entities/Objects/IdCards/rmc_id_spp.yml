@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   id: FactionSPP
   categories: [ HideSpawnMenu ]
   components:
@@ -32,7 +32,6 @@
   description: A standard-issue holo-badge for personnel within the UPP's People's Armed Police. It displays the officer's rank and affiliation.
   components:
   - type: PresetIdCard
-    job: CMSurvivor
   - type: ItemIFF
     factions:
     - FactionSurvivor

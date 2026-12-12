@@ -1,16 +1,3 @@
-﻿- type: job
-  parent: CMSurvivorScientist
-  id: RMCSurvivorKutjevoResearcher
-  setPreference: false
-  hidden: true
-  name: rmc-job-name-survivor-kutjevo-researcher
-  description: cm-job-description-survivor
-  startingGear: RMCGearSurvivorKutjevoResearcher
-  spawnMenuRoleName: Kutjevo Researcher (Kutjevo Survivor)
-  accessGroups:
-  - ColonistMedical
-  useLoadoutOfJob: CMSurvivorScientist # for inheritance
-
 - type: startingGear
   parent: RMCGearSurvivorScientist
   id: RMCGearSurvivorKutjevoResearcher
@@ -21,18 +8,6 @@
     outerClothing: RMCLabcoat
     shoes: RMCShoesLaceupBrown
     back: RMCSatchelChemistryFill
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorKutjevoResearcher
-  name: survivor kutjevo researcher spawn point
-  components:
-  - type: SpawnPoint
-    job_id: RMCSurvivorKutjevoResearcher
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: entity
   parent: RMCSurvivorPresetScientist

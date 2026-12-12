@@ -44,7 +44,7 @@ public sealed partial class MentorManager : IPostInjectInit
     [Dependency] private UserDbDataManager _userDb = default!;
 
     private const string RateLimitKey = "MentorHelp";
-    private static readonly ProtoId<JobPrototype> MentorJob = "AU14JobGOVFORadvisor";
+    private static readonly string MentorJob = "AU14JobGOVFORadvisor";
 
     // CMU14 Help Relay Begin: webhook state moved to HelpRelayManager (cmu.help_relay_webhook[_mhelp]).
     //private GameTicker _ticker = default!;

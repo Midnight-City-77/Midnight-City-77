@@ -1,44 +1,8 @@
-- type: job
-  parent: CMSurvivorMiner
-  id: RMCSurvivorHybrisaTMCCMiner
-  setPreference: false
-  hidden: true
-  name: rmc-job-name-survivor-tmcc-miner
-  description: cm-job-description-survivor
-  startingGear: RMCGearSurvivorHybrisaTMCCMiner
-  spawnMenuRoleName: TMCC Miner (Hybrisa Survivor)
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      preset: RMCSkillPresetSurvivorMiner
-    - type: EquipEntityPreset
-      preset: RMCGearSurvivorPresetHybrisaTMCCMiner
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-
 - type: startingGear
   parent: RMCGearSurvivorBaseNoBackpack
   id: RMCGearSurvivorHybrisaTMCCMiner
   inhand:
     - AU14ToolPickaxe
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorHybrisaTMCCMiner
-  name: tmcc miner spawn point
-  components:
-  - type: SpawnPoint
-    job_id: CMSurvivor
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: entity
   parent: RMCSurvivorPresetCivilian

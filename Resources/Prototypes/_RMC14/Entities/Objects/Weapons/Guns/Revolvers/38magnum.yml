@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   parent: RMCWeaponRevolverBase
   id: RMCWeaponRevolver38Magnum
   name: .38 special revolver
@@ -151,4 +151,3 @@
 
 - type: Tag
   id: RMCCartridgeRevolver38
-

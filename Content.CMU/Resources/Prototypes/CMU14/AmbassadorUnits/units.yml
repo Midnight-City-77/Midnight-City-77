@@ -82,7 +82,6 @@
   name: unit ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobUPPMercLeader
   - type: ItemIFF
     factions:
     - FactionUPPSOF
@@ -107,46 +106,9 @@
     name: rumc-unit-rumcjobuppmercleader-name
     description: rumc-unit-rumcjobuppmercleader-desc
     reregister: false
-    job: RUMCJobUPPMercLeader
     raffle:
       settings: short
     rules: rumc-unit-rumcjobuppmercleader-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobUPPMercLeader
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: UPP
-  roundRole: RUMCUPPMercLeader
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: spp_pvt
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillFirearms: 3
-      RMCSkillLeadership: 2
-      RMCSkillJtac: 1
-      RMCSkillSpecialistWeapons: 1
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-mercleader
-  name: rumc-unit-rumcjobuppmercleader-name
-  description: rumc-unit-rumcjobuppmercleader-desc
-  playTimeTracker: RUMCJobUPPMercLeader
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearUPPMercLeader
-  spawnMenuRoleName: Nameless mercenary UPP (ambassador unit)
-  greeting: rumc-unit-rumcjobuppmercleader-greeting
-  icon: RMCJobIconFreelancerLeader
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUPPMercLeader
@@ -166,7 +128,6 @@
   name: unit ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobUPPMerc
   - type: ItemIFF
     factions:
     - FactionUPPSOF
@@ -191,44 +152,9 @@
     name: rumc-unit-rumcjobuppmerc-name
     description: rumc-unit-rumcjobuppmerc-desc
     reregister: false
-    job: RUMCJobUPPMerc
     raffle:
       settings: short
     rules: rumc-unit-rumcjobuppmerc-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobUPPMerc
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: UPP
-  roundRole: RUMCUPPMerc
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: spp_pvt
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillFirearms: 3
-      RMCSkillCqc: 1
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-merc
-  name: rumc-unit-rumcjobuppmerc-name
-  description: rumc-unit-rumcjobuppmerc-desc
-  playTimeTracker: RUMCJobUPPMerc
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearUPPMerc
-  spawnMenuRoleName: Nameless mercenary UPP (ambassador unit)
-  greeting: rumc-unit-rumcjobuppmerc-greeting
-  icon: RMCJobIconFreelancerStandard
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUPPMerc
@@ -248,7 +174,6 @@
   name: unit ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobTWEMercLeader
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -273,46 +198,9 @@
     name: rumc-unit-rumcjobtwemercleader-name
     description: rumc-unit-rumcjobtwemercleader-desc
     reregister: false
-    job: RUMCJobTWEMercLeader
     raffle:
       settings: short
     rules: rumc-unit-rumcjobtwemercleader-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobTWEMercLeader
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: TWE
-  roundRole: RUMCTWEMercLeader
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: rmc_rifleman
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillFirearms: 3
-      RMCSkillLeadership: 2
-      RMCSkillJtac: 1
-      RMCSkillSpecialistWeapons: 1
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-mercleader
-  name: rumc-unit-rumcjobtwemercleader-name
-  description: rumc-unit-rumcjobtwemercleader-desc
-  playTimeTracker: RUMCJobTWEMercLeader
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearTWEMercLeader
-  spawnMenuRoleName: Nameless mercenary TWE (ambassador unit)
-  greeting: rumc-unit-rumcjobtwemercleader-greeting
-  icon: RMCJobIconFreelancerLeader
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobTWEMercLeader
@@ -332,7 +220,6 @@
   name: unit ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobTWEMerc
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -357,44 +244,9 @@
     name: rumc-unit-rumcjobtwemerc-name
     description: rumc-unit-rumcjobtwemerc-desc
     reregister: false
-    job: RUMCJobTWEMerc
     raffle:
       settings: short
     rules: rumc-unit-rumcjobtwemerc-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobTWEMerc
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: TWE
-  roundRole: RUMCTWEMerc
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: rmc_rifleman
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillFirearms: 3
-      RMCSkillCqc: 1
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-merc
-  name: rumc-unit-rumcjobtwemerc-name
-  description: rumc-unit-rumcjobtwemerc-desc
-  playTimeTracker: RUMCJobTWEMerc
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearTWEMerc
-  spawnMenuRoleName: Nameless mercenary TWE (ambassador unit)
-  greeting: rumc-unit-rumcjobtwemerc-greeting
-  icon: RMCJobIconFreelancerStandard
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobTWEMerc
@@ -414,7 +266,6 @@
   name: unit ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobUAMercLeader
   - type: ItemIFF
     factions:
     - FactionUASOF
@@ -439,46 +290,9 @@
     name: rumc-unit-rumcjobuamercleader-name
     description: rumc-unit-rumcjobuamercleader-desc
     reregister: false
-    job: RUMCJobUAMercLeader
     raffle:
       settings: short
     rules: rumc-unit-rumcjobuamercleader-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobUAMercLeader
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: UA
-  roundRole: RUMCUAMercLeader
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: private
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillFirearms: 3
-      RMCSkillLeadership: 2
-      RMCSkillJtac: 1
-      RMCSkillSpecialistWeapons: 1
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-mercleader
-  name: rumc-unit-rumcjobuamercleader-name
-  description: rumc-unit-rumcjobuamercleader-desc
-  playTimeTracker: RUMCJobUAMercLeader
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearUAMercLeader
-  spawnMenuRoleName: Nameless mercenary UA (ambassador unit)
-  greeting: rumc-unit-rumcjobuamercleader-greeting
-  icon: RMCJobIconFreelancerLeader
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUAMercLeader
@@ -498,7 +312,6 @@
   name: unit ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobUAMerc
   - type: ItemIFF
     factions:
     - FactionUASOF
@@ -523,44 +336,9 @@
     name: rumc-unit-rumcjobuamerc-name
     description: rumc-unit-rumcjobuamerc-desc
     reregister: false
-    job: RUMCJobUAMerc
     raffle:
       settings: short
     rules: rumc-unit-rumcjobuamerc-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobUAMerc
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: UA
-  roundRole: RUMCUAMerc
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: private
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillFirearms: 3
-      RMCSkillCqc: 1
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-merc
-  name: rumc-unit-rumcjobuamerc-name
-  description: rumc-unit-rumcjobuamerc-desc
-  playTimeTracker: RUMCJobUAMerc
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearUAMerc
-  spawnMenuRoleName: Nameless mercenary UA (ambassador unit)
-  greeting: rumc-unit-rumcjobuamerc-greeting
-  icon: RMCJobIconFreelancerStandard
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUAMerc
@@ -580,7 +358,6 @@
   name: unit ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobICSCMercLeader
   - type: ItemIFF
     factions:
     - FactionICSCSOF
@@ -605,46 +382,9 @@
     name: rumc-unit-rumcjobicscmercleader-name
     description: rumc-unit-rumcjobicscmercleader-desc
     reregister: false
-    job: RUMCJobICSCMercLeader
     raffle:
       settings: short
     rules: rumc-unit-rumcjobicscmercleader-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobICSCMercLeader
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: CMUFreelancers
-  roundRole: RUMCICSCMercLeader
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: spp_pvt
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillFirearms: 3
-      RMCSkillLeadership: 2
-      RMCSkillJtac: 1
-      RMCSkillSpecialistWeapons: 1
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-mercleader
-  name: rumc-unit-rumcjobicscmercleader-name
-  description: rumc-unit-rumcjobicscmercleader-desc
-  playTimeTracker: RUMCJobICSCMercLeader
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearICSCMercLeader
-  spawnMenuRoleName: Nameless mercenary ICSC (ambassador unit)
-  greeting: rumc-unit-rumcjobicscmercleader-greeting
-  icon: RMCJobIconFreelancerLeader
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobICSCMercLeader
@@ -664,7 +404,6 @@
   name: unit ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobICSCMerc
   - type: ItemIFF
     factions:
     - FactionICSCSOF
@@ -689,44 +428,9 @@
     name: rumc-unit-rumcjobicscmerc-name
     description: rumc-unit-rumcjobicscmerc-desc
     reregister: false
-    job: RUMCJobICSCMerc
     raffle:
       settings: short
     rules: rumc-unit-rumcjobicscmerc-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobICSCMerc
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: CMUFreelancers
-  roundRole: RUMCICSCMerc
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: spp_pvt
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillFirearms: 3
-      RMCSkillCqc: 1
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-merc
-  name: rumc-unit-rumcjobicscmerc-name
-  description: rumc-unit-rumcjobicscmerc-desc
-  playTimeTracker: RUMCJobICSCMerc
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearICSCMerc
-  spawnMenuRoleName: Nameless mercenary ICSC (ambassador unit)
-  greeting: rumc-unit-rumcjobicscmerc-greeting
-  icon: RMCJobIconFreelancerStandard
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobICSCMerc
@@ -754,7 +458,6 @@
   name: medic ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobUPPMedic
   - type: ItemIFF
     factions:
     - FactionUPPSOF
@@ -777,56 +480,9 @@
     name: rumc-unit-rumcjobuppmedic-name
     description: rumc-unit-rumcjobuppmedic-desc
     reregister: false
-    job: RUMCJobUPPMedic
     raffle:
       settings: short
     rules: rumc-unit-rumcjobuppmedic-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobUPPMedic
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: UPP
-  roundRole: RUMCUPPMedic
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: spp_pvt
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillMedical: 3
-      RMCSkillSurgery: 2
-      RMCSkillFireman: 2
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-medic
-  - type: Language
-    spokenLanguages:
-    - Russian
-    - English
-    - Mandarin
-    understoodLanguages:
-    - Russian
-    - English
-    - Mandarin
-    currentLanguage: Russian
-    defaultLanguage: Russian
-  name: rumc-unit-rumcjobuppmedic-name
-  description: rumc-unit-rumcjobuppmedic-desc
-  playTimeTracker: RUMCJobUPPMedic
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearUPPMedic
-  spawnMenuRoleName: Medic UPP (ambassador unit)
-  greeting: rumc-unit-rumcjobuppmedic-greeting
-  icon: RMCJobIconFreelancerMedic
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUPPMedic
@@ -853,7 +509,6 @@
   name: engineer ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobUPPEngineer
   - type: ItemIFF
     factions:
     - FactionUPPSOF
@@ -876,45 +531,9 @@
     name: rumc-unit-rumcjobuppengineer-name
     description: rumc-unit-rumcjobuppengineer-desc
     reregister: false
-    job: RUMCJobUPPEngineer
     raffle:
       settings: short
     rules: rumc-unit-rumcjobuppengineer-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobUPPEngineer
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: UPP
-  roundRole: RUMCUPPEngineer
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: spp_pvt
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillEngineer: 3
-      RMCSkillConstruction: 3
-      RMCSkillFireman: 2
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-engineer
-  name: rumc-unit-rumcjobuppengineer-name
-  description: rumc-unit-rumcjobuppengineer-desc
-  playTimeTracker: RUMCJobUPPEngineer
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearUPPEngineer
-  spawnMenuRoleName: Engineer UPP (ambassador unit)
-  greeting: rumc-unit-rumcjobuppengineer-greeting
-  icon: RMCJobIconFreelancerStandard
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUPPEngineer
@@ -943,7 +562,6 @@
   name: medic ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobTWEMedic
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -966,45 +584,9 @@
     name: rumc-unit-rumcjobtwemedic-name
     description: rumc-unit-rumcjobtwemedic-desc
     reregister: false
-    job: RUMCJobTWEMedic
     raffle:
       settings: short
     rules: rumc-unit-rumcjobtwemedic-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobTWEMedic
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: TWE
-  roundRole: RUMCTWEMedic
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: rmc_rifleman
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillMedical: 3
-      RMCSkillSurgery: 2
-      RMCSkillFireman: 2
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-medic
-  name: rumc-unit-rumcjobtwemedic-name
-  description: rumc-unit-rumcjobtwemedic-desc
-  playTimeTracker: RUMCJobTWEMedic
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearTWEMedic
-  spawnMenuRoleName: Medic TWE (ambassador unit)
-  greeting: rumc-unit-rumcjobtwemedic-greeting
-  icon: RMCJobIconFreelancerMedic
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobTWEMedic
@@ -1033,7 +615,6 @@
   name: engineer ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobTWEEngineer
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -1056,45 +637,9 @@
     name: rumc-unit-rumcjobtweengineer-name
     description: rumc-unit-rumcjobtweengineer-desc
     reregister: false
-    job: RUMCJobTWEEngineer
     raffle:
       settings: short
     rules: rumc-unit-rumcjobtweengineer-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobTWEEngineer
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: TWE
-  roundRole: RUMCTWEEngineer
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: rmc_rifleman
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillEngineer: 3
-      RMCSkillConstruction: 3
-      RMCSkillFireman: 2
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-engineer
-  name: rumc-unit-rumcjobtweengineer-name
-  description: rumc-unit-rumcjobtweengineer-desc
-  playTimeTracker: RUMCJobTWEEngineer
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearTWEEngineer
-  spawnMenuRoleName: Engineer TWE (ambassador unit)
-  greeting: rumc-unit-rumcjobtweengineer-greeting
-  icon: RMCJobIconFreelancerStandard
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobTWEEngineer
@@ -1122,7 +667,6 @@
   name: medic ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobUAMedic
   - type: ItemIFF
     factions:
     - FactionUASOF
@@ -1145,45 +689,9 @@
     name: rumc-unit-rumcjobuamedic-name
     description: rumc-unit-rumcjobuamedic-desc
     reregister: false
-    job: RUMCJobUAMedic
     raffle:
       settings: short
     rules: rumc-unit-rumcjobuamedic-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobUAMedic
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: UA
-  roundRole: RUMCUAMedic
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: private
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillMedical: 3
-      RMCSkillSurgery: 2
-      RMCSkillFireman: 2
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-medic
-  name: rumc-unit-rumcjobuamedic-name
-  description: rumc-unit-rumcjobuamedic-desc
-  playTimeTracker: RUMCJobUAMedic
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearUAMedic
-  spawnMenuRoleName: Medic UA (ambassador unit)
-  greeting: rumc-unit-rumcjobuamedic-greeting
-  icon: RMCJobIconFreelancerMedic
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUAMedic
@@ -1211,7 +719,6 @@
   name: engineer ID card
   components:
   - type: PresetIdCard
-    job: RUMCJobUAEngineer
   - type: ItemIFF
     factions:
     - FactionUASOF
@@ -1234,45 +741,9 @@
     name: rumc-unit-rumcjobuaengineer-name
     description: rumc-unit-rumcjobuaengineer-desc
     reregister: false
-    job: RUMCJobUAEngineer
     raffle:
       settings: short
     rules: rumc-unit-rumcjobuaengineer-rules
-
-- type: job
-  parent: CMJobBase
-  id: RUMCJobUAEngineer
-  setPreference: false
-  roundSide: ThirdParty
-  roundForce: UA
-  roundRole: RUMCUAEngineer
-  roundComponents:
-  - type: TacticalMapIcon
-    icon:
-      sprite: /Textures/_RMC14/Interface/map_blips.rsi
-      state: private
-  - type: Skills
-    skills:
-      RMCSkillEndurance: 2
-      RMCSkillEngineer: 3
-      RMCSkillConstruction: 3
-      RMCSkillFireman: 2
-  - type: JobPrefix
-    prefix: rumc-unit-prefix-engineer
-  name: rumc-unit-rumcjobuaengineer-name
-  description: rumc-unit-rumcjobuaengineer-desc
-  playTimeTracker: RUMCJobUAEngineer
-  ranks:
-    RMCRankCivilian: []
-  startingGear: RUMCGearUAEngineer
-  spawnMenuRoleName: Engineer UA (ambassador unit)
-  greeting: rumc-unit-rumcjobuaengineer-greeting
-  icon: RMCJobIconFreelancerStandard
-  joinNotifyCrew: false
-  supervisors: rumc-unit-supervisors
-  accessGroups:
-  - Colonist
-  hidden: true
 
 - type: playTimeTracker
   id: RUMCJobUAEngineer
@@ -1282,10 +753,8 @@
 
 - type: partySpawn
   id: RUMCMercsSpawnUPP
-  leadersToSpawn:
-    RUMCJobUPPMercLeader: 1
-  gruntsToSpawn:
-    RUMCJobUPPMerc: 3
+  leadersToSpawn: {}
+  gruntsToSpawn: {}
   scalewithpop: false
   spawnTogether: true
 
@@ -1307,10 +776,8 @@
 
 - type: partySpawn
   id: RUMCMercsSpawnTWE
-  leadersToSpawn:
-    RUMCJobTWEMercLeader: 1
-  gruntsToSpawn:
-    RUMCJobTWEMerc: 3
+  leadersToSpawn: {}
+  gruntsToSpawn: {}
   scalewithpop: false
   spawnTogether: true
 
@@ -1332,10 +799,8 @@
 
 - type: partySpawn
   id: RUMCMercsSpawnUA
-  leadersToSpawn:
-    RUMCJobUAMercLeader: 1
-  gruntsToSpawn:
-    RUMCJobUAMerc: 3
+  leadersToSpawn: {}
+  gruntsToSpawn: {}
   scalewithpop: false
   spawnTogether: true
 
@@ -1357,10 +822,8 @@
 
 - type: partySpawn
   id: RUMCMercsSpawnICSC
-  leadersToSpawn:
-    RUMCJobICSCMercLeader: 1
-  gruntsToSpawn:
-    RUMCJobICSCMerc: 3
+  leadersToSpawn: {}
+  gruntsToSpawn: {}
   scalewithpop: false
   spawnTogether: true
 
@@ -1382,10 +845,8 @@
 
 - type: partySpawn
   id: RUMCMedicsSpawnUPP
-  leadersToSpawn:
-    RUMCJobUPPMedic: 1
-  gruntsToSpawn:
-    RUMCJobUPPMedic: 2
+  leadersToSpawn: {}
+  gruntsToSpawn: {}
   scalewithpop: false
   spawnTogether: true
 
@@ -1406,10 +867,8 @@
 
 - type: partySpawn
   id: RUMCEngineersSpawnUPP
-  leadersToSpawn:
-    RUMCJobUPPEngineer: 1
-  gruntsToSpawn:
-    RUMCJobUPPEngineer: 2
+  leadersToSpawn: {}
+  gruntsToSpawn: {}
   scalewithpop: false
   spawnTogether: true
 
@@ -1430,10 +889,8 @@
 
 - type: partySpawn
   id: RUMCMedicsSpawnTWE
-  leadersToSpawn:
-    RUMCJobTWEMedic: 1
-  gruntsToSpawn:
-    RUMCJobTWEMedic: 2
+  leadersToSpawn: {}
+  gruntsToSpawn: {}
   scalewithpop: false
   spawnTogether: true
 
@@ -1453,10 +910,8 @@
 
 - type: partySpawn
   id: RUMCEngineersSpawnTWE
-  leadersToSpawn:
-    RUMCJobTWEEngineer: 1
-  gruntsToSpawn:
-    RUMCJobTWEEngineer: 2
+  leadersToSpawn: {}
+  gruntsToSpawn: {}
   scalewithpop: false
   spawnTogether: true
 
@@ -1476,10 +931,8 @@
 
 - type: partySpawn
   id: RUMCMedicsSpawnUA
-  leadersToSpawn:
-    RUMCJobUAMedic: 1
-  gruntsToSpawn:
-    RUMCJobUAMedic: 2
+  leadersToSpawn: {}
+  gruntsToSpawn: {}
   scalewithpop: false
   spawnTogether: true
 
@@ -1499,10 +952,8 @@
 
 - type: partySpawn
   id: RUMCEngineersSpawnUA
-  leadersToSpawn:
-    RUMCJobUAEngineer: 1
-  gruntsToSpawn:
-    RUMCJobUAEngineer: 2
+  leadersToSpawn: {}
+  gruntsToSpawn: {}
   scalewithpop: false
   spawnTogether: true
 

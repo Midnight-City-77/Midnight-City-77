@@ -1,53 +1,9 @@
-- type: job
-  parent: CMSurvivorDoctor
-  id: RMCSurvivorHybrisaEMTParamedic
-  setPreference: false
-  hidden: true
-  name: rmc-job-name-survivor-emt-paramedic
-  description: cm-job-description-survivor
-  startingGear: RMCGearSurvivorHybrisaEMTParamedic
-  spawnMenuRoleName: EMT Paramedic (Hybrisa Survivor)
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Skills
-      skills:
-        RMCSkillConstruction: 1
-        RMCSkillEndurance: 2
-        RMCSkillFireman: 2
-        RMCSkillFirearms: 2
-        RMCSkillMedical: 3
-        RMCSkillSurgery: 2
-        RMCSkillVehicles: 1
-    - type: EquipEntityPreset
-      preset: RMCGearSurvivorPresetHybrisaEMTParamedic
-    - type: RMCSurvivor
-    - type: MotionDetectorTracked
-    - type: NpcFactionMember
-      factions:
-      - Civilian
-    - type: IntelRescueSurvivorObjective
-    - type: RMCAllowSuitStorage
-  useLoadoutOfJob: CMSurvivorDoctor # for inheritance
-
 - type: startingGear
   parent: RMCGearSurvivorBase
   id: RMCGearSurvivorHybrisaEMTParamedic
   equipment:
     shoes: RMCShoesWhite
     back: CMSatchelMedical
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: RMCSpawnPointSurvivorHybrisaEMTParamedic
-  name: emt paramedic spawn point
-  components:
-  - type: SpawnPoint
-    job_id: CMSurvivor
-  - type: Sprite
-    layers:
-    - sprite: _RMC14/Markers/landmarks.rsi
-      state: surv
 
 - type: entity
   parent: RMCSurvivorPresetDoctor

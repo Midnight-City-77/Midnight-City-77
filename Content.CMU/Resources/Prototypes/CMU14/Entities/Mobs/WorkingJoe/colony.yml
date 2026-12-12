@@ -12,7 +12,6 @@
     reregister: false
     name: au14-job-name-workingjoe
     description: au14-job-description-workingjoe
-    job: AU14JobColonyWorkingJoe
     raffle:
       settings: short
   - type: Loadout

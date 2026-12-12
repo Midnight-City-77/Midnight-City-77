@@ -12,7 +12,7 @@
     settings: RMCAlphaCombatTech
 
 - type: randomHumanoidSettings
-  parent: [RMCCombatTech, RMCAlphaBase]
+  parent: [RMCAlphaBase]
   id: RMCAlphaCombatTech
 
 # fireteam leader
@@ -29,7 +29,7 @@
     settings: RMCAlphaFireteamLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCFireteamLeader, RMCAlphaBase]
+  parent: [RMCAlphaBase]
   id: RMCAlphaFireteamLeader
 
 # hospital corpsman
@@ -46,7 +46,7 @@
     settings: RMCAlphaHospitalCorpsman
 
 - type: randomHumanoidSettings
-  parent: [RMCHospitalCorpsman, RMCAlphaBase]
+  parent: [RMCAlphaBase]
   id: RMCAlphaHospitalCorpsman
 
 # rifleman
@@ -63,7 +63,7 @@
     settings: RMCAlphaRifleman
 
 - type: randomHumanoidSettings
-  parent: [RMCRifleman, RMCAlphaBase]
+  parent: [RMCAlphaBase]
   id: RMCAlphaRifleman
 
 # smart gun operator
@@ -80,7 +80,7 @@
     settings: RMCAlphaSmartGunOperator
 
 - type: randomHumanoidSettings
-  parent: [RMCSmartGunOperator, RMCAlphaBase]
+  parent: [RMCAlphaBase]
   id: RMCAlphaSmartGunOperator
 
 # squad leader
@@ -97,7 +97,7 @@
     settings: RMCAlphaSquadLeader
 
 - type: randomHumanoidSettings
-  parent: [RMCSquadLeader, RMCAlphaBase]
+  parent: [RMCAlphaBase]
   id: RMCAlphaSquadLeader
 
 # weapons specialist
@@ -114,5 +114,5 @@
     settings: RMCAlphaWeaponsSpecialist
 
 - type: randomHumanoidSettings
-  parent: [RMCWeaponsSpecialist, RMCAlphaBase]
+  parent: [RMCAlphaBase]
   id: RMCAlphaWeaponsSpecialist

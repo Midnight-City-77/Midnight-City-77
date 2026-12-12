@@ -10,11 +10,7 @@
         - type: StationNameSetup
           mapNameTemplate: "Empty"
         - type: StationJobs
-          availableJobs:
-            Passenger: [ -1, -1 ]
-            CMRifleman: [ -1, -1 ]
-
-
+          availableJobs: {}
 - type: gameMap
   id: Dev
   mapName: Dev
@@ -29,9 +25,7 @@
         - type: StationNameSetup
           mapNameTemplate: "Dev"
         - type: StationJobs
-          availableJobs:
-            Captain: [ -1, -1 ]
-
+          availableJobs: {}
 - type: gameMap
   id: TestTeg
   mapName: Test TEG
@@ -44,5 +38,4 @@
         - type: StationNameSetup
           mapNameTemplate: "TEG"
         - type: StationJobs
-          availableJobs:
-            ChiefEngineer: [ -1, -1 ]
+          availableJobs: {}

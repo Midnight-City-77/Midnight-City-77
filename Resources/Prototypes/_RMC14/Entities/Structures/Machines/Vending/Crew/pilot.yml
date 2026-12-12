@@ -13,10 +13,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/equipment.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMDropshipCrewChief
-    - CMPilotDropship
-    - CMPilotGunship
+    jobs: []
     sections:
     - name: Standard Equipment
       takeAll: CMEquipment
@@ -211,10 +208,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/guns.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMDropshipCrewChief
-    - CMPilotDropship
-    - CMPilotGunship
+    jobs: []
     sections:
     - name: Primary Firearms
       entries:

@@ -71,7 +71,6 @@
   - type: KillObjective
     factionToKill: opfor
     killCount: 1
-    specificJob: AU14JobOPFORPlatCo
 
 - type: entity
   name: "Kill the GOVFOR Commander (FOF)"
@@ -95,7 +94,6 @@
   - type: KillObjective
     factionToKill: govfor
     killCount: 1
-    specificJob: AU14JobGOVFORPlatCo
 
 - type: entity
   name: Kill GOVFOR Commander
@@ -119,7 +117,6 @@
   - type: KillObjective
     factionToKill: GOVFOR
     killCount: 1
-    specificJob: AU14JobGOVFORPlatCo
 
 - type: entity
   name: Kill the CLF Cell Leader
@@ -143,7 +140,6 @@
   - type: KillObjective
     factionToKill: clf
     killCount: 1
-    specificJob: AU14JobCLFCellLeader
 
 
 - type: entity
@@ -266,7 +262,6 @@
   - type: KillObjective
     factionToKill: THREAT
     killCount: 1
-    specificJob: AU14JobThreatLeader
     requireFactionKill: true
 
 - type: entity

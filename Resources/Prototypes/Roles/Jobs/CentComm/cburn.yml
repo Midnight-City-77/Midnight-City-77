@@ -1,21 +1,3 @@
-- type: job
-  id: CBURN
-  hidden: true
-  name: job-name-cburn
-  description: job-description-cburn
-  playTimeTracker: JobCBURN
-  setPreference: false
-  startingGear: CBURNGear
-  icon: "JobIconCBURN"
-  supervisors: job-supervisors-centcom
-  accessGroups:
-  - AllAccess
-  access:
-  - CentralCommand
-  special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant, DeathRattleImplantCentcomm ]
-
 - type: startingGear
   id: CBURNGear
   equipment:
@@ -41,7 +23,6 @@
 
 - type: chameleonOutfit
   id: CBURNChameleonOutfit
-  job: CBURN
   hasMindShield: true
   equipment:
     head: ClothingHeadHelmetCBURN

@@ -1,27 +1,3 @@
-- type: job
-  id: SecurityOfficer
-  setPreference: false
-  hidden: true
-  name: job-name-security
-  description: job-description-security
-  playTimeTracker: JobSecurityOfficer
-  requirements:
-    - !type:DepartmentTimeRequirement
-      department: Security
-      time: 4h
-  startingGear: SecurityOfficerGear
-  icon: "JobIconSecurityOfficer"
-  supervisors: job-supervisors-hos
-  access:
-  - Security
-  - Brig
-  - Maintenance
-  - External
-  - Cryogenics
-  special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
-
 - type: startingGear
   id: SecurityOfficerGear
   equipment:
@@ -35,7 +11,6 @@
 
 - type: chameleonOutfit
   id: SecurityOfficerChameleonOutfit
-  job: SecurityOfficer
   hasMindShield: true
   equipment:
     head: ClothingHeadHatBeretSecurity

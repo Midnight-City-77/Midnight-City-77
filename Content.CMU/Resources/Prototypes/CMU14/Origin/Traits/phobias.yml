@@ -60,8 +60,7 @@
   category: SpeechTraits
   cost: 1
   # Only ordinary colonists can be mute.
-  cmuAllowedJobs:
-  - AU14JobCivilianColonist
+  cmuAllowedJobs: []
   components:
   - type: CMUMute
 

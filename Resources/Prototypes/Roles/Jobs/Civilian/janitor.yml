@@ -1,22 +1,3 @@
-- type: job
-  id: Janitor
-  setPreference: false
-  hidden: true
-  name: job-name-janitor
-  description: job-description-janitor
-  playTimeTracker: JobJanitor
-  startingGear: JanitorGear
-  icon: "JobIconJanitor"
-  supervisors: job-supervisors-hop
-  access:
-  - Service
-  - Janitor
-  - Maintenance
-  special:
-  - !type:GiveItemOnHolidaySpecial
-    holiday: GarbageDay
-    prototype: WeaponRevolverInspector
-
 - type: startingGear
   id: JanitorGear
   equipment:
@@ -40,7 +21,6 @@
 
 - type: chameleonOutfit
   id: JanitorChameleonOutfit
-  job: Janitor
   equipment:
     head: ClothingHeadHatPurplesoft
     eyes: ClothingEyesGlassesCheapSunglasses

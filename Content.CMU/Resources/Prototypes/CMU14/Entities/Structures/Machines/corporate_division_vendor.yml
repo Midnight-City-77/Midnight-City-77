@@ -9,7 +9,6 @@
   - type: Sprite
     sprite: CMU14/Structures/Vendors/assortedequipment.rsi
   - type: CMAutomatedVendor
-    jobs: [ CMUJobCorporateDivisionManager ]
     sections:
     - name: Divisions
       choices: { CMUCorporateDivisionKit: 1 }

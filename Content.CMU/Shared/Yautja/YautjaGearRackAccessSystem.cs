@@ -20,9 +20,9 @@ public sealed partial class YautjaGearRackAccessSystem : EntitySystem
     private static readonly ProtoId<AccessLevelPrototype> YautjaElderAccess = "CMUAccessYautjaElder";
     private static readonly ProtoId<AccessLevelPrototype> YautjaAncientAccess = "CMUAccessYautjaAncient";
     private static readonly ProtoId<AccessLevelPrototype> YautjaBadBloodAccess = "CMUAccessYautjaBadBlood";
-    private static readonly ProtoId<JobPrototype> HunterJob = "CMUYautjaHunter";
-    private static readonly ProtoId<JobPrototype> YoungbloodJob = "CMUYautjaYoungblood";
-    private static readonly ProtoId<JobPrototype> AncientJob = "CMUYautjaAncient";
+    private static readonly string HunterJob = "CMUYautjaHunter";
+    private static readonly string YoungbloodJob = "CMUYautjaYoungblood";
+    private static readonly string AncientJob = "CMUYautjaAncient";
 
     [Dependency] private AccessReaderSystem _accessReader = default!;
     [Dependency] private SharedJobSystem _job = default!;

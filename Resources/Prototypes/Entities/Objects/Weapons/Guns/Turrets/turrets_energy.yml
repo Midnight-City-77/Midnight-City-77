@@ -143,7 +143,6 @@
   - type: StationAiTurret
   - type: TurretTargetSettings
     exemptAccessLevels:
-    - Borg
     - BasicSilicon
   - type: Machine
     board: WeaponEnergyTurretAIMachineCircuitboard
@@ -161,7 +160,6 @@
   - type: TurretTargetSettings
     exemptAccessLevels:
     - Security
-    - Borg
     - BasicSilicon
   - type: Machine
     board: WeaponEnergyTurretSecurityMachineCircuitboard
@@ -179,7 +177,6 @@
   - type: TurretTargetSettings
     exemptAccessLevels:
     - Command
-    - Borg
     - BasicSilicon
   - type: Machine
     board: WeaponEnergyTurretCommandMachineCircuitboard

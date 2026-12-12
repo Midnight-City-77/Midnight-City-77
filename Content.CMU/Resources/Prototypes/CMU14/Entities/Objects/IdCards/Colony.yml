@@ -66,7 +66,6 @@
   name: INSFOR cell leader ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCLFCellLeader
   - type: Access
     groups:
     - Colonist
@@ -138,7 +137,6 @@
   name: Mob boss ID card
   components:
   - type: PresetIdCard
-    job: AU14JobMobBoss
   - type: JobTitleChanger
     jobTitle: Colonist
 
@@ -148,7 +146,6 @@
   name: Mob goon ID card
   components:
   - type: PresetIdCard
-    job: AU14JobMobGoon
   - type: JobTitleChanger
     jobTitle: Colonist
 
@@ -173,7 +170,6 @@
   name: scientist ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianScientist
   - type: ItemIFF
     factions:
     - FactionWEYU
@@ -185,7 +181,6 @@
   name: Working Joe ID card
   components:
   - type: PresetIdCard
-    job: AU14JobColonyWorkingJoe
   - type: ItemIFF
     factions:
     - FactionSurvivor
@@ -198,7 +193,6 @@
   name: colony operations synthetic ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianColonySynthetic
   - type: ItemIFF
     factions:
     - FactionSurvivor
@@ -243,7 +237,6 @@
   name: colony administrator ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianColonyAdministrator
   - type: ItemIFF
     factions:
     - FactionSurvivor
@@ -255,7 +248,6 @@
   name: deputy administrator ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianColonyAdminAssistant
   - type: ItemIFF
     factions:
     - FactionSurvivor
@@ -267,7 +259,6 @@
   name: corporate liaison ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianCorporateLiaison
   - type: ItemIFF
     factions:
     - FactionWEYU
@@ -278,7 +269,6 @@
   name: WY corporate security ID card
   components:
   - type: PresetIdCard
-    job: AU14JobWYGuard
   - type: ItemIFF
     factions:
     - FactionWEYU
@@ -289,7 +279,6 @@
   name: prodigy liaison ID card
   components:
   - type: PresetIdCard
-    job: CMU14JobCivilianProdigyLiaison
   - type: ItemIFF
     factions:
     - FactionProdigy
@@ -300,7 +289,6 @@
   name: foreman ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianForeman
   - type: ItemIFF
     factions:
     - FactionSurvivor
@@ -312,7 +300,6 @@
   name: head of engineering ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianHeadOfEngineering
 
 # ├──[ COLONY JOBS ]─────────────────────────────────────────────────┤
 - type: entity
@@ -321,7 +308,6 @@
   name: logistics specialist ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianFreightSystemsSpecialist
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -329,7 +315,6 @@
   name: engineer ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianEngineer
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -337,7 +322,6 @@
   name: atmospheric technician ID card
   components:
   - type: PresetIdCard
-    job: CMUJobCivilianAtmosian
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -345,7 +329,6 @@
   name: waste management ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianWasteManagementSpecialist
 
 - type: entity
   parent: CMUIDCardSilverCivilianNoIFF
@@ -353,7 +336,6 @@
   name: head of service ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianHeadOfService
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -398,7 +380,6 @@
   name: head physician ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianHeadPhysician
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -406,7 +387,6 @@
   name: nurse ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianNurse
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -414,7 +394,6 @@
   name: psychologist ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianEthicsAndWellnessAdvisor
 
 - type: entity
   parent: AU14IDCardColonyEthicsAndWellnessAdvisor
@@ -438,7 +417,6 @@
   name: paramedic ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianEmergencyResponseOfficer
 
 - type: entity
   parent: AU14IDCardColonyEmergencyResponseOfficer
@@ -455,7 +433,6 @@
   name: colonist ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianColonist
   - type: IdCard
     jobTitle: au14-id-job-title-colony-civilian
 
@@ -466,7 +443,6 @@
   description: A prison-issued identification badge. It opens nothing.
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianPrisoner
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -474,7 +450,6 @@
   name: food service worker ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianFoodServiceWorker
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -482,7 +457,6 @@
   name: shopkeep ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianShopkeep
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -490,7 +464,6 @@
   name: journalist ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianJournalist
 
 - type: entity
   parent: AU14IDCardColonyJournalist
@@ -524,7 +497,6 @@
   - type: JobTitleChanger
     jobTitle: USASF Recruiter
   - type: PresetIdCard
-    job: AU14JobCivilianUSASFRecruiter
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -557,7 +529,6 @@
   id: AU14IDCardColonyLEOLeader
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianCMBMarshal
   - type: Sprite
     sprite: _RMC14/Objects/CMIDs/cmb_marshal.rsi
     state: icon
@@ -593,7 +564,6 @@
   name: CMB marshal ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianCMBMarshal
 
 - type: entity
   parent: AU14IDCardColonyLEO
@@ -601,7 +571,6 @@
   name: CMB deputy ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianCMBDeputy
 
 - type: entity
   parent: AU14IDCardColonyLEO
@@ -609,7 +578,6 @@
   name: CMB detective ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianCMBDetective
 
 - type: entity
   parent: AU14IDCardColonyLEO
@@ -617,7 +585,6 @@
   name: CWPS ranger ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianCWPSRanger
 
 - type: entity
   parent: AU14IDCardColonyLEOLeader
@@ -625,7 +592,6 @@
   name: CWPS chief ranger ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianCWPSMarshal
 
 - type: entity
   parent: AU14IDCardColonyLEOLeader
@@ -633,7 +599,6 @@
   name: NSPA inspector ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianNSPAInspector
 
 - type: entity
   parent: AU14IDCardColonyLEO
@@ -641,7 +606,6 @@
   name: NSPA constable ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianNSPAConstable
 
 - type: entity
   parent: AU14IDCardColonyLEO
@@ -649,7 +613,6 @@
   name: PAP officer ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianPaPOfficer
 
 - type: entity
   parent: AU14IDCardColonyLEO
@@ -657,7 +620,6 @@
   name: Warden ID card
   components:
   - type: PresetIdCard
-    job: AU14JobCivilianKellandWarden
 
 # ├──[ Antags ]──────────────────────────────────────────────────────┤
 - type: entity

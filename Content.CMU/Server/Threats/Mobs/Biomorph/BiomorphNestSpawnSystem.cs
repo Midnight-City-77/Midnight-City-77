@@ -27,8 +27,6 @@ public sealed partial class BiomorphNestSpawnSystem : EntitySystem
 
     public static readonly EntProtoId[] SpawnPool =
     {
-        "AU14BiomorphSpider",
-        "AU14BiomorphGrunt",
         "AU14BiomorphSkitter"
     };
 
