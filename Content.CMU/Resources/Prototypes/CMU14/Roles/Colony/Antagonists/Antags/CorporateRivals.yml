@@ -1,0 +1,33 @@
+# ├──[ Weyland Yutani Agent ]────────────────────────────────────────┤
+- type: startingGear
+  id: CMUGearWeylandYutaniAgent
+  equipment:
+    pocket1: CMUIDCardWYAgent
+    pocket2: CMUCorporateDataLink
+  storage:
+    back:
+    - CMUPaperWantedWYOperative
+    - RMCLighter
+
+# ├──[ Corporate Spy ]───────────────────────────────────────────────┤
+- type: startingGear
+  id: AU14GearCorporateSpy
+  equipment:
+    pocket1: AU14IDCardCorporateSpy
+    pocket2: CMUCorporateDataLink
+  storage:
+    back:
+    - CMUPaperWantedCorporateSpy
+
+- type: entity
+  parent: BaseItem
+  id: CMUCorporateDataLink
+  name: corporate data link
+  description: A portable transmitter used to exfiltrate high value research assets offworld. Activate it once you have the goods on you.
+  components:
+  - type: Item
+    size: Small
+  - type: Sprite
+    sprite: CMU14/Items/laptop.rsi
+    state: laptop_off_objective
+  - type: CorporateDataLink

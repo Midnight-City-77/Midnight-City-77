@@ -1,0 +1,10 @@
+- type: department
+  parent: CMDepartmentBase
+  id: AU14DepartmentServices
+  name: au14-department-colony-service
+  description: au14-department-colony-description-service
+  color: "#e3ce94"
+  roles: []
+  departmentRadio: null
+  faction: colonist
+  editorHidden: false

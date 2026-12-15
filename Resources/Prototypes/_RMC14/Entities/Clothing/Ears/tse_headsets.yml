@@ -39,7 +39,7 @@
   components:
   - type: GrantSquadLeaderTracker
     defaultMode: InspectorTSEPA
-    trackerModes: []
+    trackerModes:
     - InspectorTSEPA
     - SeniorConstableTSEPA
 

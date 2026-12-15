@@ -1,0 +1,4 @@
+- type: startingGear
+  id: AU14GearCannibal
+  equipment:
+    pocket1: KitchenKnife

@@ -1,0 +1,157 @@
+# Midnight City 77: job icons used by the MC77 jobs.
+
+- type: jobIcon
+  parent: JobIcon
+  id: CMJobIconBase
+  abstract: true
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+  locationPreference: Left
+  offset: 3
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconCommandingOfficer
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_co
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconExecutiveOfficer
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_xo
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconASO
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: auxiliary_support_officer
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconIntelOfficer
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_io
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconCombatTech
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_engi
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconFireteamLeader
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_tl
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconHospitalCorpsman
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_med
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconSquadLeader
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_leader_a
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconWeaponsSpecialist
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_spec
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: RMCJobIconRifleman
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_rifleman
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconCMO
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_cmo
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconDoctor
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_doctor
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconResearcher
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_researcher
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconFieldDoctor
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_fielddoctor
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconChiefMP
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_cmp
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconMilitaryWarden
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_warden
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconMilitaryPolice
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_mp
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconLiaison
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_liaison
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconMaintTech
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_mt
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: CMJobIconMessTech
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: hudsquad_messtech
+
+- type: jobIcon
+  parent: CMJobIconBase
+  id: RMCJobIconCLFSoldier
+  icon:
+    sprite: _RMC14/Interface/cm_job_icons.rsi
+    state: clf_mil

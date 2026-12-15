@@ -1,0 +1,21 @@
+- type: rank
+  id: AU14RankScientistProfessor
+  name: Professor
+  prefix: Prof.
+
+- type: rank
+  id: AU14RankScientistAssociate
+  name: Associate Professor
+  prefix: Asso-Prof.
+
+- type: rank
+  id: AU14RankScientistAssistant
+  name: Assistant Professor
+  prefix: Assist-Prof.
+
+# The lead researcher's own rank, so the WY Overwatch console can let them in without letting in
+# everyone else who holds a professorship.
+- type: rank
+  id: CMURankWYResearchSupervisor
+  name: Research Supervisor
+  prefix: Res. Spvsr.

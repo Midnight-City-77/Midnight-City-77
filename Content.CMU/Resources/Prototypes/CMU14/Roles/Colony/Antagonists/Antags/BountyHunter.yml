@@ -1,0 +1,6 @@
+- type: startingGear
+  id: CMUGearBountyHunter
+  equipment:
+    belt: AU14BeltBrowneFilled
+    pocket1: RMCSpaceCash1000
+    pocket2: RMCSpaceCash1000

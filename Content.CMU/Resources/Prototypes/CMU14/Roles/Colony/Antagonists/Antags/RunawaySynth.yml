@@ -1,0 +1,6 @@
+- type: startingGear
+  id: AU14GearRunawaySynth
+  storage:
+    back:
+    - AUPaperRunawaySynth
+    - RMCLighter

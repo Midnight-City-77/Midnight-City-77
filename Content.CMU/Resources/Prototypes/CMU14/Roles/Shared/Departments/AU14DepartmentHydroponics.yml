@@ -1,0 +1,6 @@
+- type: department
+  parent: CMDepartmentBase
+  abstract: true
+  id: AU14DepartmentHydroponics
+  departmentRadio: null
+  faction: colonist

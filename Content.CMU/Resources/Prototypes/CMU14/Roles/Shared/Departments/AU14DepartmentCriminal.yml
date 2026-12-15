@@ -1,0 +1,9 @@
+- type: department
+  parent: CMDepartmentBase
+  id: AU14DepartmentCriminal
+  name: au14-department-criminal
+  description: au14-department-criminal-description
+  color: "#e3ce94"
+  roles: []
+  departmentRadio: null
+  faction: colonist

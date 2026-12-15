@@ -1,0 +1,18 @@
+- type: startingGear
+  id: CMUGearVigilante
+  equipment:
+    head: AU14HeadBeanieclava
+    suitstorage: CMUBaseballBatVigilante
+    pocket1: RMCZipties
+    pocket2: RMCZipties
+
+- type: entity
+  parent: RMCBaseballBatMetal
+  id: CMUBaseballBatVigilante
+  name: inscribed metal baseball bat
+  description: A heavy metal bat, balanced for breaking more than pitches. A single word, JUSTICE, is stamped into the grip.
+  components:
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 42

@@ -37,5 +37,3 @@ cm-department-Survivor-description = Survive whenever possible by yourself or wi
 # human
 department-CMHuman = Human
 cm-department-Human-description = All human roles.
-
-# MC77: Midnight City department names moved to Resources/Locale/en-US/_MC77/department.ftl

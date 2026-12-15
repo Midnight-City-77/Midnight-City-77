@@ -1,7 +1,6 @@
 using Content.IntegrationTests.Fixtures;
 using Content.Server._RMC14.Dropship;
 using Content.Server.CMU14.Ops.ThirdParty;
-using Content.Server.CMU14.Round.Antags.Rider;
 using Content.Server.CMU14.Yautja;
 using Content.Server.Construction;
 using Content.Server.Ghost.Roles.Components;
@@ -53,25 +52,6 @@ public sealed class CMUInboxGameplayTest : GameTest
             var tags = SEntMan.GetComponent<AccessComponent>(card).Tags;
             Assert.That(tags.Contains("CMUAccessGovforIntelRoom"), Is.EqualTo(side == "govfor"));
             Assert.That(tags.Contains("AU14AccessGovforCommand"), Is.False);
-        });
-    }
-
-    [Test]
-    public async Task RiderChoosesAnOpenPlanetsideVent()
-    {
-        var map = await Pair.CreateTestMap();
-        await Server.WaitAssertion(() =>
-        {
-            SEntMan.EnsureComponent<RMCPlanetComponent>(map.Grid);
-            var pipe = SEntMan.SpawnEntity("RMCGasPipeHalf", map.GridCoords);
-            var rules = Server.System<RiderRuleSystem>();
-            Assert.That(rules.FindIsolatedPlanetVent(), Is.EqualTo(pipe));
-            var weld = SEntMan.EnsureComponent<WeldableComponent>(pipe);
-            weld.IsWelded = true;
-            Assert.That(rules.FindIsolatedPlanetVent(), Is.Null);
-            weld.IsWelded = false;
-            SEntMan.SpawnEntity("WallSolid", map.GridCoords);
-            Assert.That(rules.FindIsolatedPlanetVent(), Is.Null);
         });
     }
 

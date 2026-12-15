@@ -76,6 +76,7 @@
   name: paramedic ID card
   components:
   - type: JobTitleChanger
+    jobTitle: Paramedic
 
 - type: entity
   parent: AU14IDCardColonyEmergencyResponseOfficer

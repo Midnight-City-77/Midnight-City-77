@@ -1,0 +1,61 @@
+- type: startingGear
+  id: CMUGearDrugDealer
+  inhand:
+  # The colonist's job may have already filled their back slot.
+  - CMUDrugDealerDrugBackpack
+
+- type: entity
+  parent: RMCBoxCardboard
+  id: CMUDrugDealerChemKit
+  name: unmarked cardboard box
+  description: A plain cardboard box. Something inside rattles like glass.
+  components:
+  - type: Storage
+    grid:
+    - 0,0,19,1 # 10 small bottles
+  - type: StorageFill
+    contents:
+    # One full run each of the methamphetamine and fentanyl reaction chains
+    - id: CMUBottleWater
+    - id: CMUBottleChlorine
+    - id: CMUBottleFluorine
+    - id: CMUBottlePhosphorus
+    - id: CMUBottleSulphuricAcid
+    - id: CMUBottleCarbon
+    - id: CMUBottleEthanol
+    - id: CMUBottleMethylphenidate
+    - id: CMUBottleOxycodone
+    - id: CMUBottleEpinephrine
+    - id: CMScrewdriver
+    - id: CMBeaker
+
+- type: entity
+  parent: ClothingBackpackSatchelSmugglerUnanchored
+  id: CMUDrugDealerDrugBackpack
+  name: worn satchel
+  suffix: "CM14"
+  description: A scuffed satchel that smells faintly of solvent. Just flat enough to fit underneath floor tiles.
+  components:
+  - type: StorageFill
+    contents:
+    - id: CMUDrugDealerChemKit
+    - id: CMUDrugCookingKit
+    - id: PackPaperRolling
+    - id: RMCLighter
+    - id: AUPaperDrugs
+    - id: Joint
+      amount: 7
+    - id: AU14DrugDealerDrugBottle
+      amount: 5
+    - id: AU14PillBottleSpaceDrugs
+      amount: 6
+    - id: RMCSyringeDrugs
+      amount: 3
+    - id: AU14PillBottleRMCPsilocybin
+      amount: 4
+    - id: CannabisSeeds
+      amount: 2
+    - id: RainbowCannabisSeeds
+      amount: 1
+    - id: FlyAmanitaSeeds
+      amount: 2

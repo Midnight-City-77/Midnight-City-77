@@ -16,7 +16,6 @@ public sealed partial class DistressAntagsRuleSystem : GameRuleSystem<DistressAn
     // war operation, so the chances sit below their ColonyFall equivalents.
     public static readonly Dictionary<string, float> AntagRulePrototypes = new()
     {
-        { "Replicant", 0.15f },
         // its own rule: Distress Signal clears the planet's jobs, so it brings its own colony Working Joe
         { EWJoeRuleSystem.DistressAntagId, 0.10f },
     };

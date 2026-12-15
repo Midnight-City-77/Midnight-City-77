@@ -1,0 +1,8 @@
+- type: department
+  parent: CMDepartmentBase
+  id: AU14DepartmentThirdParty
+  name: au14-department-third-party
+  description: au14-department-third-party-description
+  color: "#e3ce94"
+  roles: []
+  departmentRadio: null

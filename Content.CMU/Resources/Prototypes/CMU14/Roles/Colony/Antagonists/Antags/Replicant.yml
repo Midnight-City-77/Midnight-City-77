@@ -1,0 +1,36 @@
+- type: startingGear
+  id: AU14GearReplicant
+  equipment:
+    pocket1: CMUForgedTransponder
+  storage:
+    back:
+    - CMUPaperWantedSynthInfiltrator
+    - RMCLighter
+
+- type: entity
+  parent: BaseItem
+  id: CMUForgedTransponder
+  name: unformatted transponder card
+  description: A programmable identification transponder. Its writable surface is still blank.
+  components:
+  - type: ForgedTransponder
+  - type: Item
+    size: Tiny
+  - type: Sprite
+    sprite: _RMC14/Objects/CMIDs/id.rsi
+    state: id_generic
+
+- type: entity
+  id: ActionReplicantAssumeIdentity
+  name: Assume Identity
+  description: Pick a member of the crew and quietly become them. The copy takes time and stillness.
+  components:
+  - type: Action
+    itemIconStyle: NoItem
+  - type: Sprite
+    layers:
+    - sprite: _RMC14/Objects/CMIDs/id.rsi
+      state: plain
+      map: ["enum.ActionVisuals.Icon"]
+  - type: InstantAction
+    event: !type:ReplicantTransformActionEvent

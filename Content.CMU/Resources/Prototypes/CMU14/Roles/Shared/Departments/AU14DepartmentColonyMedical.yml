@@ -1,0 +1,9 @@
+- type: department
+  parent: CMDepartmentBase
+  id: AU14DepartmentColonyMedical
+  name: au14-department-colony-medical
+  description: au14-department-colony-medical-description
+  color: "#e3ce94"
+  roles: []
+  departmentRadio: null
+  faction: colonist

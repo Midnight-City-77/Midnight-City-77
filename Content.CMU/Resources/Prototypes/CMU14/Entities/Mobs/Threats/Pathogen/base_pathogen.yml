@@ -15,7 +15,7 @@
   # The overmind is this hive's queen, track it by default
   - type: HiveTracker
     mode: Overmind
-    trackerModes: []
+    trackerModes:
     - Queen
     - HiveLeader
     - Tunnel

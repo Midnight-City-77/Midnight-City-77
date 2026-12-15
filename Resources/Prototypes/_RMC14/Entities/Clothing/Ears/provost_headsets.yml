@@ -20,6 +20,7 @@
   - type: RMCHeadset
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
-    trackerModes: []
+    defaultMode: MilitaryWarden
+    trackerModes:
     - MilitaryWarden
     - MilitaryWarden

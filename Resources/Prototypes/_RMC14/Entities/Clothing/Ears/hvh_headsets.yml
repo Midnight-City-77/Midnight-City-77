@@ -16,7 +16,7 @@
 
   - type: GrantSquadLeaderTracker
     defaultMode: LeaderPmc
-    trackerModes: []
+    trackerModes:
     - SupervisorWeYaExecutive
     - SupervisorWeYaSpecialist
     - DirectorPmc

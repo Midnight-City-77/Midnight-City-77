@@ -74,7 +74,7 @@
     defaultChannel: MarineIntel
   - type: GrantSquadLeaderTracker
     defaultMode: AuxiliarySupportOfficer
-    trackerModes: []
+    trackerModes:
     - AuxiliarySupportOfficer
 
 - type: entity
@@ -100,7 +100,7 @@
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
     defaultMode: AuxiliarySupportOfficer
-    trackerModes: []
+    trackerModes:
     - AuxiliarySupportOfficer
     - SquadLeader
     - FireteamLeader
@@ -189,6 +189,7 @@
       - CMEncryptionKeyCommon
       - CMEncryptionKeyMedical
   - type: GrantSquadLeaderTracker
+    defaultMode: SquadLeader
     trackerModes: []
 
 - type: entity
@@ -205,6 +206,7 @@
       - CMEncryptionKeyCommon
       - CMEncryptionKeyResearcher
   - type: GrantSquadLeaderTracker
+    defaultMode: SquadLeader
     trackerModes: []
 
 # ├──[ DEPARTMENT HEADS & COMMAND ]──────────────────────────────────┤
@@ -250,7 +252,8 @@
     channels:
     - MarineAlpha
   - type: GrantSquadLeaderTracker
-    trackerModes: []
+    defaultMode: MilitaryWarden
+    trackerModes:
     - MilitaryWarden
 
 - type: entity
@@ -259,7 +262,8 @@
   suffix: SL Tracker
   components:
   - type: GrantSquadLeaderTracker
-    trackerModes: []
+    defaultMode: MilitaryWarden
+    trackerModes:
     - MilitaryWarden
 
 - type: entity
@@ -281,7 +285,7 @@
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes: []
+    trackerModes:
     - Rifleman
 
 - type: entity
@@ -340,7 +344,7 @@
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
     defaultMode: PrimaryLandingZone
-    trackerModes: []
+    trackerModes:
     - SquadLeader
     - PrimaryLandingZone
 
@@ -422,7 +426,7 @@
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes: []
+    trackerModes:
     - AuxiliarySupportOfficer
     - MilitaryWarden
 
@@ -445,7 +449,7 @@
     - WeYa
   - type: GrantSquadLeaderTracker
     defaultMode: DirectorPmc
-    trackerModes: []
+    trackerModes:
     - DirectorPmc
     - LeaderPmc
     - CorporateLiaison
@@ -467,7 +471,7 @@
     cooldown: 60
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes: []
+    trackerModes:
     - SquadLeader
     - PrimaryLandingZone
 
@@ -486,7 +490,8 @@
       - CMEncryptionKeyCommon
       - CMEncryptionKeyMPO
   - type: GrantSquadLeaderTracker
-    trackerModes: []
+    defaultMode: MilitaryWarden
+    trackerModes:
     - MilitaryWarden
     - MilitaryWarden
 
@@ -497,7 +502,8 @@
   description: It seems oddly similar to the CMP's... Smells like donuts too.
   components:
   - type: GrantSquadLeaderTracker
-    trackerModes: []
+    defaultMode: AuxiliarySupportOfficer
+    trackerModes:
     - AuxiliarySupportOfficer
     - MilitaryWarden
 
@@ -510,6 +516,7 @@
   - type: RMCHeadset
     radioTextIncrease: 2
   - type: GrantSquadLeaderTracker
-    trackerModes: []
+    defaultMode: MilitaryWarden
+    trackerModes:
     - MilitaryWarden
     - MilitaryWarden

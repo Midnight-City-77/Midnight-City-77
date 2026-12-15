@@ -154,8 +154,6 @@
   name: Dead Marine
   categories: [ DoNotMap, HideSpawnMenu ]
   components:
-  - type: Loadout
-    prototypes: [ CMGearRiflemanEquipped ]
   - type: Damageable
     damage:
       types:

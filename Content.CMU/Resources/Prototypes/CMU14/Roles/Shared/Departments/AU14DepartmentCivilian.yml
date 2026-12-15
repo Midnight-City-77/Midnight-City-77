@@ -1,0 +1,9 @@
+- type: department
+  parent: CMDepartmentBase
+  id: AU14DepartmentCivilian
+  name: au14-department-colony
+  description: au14-department-colony-description
+  color: "#e3ce94"
+  roles: []
+  departmentRadio: null
+  faction: colonist

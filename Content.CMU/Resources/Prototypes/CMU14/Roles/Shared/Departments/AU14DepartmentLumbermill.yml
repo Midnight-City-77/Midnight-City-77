@@ -1,0 +1,6 @@
+- type: department
+  parent: CMDepartmentBase
+  abstract: true
+  id: AU14DepartmentLumbermill
+  departmentRadio: null
+  faction: colonist
