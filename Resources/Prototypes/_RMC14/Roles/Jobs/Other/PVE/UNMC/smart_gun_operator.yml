@@ -1,8 +1,0 @@
-- type: playTimeTracker
-  id: CMJobPVESmartGunOperator
-  isHumanoid: true
-
-- type: startingGear
-  id: RMCGearPVESmartGunOperator
-  equipment:
-    id: RMCDogtagPVESmartGunOperator

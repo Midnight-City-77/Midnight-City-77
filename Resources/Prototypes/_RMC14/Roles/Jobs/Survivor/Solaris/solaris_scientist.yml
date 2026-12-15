@@ -1,6 +1,0 @@
-- type: startingGear
-  parent: RMCGearSurvivorScientist
-  id: RMCGearSurvivorSolarisScientist
-  equipment:
-    jumpsuit: CMJumpsuitLiaisonCorporateFormal
-    shoes: RMCShoesLaceup

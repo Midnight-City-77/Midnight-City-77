@@ -184,9 +184,6 @@
           - id: RMCRocket84mmAntiArmor
             amount: 2
             points: 8
-          - id: CMUWeaponRifleXM24AStandard
-            amount: 3
-            points: 5
           - id: RMCMagazineRifleL42A
             amount: 10
             points: 2

@@ -1,8 +1,0 @@
-- type: playTimeTracker
-  id: CMJobPVERifleman
-  isHumanoid: true
-
-- type: startingGear
-  id: RMCGearPVERifleman
-  equipment:
-    id: RMCDogtagPVERifleman

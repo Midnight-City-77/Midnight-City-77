@@ -1,4 +1,4 @@
-﻿- type: radioChannel
+- type: radioChannel
   id: TSE
   name: chat-radio-tse
   keycode: "'" # I hate this
@@ -39,7 +39,7 @@
   components:
   - type: GrantSquadLeaderTracker
     defaultMode: InspectorTSEPA
-    trackerModes:
+    trackerModes: []
     - InspectorTSEPA
     - SeniorConstableTSEPA
 

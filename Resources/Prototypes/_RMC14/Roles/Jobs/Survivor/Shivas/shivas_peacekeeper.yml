@@ -1,9 +1,0 @@
-- type: startingGear
-  parent: RMCGearSurvivorILRCPeacekeeper
-  id: RMCGearSurvivorShivasILRCPeacekeeper
-  equipment:
-    head: RMCHeadUshanka
-    mask: CMMaskCoif
-    outerClothing: RMCCoatSnowSurvivorSecurity
-    gloves: RMCHandsVeteran
-    shoes: RMCBootsPMC

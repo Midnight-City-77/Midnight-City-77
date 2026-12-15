@@ -13,13 +13,6 @@
         mapNameTemplate: Water Effects Test Arena
       - type: StationJobs
         availableJobs: {}
-- type: startingGear
-  id: CMUWaterTestGear
-  equipment:
-    jumpsuit: JumpsuitMarine
-    shoes: CMBootsBlack
-    outerClothing: CMArmorM3Medium
-
 - type: entity
   parent: CMMobHuman
   id: CMUWaterTestHuman
@@ -30,3 +23,10 @@
   - type: Loadout
     prototypes: [ CMUWaterTestGear ]
   - type: WaterTestSubject
+
+- type: startingGear
+  id: CMUWaterTestGear
+  equipment:
+    jumpsuit: JumpsuitMarine
+    shoes: CMBootsBlack
+    outerClothing: CMArmorM3Medium

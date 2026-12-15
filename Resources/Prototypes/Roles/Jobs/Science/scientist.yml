@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: ScientistGear
   equipment:
@@ -5,13 +6,3 @@
   #storage:
     #back:
     #- Stuff
-
-- type: chameleonOutfit
-  id: ScientistChameleonOutfit
-  equipment:
-    head: ClothingHeadBandSkull
-    eyes: ClothingEyesGlassesCheapSunglasses
-    mask: ClothingMaskGas
-    neck: ClothingNeckTieSci
-    outerClothing: ClothingOuterCoatRnd
-    gloves: ClothingHandsGlovesLatex

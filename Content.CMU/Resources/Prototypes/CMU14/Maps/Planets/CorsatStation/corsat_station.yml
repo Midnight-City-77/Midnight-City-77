@@ -13,14 +13,11 @@
     announcement: "Corsat Station, a Weyland-Yutani research and prison station, has gone silent. A response force has been dispatched to investigate."
     platoonsGovfor:
     - CMBCIU
-    - USCM
     - RMC
-    - UPP
     - HAZOPS
     - WEYU
     platoonsOpfor:
     - VAIPO
-    - LACN
     defaultgovfor: WEYU
     defaultopfor: VAIPO
     govforinship: true
@@ -39,18 +36,7 @@
     - ApeThreatCF
     thirdpartyinterval: 1800
     thirdparties:
-    - FreeCompanyRaiders
-    - FreelancersSurv
-    - WEYUSurvLarge
-    - WEYUSurvMedium
-    - WEYUSurvSmall
-    - NSPAInvestigationParty
-    - UPPGROMAlt
     - cultistThirdPartyNoQueen
-    - XenoParasiteRunnerParty
-    - ApeThirdParty
-    - WYPMCParty
-    - WYPMCPartyAlt
     - biomorphThirdParty
     joboverrides: {}
     jobScalingFof: DefaultGovforOpforScale

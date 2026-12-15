@@ -12,14 +12,11 @@
     camouflage: Jungle
     announcement: "Stable Garrison, a joint UA base and its surrounding settlement, has gone dark. A response force has been dispatched to re-establish contact."
     platoonsGovfor:
-    - LACN
     - WEYU
-    - USCM
     - CMBCIU
     - RMC
     - VAIPO
     platoonsOpfor:
-    - UPP
     - HAZOPS
     defaultgovfor: USCM
     defaultopfor: UPP
@@ -28,38 +25,10 @@
     daycycleenabled: true
     thirdpartyinterval: 1800
     thirdparties:
-    - ICRCReliefParty
-    - TimeSharesSalesman
-    - NewsCrewThirdParty
-    - UPPGROM
-    - UPPGROMAlt
-    - UPPGROMAlt2
-    - USArmyTank
-    - UACGLostTeam
-    - LACNSniperteam
     - cultistThirdParty
-    - CMBInvestigationParty
-    - CMBInvestigationPartyAlt
     - cultistThirdPartyNoQueen
-    - ProfessorVonBandolier
-    - XenoParasiteRunnerParty
-    - ApeThirdParty
-    - IPIE
-    - IPIESynth
-    - WYHT
-    - WYPMCParty
-    - WYPMCPartyAlt
     - biomorphThirdParty
     - tribalThirdParty
-    - DrugSmuggler
-    - CMBParoleeTransport
-    - CMBParoleeTransportBig
-    - ForeignCrimeGang
-    - MigratingCivs
-    - MigratingCivsMedium
-    - MigratingCivsLarge
-    - MissionariesParty
-    - MissionariesPartyMedium
     threats:
     - XenoThreat
     - NeomorphsThreat

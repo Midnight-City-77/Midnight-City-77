@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: BotanistGear
   equipment:
@@ -8,13 +9,3 @@
   #storage:
     #back:
     #- Stuff
-
-- type: chameleonOutfit
-  id: BotanistChameleonOutfit
-  equipment:
-    head: ClothingHeadBandBotany
-    eyes: ClothingEyesGlassesCheapSunglasses
-    mask: ClothingMaskBreath
-    neck: ClothingNeckScarfStripedGreen
-    outerClothing: ClothingOuterApronBotanist
-    gloves: ClothingHandsGlovesLeather

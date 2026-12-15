@@ -1,10 +1,6 @@
 # The hijacked Working Joe's job. It reads as a colony Working Joe (name, access, radio, icon) but is not a
 # synthetic-whitelisted job: anyone may play it, with no whitelist, playtime or job gate. It is only reached
 # through the shipment's seats and ghost roles. Its tracker records every hijacked-Joe minute.
-- type: playTimeTracker
-  id: CMUJobHijackedJoe
-  isHumanoid: true
-
 - type: entity
   parent: BaseMindRoleAntag
   id: CMUMindRoleHijackedJoe

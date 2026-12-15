@@ -466,7 +466,6 @@
     slots:
       filter: # the whole slot again: a child's slot replaces the parent's
         name: filter
-        startingItem: CMUGasMaskFilterLasalle
         insertSound: /Audio/Items/screwdriver.ogg
         ejectSound: /Audio/Items/screwdriver.ogg
         whitelist:

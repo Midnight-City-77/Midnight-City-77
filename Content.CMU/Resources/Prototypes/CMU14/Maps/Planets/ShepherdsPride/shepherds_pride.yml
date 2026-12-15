@@ -12,13 +12,10 @@
     camouflage: Jungle
     announcement: "The wildlife reserve of Shepherds' Pride on the fringe of the Neroid Sector has gone silent. A response force has been dispatched to investigate."
     platoonsGovfor:
-    - LACN
-    - USCM
     - WEYU
     - CMBCIU
     - RMC
     platoonsOpfor:
-    - UPP
     - HAZOPS
     - VAIPO
     defaultgovfor: USCM
@@ -28,42 +25,9 @@
     daycycleenabled: true
     thirdpartyinterval: 1800
     thirdparties:
-    - FreelancersSurv
-    - USArmy
-    - USArmyAlt
-    - USArmyAlt2
-    - USArmyTank
-    - ICRCReliefParty
-    - TimeSharesSalesman
-    - NewsCrewThirdParty
-    - UACGLostTeam
-    - NSPAInvestigationParty
-    - LACNSniperteam
-    - RMCRRT
-    - USArmyArmored
     - cultistThirdParty
-    - CMBInvestigationParty
-    - CMBInvestigationPartyAlt
-    - XenoParasiteRunnerParty
-    - ApeThirdParty
-    - CarpInvasiveParty
-    - ProfessorVonBandolier
-    - IPIE
-    - IPIESynth
-    - WYHT
-    - WYPMCParty
-    - WYPMCPartyAlt
     - biomorphThirdParty
     - tribalThirdParty
-    - DrugSmuggler
-    - CMBParoleeTransport
-    - CMBParoleeTransportBig
-    - ForeignCrimeGang
-    - MigratingCivs
-    - MigratingCivsMedium
-    - MigratingCivsLarge
-    - MissionariesParty
-    - MissionariesPartyMedium
     threats:
     - XenoThreat
     - NeomorphsThreat

@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: ChiefEngineerGear
   equipment:
@@ -8,14 +9,3 @@
   storage:
     back:
     - Flash
-
-- type: chameleonOutfit
-  id: ChiefEngineerChameleonOutfit
-  hasMindShield: true
-  equipment:
-    head: ClothingHeadHatBeretEngineering
-    mask: ClothingMaskBreath
-    neck: ClothingNeckCloakCe
-    outerClothing: ClothingOuterWinterCE
-    gloves: ClothingHandsGlovesColorYellow
-    shoes: ClothingShoesBootsMagAdv

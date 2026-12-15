@@ -12,53 +12,18 @@
     camouflage: Urban
     announcement: "Fiorina 161, a Weyland-Yutani maximum security prison, has gone silent. A response force has been dispatched to investigate."
     platoonsGovfor:
-    - USCM
     - WEYU
     - VAIPO
     - RMC
     - CMBCIU
     - HAZOPS
-    platoonsOpfor:
-    - LACN
-    - UPP
+    platoonsOpfor: []
     defaultgovfor: WEYU
     defaultopfor: LACN
     govforinship: true
     opforinship: true
     daycycleenabled: false
     thirdparties:
-    - WYExecutivesSurv
-    - FreeCompanyRaidersSurv
-    - ProdigySurvLarge
-    - ProdigySurvMedium
-    - ProdigySurvSmall
-    - USArmy
-    - USArmyAlt
-    - USArmyAlt2
-    - USArmyTank
-    - WEYUSurvLarge
-    - WEYUSurvMedium
-    - WEYUSurvSmall
-    - CLFSurvsBig
-    - CLFSurvsMedium
-    - CLFSurvsSmall
-    - ICRCReliefParty
-    - TimeSharesSalesman
-    - UACGLostTeam
-    - NSPAInvestigationParty
-    - LACNSniperteam
-    - RMCRRT
-    - USArmyArmored
-    - CMBInvestigationParty
-    - CMBInvestigationPartyAlt
-    - XenoParasiteRunnerParty
-    - ApeThirdParty
-    - ProfessorVonBandolier
-    - IPIE
-    - IPIESynth
-    - WYHT
-    - WYPMCParty
-    - WYPMCPartyAlt
     - biomorphThirdParty
     # threats:
     # - XenoThreat # map has no threat spawn markers

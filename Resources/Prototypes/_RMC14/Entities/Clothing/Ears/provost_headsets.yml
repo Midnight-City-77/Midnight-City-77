@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   parent: RMCHeadsetShip
   id: RMCHeadsetProvost
   name: UNMC provost headset
@@ -20,15 +20,6 @@
   - type: RMCHeadset
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
-    defaultMode: ProvostTeamLeader
-    trackerModes:
-    - ProvostMarshal
-    - ProvostDeputyMarshal
-    - ProvostChiefInspector
-    - ProvostInspector
-    - ProvostTeamLeader
-    - ProvostAdvisor
-    - ChiefMilitaryPolice
+    trackerModes: []
     - MilitaryWarden
-
-    - ExecutiveOfficer
+    - MilitaryWarden

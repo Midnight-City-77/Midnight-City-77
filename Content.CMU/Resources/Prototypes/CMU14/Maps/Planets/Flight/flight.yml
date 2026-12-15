@@ -12,14 +12,11 @@
     camouflage: Urban
     announcement: "A nine-story mixed-use tower surrounded by an artificial cityscape has gone dark. A response force has been dispatched to investigate the circumstances."
     platoonsGovfor:
-    - LACN
     - CMBCIU
-    - USCM
     - WEYU
     - RMC
     - HAZOPS
     platoonsOpfor:
-    - UPP
     - VAIPO
     defaultgovfor: USCM
     defaultopfor: UPP
@@ -39,9 +36,6 @@
     - ApeThreatCF
     - CMUThreatWorkingJoesShipment
     thirdparties:
-    - USArmy
-    - USArmyAlt
-    - USArmyAlt2
    # - cultistThirdParty
     - biomorphThirdParty
     joboverrides: {}

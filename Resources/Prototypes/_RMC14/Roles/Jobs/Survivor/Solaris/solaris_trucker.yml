@@ -1,8 +1,0 @@
-- type: startingGear
-  parent: RMCGearSurvivorTrucker
-  id: RMCGearSurvivorSolarisTrucker
-  equipment:
-    eyes: RMCSunglassesBig
-    head: RMCHeadCapTruckerRed
-    jumpsuit: CMJumpsuitLiaisonBlack
-    # outerClothing: /obj/item/clothing/suit/storage/apron/overalls/red TODO RMC14: port this

@@ -80,9 +80,6 @@
       - id: AU14CoatUPP
       - id: AU14CoatUPPSenior
       - id: RMCBootsSPPFilled
-      - id: RuMCHeadKomisarCap
-      - id: RuMCHeadBeretMarien
-      - id: RuMCUPPNavalInfantryCapUshankaCommander
       - id: CMHeadCapSPPPeaked
       - id: RMCHeadCapSPPPolKomWhite
     - name: LACN Commander Apparel (only use your current faction)

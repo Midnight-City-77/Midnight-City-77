@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: StationEngineerGear
   equipment:
@@ -7,13 +8,3 @@
   #storage:
     #back:
     #- Stuff
-
-- type: chameleonOutfit
-  id: StationEngineerChameleonOutfit
-  equipment:
-    head: ClothingHeadHatHardhatYellow
-    mask: ClothingMaskBreath
-    neck: ClothingNeckScarfStripedOrange
-    outerClothing: ClothingOuterWinterEngi
-    gloves: ClothingHandsGlovesColorYellow
-    shoes: ClothingShoesBootsMag

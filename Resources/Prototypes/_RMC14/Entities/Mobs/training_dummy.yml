@@ -28,12 +28,6 @@
     - type: TacticalMapTracked
     - type: Vocal
 
-- type: startingGear
-  id: RMCGearTrainingDummy
-  equipment:
-    jumpsuit: JumpsuitMarine
-    shoes: CMBootsBlack
-
 - type: entity
   parent: MarkerBase
   id: SpawnRMCTrainingDummy
@@ -116,3 +110,9 @@
   table: !type:AllSelector
     children:
     - id: RMCTrainingDummy
+
+- type: startingGear
+  id: RMCGearTrainingDummy
+  equipment:
+    jumpsuit: JumpsuitMarine
+    shoes: CMBootsBlack

@@ -87,7 +87,7 @@
 
   - type: GrantSquadLeaderTracker
     defaultMode: LeaderPmc
-    trackerModes:
+    trackerModes: []
     - SupervisorWeYaExecutive
     - SupervisorWeYaSpecialist
     - DirectorPmc
@@ -107,7 +107,7 @@
       - CMEncryptionKeyWEYU
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes:
+    trackerModes: []
     - SquadLeader
     - FireteamLeader
 
@@ -137,7 +137,7 @@
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
     defaultMode: DirectorPmc
-    trackerModes:
+    trackerModes: []
     - DirectorPmc
     - LeaderPmc
     - CorporateLiaison
@@ -158,7 +158,7 @@
 
   - type: GrantSquadLeaderTracker
     defaultMode: LeaderGoon
-    trackerModes:
+    trackerModes: []
     - SupervisorWeYaExecutive
     - SupervisorWeYaSpecialist
     - SupervisorWeYa
@@ -193,7 +193,7 @@
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
     defaultMode: LeaderGoon
-    trackerModes:
+    trackerModes: []
     - SupervisorWeYa
     - LawyerWeYa
     - LeaderGoon
@@ -212,7 +212,7 @@
   - type: GrantMarineIcons
   - type: GrantSquadLeaderTracker
     defaultMode: FreelancerLeader
-    trackerModes:
+    trackerModes: []
     - FreelancerLeader
 
 - type: entity
@@ -245,7 +245,7 @@
     defaultChannel: UASOF
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes:
+    trackerModes: []
     - SquadLeader
     - FORECONCommandingOfficer
 
@@ -330,5 +330,5 @@
 
   - type: GrantSquadLeaderTracker
     defaultMode: MARSOCLeader
-    trackerModes:
+    trackerModes: []
     - MARSOCLeader

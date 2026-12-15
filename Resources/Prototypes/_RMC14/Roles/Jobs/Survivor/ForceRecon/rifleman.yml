@@ -1,6 +1,0 @@
-- type: jobIcon
-  parent: CMJobIconBase
-  id: RMCJobIconForeconRifleman
-  icon:
-    sprite: _RMC14/Interface/cm_job_icons.rsi
-    state: hudsquad_rifleman

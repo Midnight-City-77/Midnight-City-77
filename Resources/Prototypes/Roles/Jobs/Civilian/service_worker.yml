@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: ServiceWorkerGear
   equipment:
@@ -7,13 +8,3 @@
   #storage:
     #back:
     #- Stuff
-
-- type: chameleonOutfit
-  id: ServiceWorkerChameleonOutfit
-  equipment:
-    head: ClothingHeadHatBowlerHat
-    eyes: ClothingEyesGlassesSunglasses
-    mask: ClothingMaskGas
-    neck: ClothingNeckScarfStripedBrown
-    outerClothing: ClothingOuterVest
-    gloves: ClothingHandsGlovesColorBlack

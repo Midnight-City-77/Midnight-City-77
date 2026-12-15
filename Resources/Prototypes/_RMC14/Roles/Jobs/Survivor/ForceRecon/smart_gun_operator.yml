@@ -1,6 +1,0 @@
-- type: startingGear
-  parent: RMCGearForeconBase
-  id: RMCGearForeconSmartgunOperator
-  equipment:
-    belt: RMCBeltSmartGunOperatorPistolForeconFilled
-    back: RMCSatchelMarineForeconSurvivorSmartgunOperatorFill

@@ -13,13 +13,10 @@
     camouflage: Desert
     announcement: "The colony of Bosenmori Basho has transmitted an unknown distress call. According to an orbiting satellite, the colony's atmospheric filtration system has failed. Bosenmori Basho has a nitrogen rich atmosphere, all personnel deploying to the surface will need to bring the appropriate equipment."
     platoonsGovfor:
-    - LACN
-    - USCM
     - HAZOPS
     - RMC
     - CMBCIU
     platoonsOpfor:
-    - UPP
     - VAIPO
     defaultgovfor: USCM
     defaultopfor: VAIPO
@@ -30,10 +27,7 @@
     - XenoThreat
     thirdpartyinterval: 1800
     roundstartthirdpartiesonground: true # round-start survivors start at the map's third-party markers
-    thirdparties:
-    - IASFSurvBosenmori
-    - IASFSurvBosenmoriPilot
-    - CMUBosenmoriColonists
+    thirdparties: []
     jobScalingFof: DefaultGovforOpforScale
     jobScalingIns: DefaultInsurgencyScale
 

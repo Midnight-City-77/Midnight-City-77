@@ -1,14 +1,5 @@
+
 - type: startingGear
   id: DoctorGear
   equipment:
     ears: ClothingHeadsetMedical
-
-- type: chameleonOutfit
-  id: MedicalDoctorChameleonOutfit
-  equipment:
-    head: ClothingHeadNurseHat
-    eyes: ClothingEyesHudMedical
-    mask: ClothingMaskSterile
-    neck: ClothingNeckStethoscope
-    outerClothing: ClothingOuterCoatLab
-    gloves: ClothingHandsGlovesLatex

@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: WardenGear
   equipment:
@@ -9,16 +10,3 @@
     back:
     - Flash
     - MagazinePistol
-
-- type: chameleonOutfit
-  id: WardenChameleonOutfit
-  hasMindShield: true
-  equipment:
-    head: ClothingHeadHatWarden
-    mask: ClothingMaskGasSecurity
-    outerClothing: ClothingOuterCoatWarden
-    jumpsuit: ClothingUniformJumpsuitWarden
-    neck: Dinkystar
-    belt: ClothingBeltSecurity
-    gloves: ClothingHandsGlovesCombat
-    shoes: ClothingShoesBootsJack

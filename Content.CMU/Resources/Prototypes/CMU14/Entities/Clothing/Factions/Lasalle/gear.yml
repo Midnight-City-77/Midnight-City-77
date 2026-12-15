@@ -12,9 +12,8 @@
   - type: Item
     sprite: CMU14/Objects/Lasalle/CMUEncryptionKeyLasalle.rsi
   - type: EncryptionKey
-    channels:
-    - CMULasalle
-    defaultChannel: CMULasalle
+    channels: []
+    defaultChannel: Colony
 
 - type: entity
   parent: CMHeadsetColony

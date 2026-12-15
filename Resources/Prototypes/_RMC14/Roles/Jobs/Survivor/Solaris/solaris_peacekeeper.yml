@@ -1,7 +1,0 @@
-- type: startingGear
-  parent: RMCGearSurvivorSecurity
-  id: RMCGearSurvivorSolarisILRCPeacekeeper
-  equipment:
-    jumpsuit: RMCJumpsuitRiotControl
-    outerClothing: RMCArmorVest
-    head: RMCHeadBeretOfficerHos

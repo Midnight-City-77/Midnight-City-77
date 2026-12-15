@@ -1,8 +1,0 @@
-- type: playTimeTracker
-  id: CMJobPVEHospitalCorpsman
-  isHumanoid: true
-
-- type: startingGear
-  id: RMCGearPVEHospitalCorpsman
-  equipment:
-    id: RMCDogtagPVEHospitalCorpsman

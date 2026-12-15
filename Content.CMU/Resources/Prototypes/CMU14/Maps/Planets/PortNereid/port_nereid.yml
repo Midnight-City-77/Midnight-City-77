@@ -12,13 +12,10 @@
     camouflage: Jungle
     announcement: "Port Nereid, the waterport and transit hub on LV-109 'Elgin's Folly', has gone silent. A response force has been dispatched to investigate the blackout."
     platoonsGovfor:
-    - LACN
-    - USCM
     - RMC
     - HAZOPS
     - CMBCIU
     platoonsOpfor:
-    - UPP
     - WEYU
     - VAIPO
     defaultgovfor: HAZOPS
@@ -41,33 +38,6 @@
     thirdpartyinterval: 1800
     roundstartthirdpartiesonground: true # round-start survivors start at the map's third-party markers
     thirdparties:
-    - FreeCompanyRaidersSurv
-    - ProdigySurvLarge
-    - ProdigySurvMedium
-    - ProdigySurvSmall
-    - WEYUSurvLarge
-    - WEYUSurvMedium
-    - WEYUSurvSmall
-    - CLFSurvsBig
-    - CLFSurvsMedium
-    - CLFSurvsSmall
-    - FORECON
-    - FORECONAlt
-    - FORECONAlt2
-    - USArmyTank
-    - ICRCReliefParty
-    - TimeSharesSalesman
-    - UACGLostTeam
-    - NSPAInvestigationParty
-    - LACNSniperteam
-    - ProfessorVonBandolier
-    - XenoParasiteRunnerParty
-    - ApeThirdParty
-    - IPIE
-    - IPIESynth
-    - WYHT
-    - WYPMCParty
-    - WYPMCPartyAlt
     - biomorphThirdParty
     joboverrides: {}
     jobScalingFof: DefaultGovforOpforScale

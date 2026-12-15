@@ -1,15 +1,6 @@
+
 - type: startingGear
   id: ChemistGear
   equipment:
     id: ChemistryPDA
     ears: ClothingHeadsetMedical
-
-- type: chameleonOutfit
-  id: ChemistChameleonOutfit
-  equipment:
-    head: ClothingHeadHatBeretMedic
-    eyes: ClothingEyesGlassesChemical
-    mask: ClothingMaskSterile
-    neck: ClothingNeckStethoscope
-    outerClothing: ClothingOuterCoatLabChem
-    gloves: ClothingHandsGlovesLatex

@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: CaptainGear
   equipment:
@@ -10,12 +11,3 @@
     back:
     - Flash
     # - StationCharter
-
-- type: chameleonOutfit
-  id: CaptainChameleonOutfit
-  hasMindShield: true
-  equipment:
-    head: ClothingHeadHatCapcap
-    eyes: ClothingEyesGlassesCommand
-    mask: ClothingMaskGasCaptain
-    neck: ClothingNeckCloakCap

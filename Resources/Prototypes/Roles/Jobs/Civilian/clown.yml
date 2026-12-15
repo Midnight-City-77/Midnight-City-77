@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: ClownGear
   equipment:
@@ -12,12 +13,3 @@
     back:
     - RubberStampClown
     - CrayonRainbow
-
-- type: chameleonOutfit
-  id: ClownChameleonOutfit
-  equipment:
-    head: ClothingHeadHatXmasCrown
-    eyes: ClothingEyesGlassesCheapSunglasses
-    neck: ClothingHeadHatFlowerWreath
-    outerClothing: ClothingOuterClownPriest
-    gloves: ClothingHandsGlovesColorYellowBudget

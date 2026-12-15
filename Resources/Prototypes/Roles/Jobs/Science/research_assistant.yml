@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: ResearchAssistantGear
   equipment:
@@ -8,13 +9,3 @@
   #storage:
     #back:
     #- Stuff
-
-- type: chameleonOutfit
-  id: ResearchAssistantChameleonOutfit
-  equipment:
-    head: ClothingHeadHatCardborg
-    eyes: ClothingEyesGlasses
-    mask: ClothingMaskGas
-    neck: ClothingNeckScarfStripedPurple
-    outerClothing: ClothingOuterCoatLab
-    gloves: ClothingHandsGlovesLatex

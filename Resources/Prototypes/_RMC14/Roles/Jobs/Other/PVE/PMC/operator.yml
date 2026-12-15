@@ -1,7 +1,0 @@
-- type: startingGear
-  id: RMCJobPMCOperatorPVE
-  equipment:
-    id: RMCIDCardPMC
-
-- type: playTimeTracker
-  id: CMJobPMCOperativePVE

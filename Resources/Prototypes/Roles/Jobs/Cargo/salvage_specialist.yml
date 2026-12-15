@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: SalvageSpecialistGear
   equipment:
@@ -7,13 +8,3 @@
   #storage:
     #back:
     #- Stuff
-
-- type: chameleonOutfit
-  id: SalvageSpecialistChameleonOutfit
-  equipment:
-    head: ClothingHeadHatCargosoft
-    eyes: ClothingEyesGlassesCheapSunglasses
-    mask: ClothingMaskGasExplorer
-    outerClothing: ClothingOuterWinterMiner
-    neck: ClothingNeckScarfStripedBrown
-    gloves: ClothingHandsGlovesColorBlack

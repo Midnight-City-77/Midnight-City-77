@@ -12,15 +12,12 @@
     camouflage: Urban
     announcement: "A crime wave has engulfed Chances Claim, a Weyland-Yutani administered mining colony on LV-522. A response force has been dispatched to restore order."
     platoonsGovfor:
-    - USCM
     - WEYU
     - VAIPO
     - RMC
     - CMBCIU
     - HAZOPS
-    platoonsOpfor:
-    - LACN
-    - UPP
+    platoonsOpfor: []
     defaultgovfor: RMC
     defaultopfor: UPP
     govforinship: true
@@ -28,32 +25,6 @@
     daycycleenabled: false
     thirdpartyinterval: 1800
     thirdparties:
-    - CLFCellReinforcementsSurv
-    - FreeCompanyRaidersSurv
-    - ProdigySurvLarge
-    - ProdigySurvMedium
-    - ProdigySurvSmall
-    - USArmy
-    - USArmyAlt
-    - USArmyAlt2
-    - USArmyTank
-    - ICRCReliefParty
-    - TimeSharesSalesman
-    - UACGLostTeam
-    - NSPAInvestigationParty
-    - LACNSniperteam
-    - RMCRRT
-    - USArmyArmored
-    - CMBInvestigationParty
-    - CMBInvestigationPartyAlt
-    - XenoParasiteRunnerParty
-    - ApeThirdParty
-    - ProfessorVonBandolier
-    - IPIE
-    - IPIESynth
-    - WYHT
-    - WYPMCParty
-    - WYPMCPartyAlt
     - biomorphThirdParty
     threats:
     - XenoThreat

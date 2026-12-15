@@ -13,13 +13,10 @@
     camouflage: Urban
     announcement: "The metropolitan district of Hybrisa on LV-759, Three World Empire territory, has gone silent. A response force has been dispatched to investigate."
     platoonsGovfor:
-    - USCM
-    - UPP
     - RMC
     - WEYU
     - HAZOPS
     platoonsOpfor:
-    - LACN
     - CMBCIU
     - VAIPO
     defaultgovfor: RMC
@@ -39,31 +36,6 @@
     # - TribalsThreatCF # map has no threat spawn markers
     # - ApeThreatCF # map has no threat spawn markers
     thirdparties:
-    - IASFSurvLarge
-    - IASFSurvMedium
-    - IASFSurvSmall
-    - WEYUSurvLarge
-    - WEYUSurvMedium
-    - WEYUSurvSmall
-    - CLFSurvsBig
-    - CLFSurvsMedium
-    - CLFSurvsSmall
-    - USArmy
-    - USArmyAlt
-    - USArmyAlt2
-    - ICRCReliefParty
-    - TimeSharesSalesman
-    - LACNSniperteam
-    - RMCRRT
-    - USArmyArmored
-    - ProfessorVonBandolier
-    - XenoParasiteRunnerParty
-    - ApeThirdParty
-    - IPIE
-    - IPIESynth
-    - WYHT
-    - WYPMCParty
-    - WYPMCPartyAlt
     - biomorphThirdParty
     joboverrides: {}
     jobScalingFof: DefaultGovforOpforScale

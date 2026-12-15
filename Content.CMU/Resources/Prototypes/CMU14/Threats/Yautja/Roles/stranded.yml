@@ -1,10 +1,4 @@
 # cmss13 /datum/job/antag/pred_surv/stranded and /datum/equipment_preset/yautja/stranded
-- type: startingGear
-  id: CMUYautjaStrandedSpawnGear
-  equipment:
-    ears: CMUYautjaStrandedCommunicator
-    gloves: CMUYautjaBracer
-
 - type: playTimeTracker
   id: CMUYautjaStranded
 
@@ -59,3 +53,9 @@
     interfaces:
       enum.DialogUiKey.Key:
         type: DialogBui
+
+- type: startingGear
+  id: CMUYautjaStrandedSpawnGear
+  equipment:
+    ears: CMUYautjaStrandedCommunicator
+    gloves: CMUYautjaBracer

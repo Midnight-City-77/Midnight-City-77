@@ -1,9 +1,0 @@
-- type: startingGear
-  parent: RMCGearSurvivorEngineer
-  id: RMCGearSurvivorShivasEngineer
-  equipment:
-    head: RMCHeadUshanka
-    mask: CMMaskCoif
-    outerClothing: RMCCoatSnowSurvivorYellow
-    shoes: RMCShoesSnow
-    jumpsuit: CMJumpsuitLiaisonBlack

@@ -24,10 +24,6 @@ public sealed partial class CMURequisitionsStockConsoleComponent : Component
     [DataField]
     public int CommandMaxSlipItems = 15;
 
-    /// <summary>The jobs that count as command staff for <see cref="CommandMaxSlipItems"/>.</summary>
-    [DataField]
-    public EntProtoId CommandJobGroup = "CMUJobsMilitaryCommand";
-
     [DataField]
     public EntProtoId SlipPrototype = "CMUPaperRequisitionSlip";
 

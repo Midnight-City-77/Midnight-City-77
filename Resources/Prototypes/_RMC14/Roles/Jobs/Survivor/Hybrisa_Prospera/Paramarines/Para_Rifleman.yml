@@ -1,6 +1,0 @@
-- type: jobIcon
-  parent: CMJobIconBase
-  id: RMCJobIconParamarine
-  icon:
-    sprite: _RMC14/Interface/cm_job_icons.rsi
-    state: para_rifleman

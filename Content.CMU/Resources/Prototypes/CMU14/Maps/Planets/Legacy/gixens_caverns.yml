@@ -12,15 +12,12 @@
     camouflage: Desert
     announcement: "All contact has been lost with the subterranean settlement of Gixens Caverns. A response force has been dispatched into the depths."
     platoonsGovfor:
-    - LACN
     - HAZOPS
     - VAIPO
     - RMC
     platoonsOpfor:
-    - USCM
     - WEYU
     - CMBCIU
-    - UPP
     defaultgovfor: HAZOPS
     defaultopfor: CMBCIU
     govforinship: true

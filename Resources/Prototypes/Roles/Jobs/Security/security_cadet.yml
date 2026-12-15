@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: SecurityCadetGear
   equipment:
@@ -12,14 +13,3 @@
     back:
     - Flash
     - MagazinePistol
-
-- type: chameleonOutfit
-  id: SecurityCadetChameleonOutfit
-  hasMindShield: true
-  equipment:
-    head: ClothingHeadHelmetBasic
-    eyes: ClothingEyesHudSecurity
-    mask: ClothingMaskGasSecurity
-    neck: ClothingNeckScarfStripedRed
-    belt: ClothingBeltSecurity
-    gloves: ClothingHandsGlovesColorBlack

@@ -4,10 +4,9 @@
   components:
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes:
+    trackerModes: []
     - SquadLeader
     - FireteamLeader
-    - SeniorEnlistedAdvisor
     - PrimaryLandingZone
   - type: HeadsetAutoSquad
 
@@ -43,8 +42,7 @@
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes:
-    - ExecutiveOfficer
+    trackerModes: []
     - SquadLeader
     - FireteamLeader
     - PrimaryLandingZone
@@ -119,8 +117,7 @@
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes:
-    - ExecutiveOfficer
+    trackerModes: []
     - SquadLeader
     - FireteamLeader
     - PrimaryLandingZone
@@ -195,8 +192,7 @@
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes:
-    - ExecutiveOfficer
+    trackerModes: []
     - SquadLeader
     - FireteamLeader
     - PrimaryLandingZone
@@ -271,8 +267,7 @@
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes:
-    - ExecutiveOfficer
+    trackerModes: []
     - SquadLeader
     - FireteamLeader
     - PrimaryLandingZone
@@ -361,8 +356,7 @@
     radioTextIncrease: 2
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes:
-    - ExecutiveOfficer
+    trackerModes: []
     - SquadLeader
     - FireteamLeader
     - PrimaryLandingZone
@@ -437,8 +431,7 @@
     radioTextIncrease: 2
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes:
-    - ExecutiveOfficer
+    trackerModes: []
     - SquadLeader
     - FireteamLeader
     - PrimaryLandingZone
@@ -484,7 +477,7 @@
     sprite: _RMC14/Objects/Clothing/Ears/headset_onmob.rsi
   - type: GrantSquadLeaderTracker
     defaultMode: SectionSergeant
-    trackerModes:
+    trackerModes: []
     - SectionSergeant
     - PVESquadLeader
     - PrimaryLandingZone

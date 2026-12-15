@@ -1,24 +1,5 @@
 # Bases that the deleted job content used to define and other content still inherits.
 
-- type: npcFaction
-  id: THREAT
-  hostile:
-  - GOVFOR
-  - OPFOR
-  - CLF
-  - AUColonist # covers Civilian via inheritance
-  - CMUYautja
-  - CMUAPE
-  - Biomorph
-  - RMCXeno
-  - SimpleNeutral # small hosts (e.g. neutral monkeys to be targeted by acehuggers)
-  - UNMC # legacy
-  - NanoTrasen # legacy
-  - SPP # legacy
-  - Halcyon # legacy
-  - TSE # legacy
-  - WeYa # legacy
-
 - type: entity
   parent: CMMobHuman
   id: CMUBaseMobSpeciesFreelancers
@@ -155,4 +136,3 @@
       - AU14StampJoe
   inhand:
   - TrashBag
-

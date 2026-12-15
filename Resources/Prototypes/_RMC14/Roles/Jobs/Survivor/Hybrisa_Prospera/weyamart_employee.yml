@@ -1,8 +1,0 @@
-- type: startingGear
-  parent: RMCGearSurvivorBase
-  id: RMCGearSurvivorHybrisaWeyamartEmployee
-  equipment:
-    head: RMCHeadCapWeyamart
-    jumpsuit: RMCJumpsuitWeyamart
-    outerClothing: RMCHazardVestWeyamart
-    shoes: RMCShoesLaceup

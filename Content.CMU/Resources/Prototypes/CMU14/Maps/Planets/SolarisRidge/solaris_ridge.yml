@@ -12,14 +12,12 @@
     camouflage: Desert
     announcement: "The desert colony of Solaris Ridge on LV-1413 has gone silent. A response force has been dispatched to investigate the blackout."
     platoonsGovfor:
-    - USCM
     - WEYU
     - RMC
     - CMBCIU
     - HAZOPS
     - VAIPO
-    platoonsOpfor:
-    - UPP
+    platoonsOpfor: []
     defaultgovfor: HAZOPS
     defaultopfor: UPP
     govforinship: true
@@ -27,18 +25,7 @@
     daycycleenabled: false
     thirdpartyinterval: 1800
     roundstartthirdpartiesonground: true # round-start survivors start at the map's third-party markers
-    thirdparties:
-    - WYExecutivesSurv
-    - DiplomaticAttachesSurv
-    - ProdigySurvLarge
-    - ProdigySurvMedium
-    - ProdigySurvSmall
-    - WEYUSurvLarge
-    - WEYUSurvMedium
-    - WEYUSurvSmall
-    - CLFSurvsBig
-    - CLFSurvsMedium
-    - CLFSurvsSmall
+    thirdparties: []
     threats:
     - XenoThreat
     - NeomorphsThreat

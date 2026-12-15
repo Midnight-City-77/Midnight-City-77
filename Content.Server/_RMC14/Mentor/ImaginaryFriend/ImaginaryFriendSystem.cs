@@ -44,8 +44,8 @@ public sealed partial class ImaginaryFriendSystem : SharedImaginaryFriendSystem
     private static readonly EntProtoId ImaginaryFriendPrototype = "RMCImaginaryFriendHumanoid";
     private static readonly EntProtoId XenoImaginaryFriendPrototype = "RMCImaginaryFriendXeno";
 
-    private static readonly string ImaginaryFriendJobPrototype = "AU14JobGOVFORadvisor";
-    private static readonly ProtoId<StartingGearPrototype> ImaginaryFriendGear = "AU14GearImaginaryAdvisor";
+    private static readonly string ImaginaryFriendJobPrototype = "MCCivilian";
+    private static readonly ProtoId<StartingGearPrototype> ImaginaryFriendGear = "MCGearCivilian";
     private static readonly ProtoId<StartingGearPrototype> XenoImaginaryFriendGear = "RMCMobXippyGear";
 
     public override void Initialize()

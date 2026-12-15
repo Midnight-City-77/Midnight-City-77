@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: AtmosphericTechnicianGear
   equipment:
@@ -8,12 +9,3 @@
   #storage:
     #back:
     #- Stuff
-
-- type: chameleonOutfit
-  id: AtmosphericTechnicianChameleonOutfit
-  equipment:
-    head: ClothingHeadHelmetAtmosFire
-    mask: ClothingMaskGasAtmos
-    neck: ClothingNeckScarfStripedLightBlue
-    outerClothing: ClothingOuterSuitAtmosFire
-    gloves: ClothingHandsGlovesColorYellow

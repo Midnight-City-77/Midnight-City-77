@@ -12,15 +12,12 @@
     camouflage: Desert
     announcement: "Kutjevo Biolab, a Weyland-Yutani level three biohazard containment and research facility, has gone silent. A response force has been dispatched to investigate the blackout."
     platoonsGovfor:
-    - USCM
     - WEYU
     - RMC
     - CMBCIU
     - HAZOPS
     - VAIPO
-    platoonsOpfor:
-    - LACN
-    - UPP
+    platoonsOpfor: []
     defaultgovfor: USCM
     defaultopfor: LACN
     govforinship: true
@@ -28,36 +25,6 @@
     daycycleenabled: false
     thirdpartyinterval: 1800
     thirdparties:
-    - FreeCompanyRaiders
-    - CLFCellReinforcementsSurv
-    - DiplomaticAttachesSurv
-    - ProdigySurvLarge
-    - ProdigySurvMedium
-    - ProdigySurvSmall
-    - USArmy
-    - USArmyAlt
-    - USArmyAlt2
-    - USArmyTank
-    - WEYUSurvLarge
-    - WEYUSurvMedium
-    - WEYUSurvSmall
-    - CLFSurvsBig
-    - CLFSurvsMedium
-    - CLFSurvsSmall
-    - ICRCReliefParty
-    - TimeSharesSalesman
-    - UACGLostTeam
-    - NSPAInvestigationParty
-    - LACNSniperteam
-    - RMCRRT
-    - USArmyArmored
-    - CMBInvestigationParty
-    - CMBInvestigationPartyAlt
-    - XenoParasiteRunnerParty
-    - ApeThirdParty
-    - ProfessorVonBandolier
-    - WYPMCParty
-    - WYPMCPartyAlt
     - biomorphThirdParty
     threats:
     - XenoThreat

@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: MusicianGear
   equipment:
@@ -8,12 +9,3 @@
   #storage:
     #back:
     #- Stuff
-
-- type: chameleonOutfit
-  id: MusicianChameleonOutfit
-  equipment:
-    head: ClothingHeadHatTophat
-    mask: ClothingMaskBreath
-    neck: ClothingMultipleHeadphones
-    outerClothing: ClothingOuterWinterMusician
-    gloves: ClothingHandsGlovesColorBlack

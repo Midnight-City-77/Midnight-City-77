@@ -1,8 +1,0 @@
-- type: playTimeTracker
-  id: CMJobPVESquadLeader
-  isHumanoid: true
-
-- type: startingGear
-  id: RMCGearPVESquadLeader
-  equipment:
-    id: RMCDogtagPVESquadLeader

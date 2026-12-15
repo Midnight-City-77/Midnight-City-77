@@ -449,8 +449,6 @@
       amount: 2
     - id: CMUMaskGasLasalle
       amount: 2
-    - id: CMUGasMaskFilterLasalle
-      amount: 2
     - id: CMUGlovesChemical
       amount: 2
     - id: CMUShoesSterile

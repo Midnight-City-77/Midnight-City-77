@@ -362,7 +362,7 @@
     - enum.JukeboxUiKey.Key # CMU14
   - type: RMCActiveInputMover
   - type: HiveTracker
-    trackerModes:
+    trackerModes: []
     - Queen
     - HiveLeader
     - Tunnel

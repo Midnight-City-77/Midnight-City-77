@@ -1,9 +1,0 @@
-- type: entity
-  parent: RMCSurvivorPresetForecon
-  id: RMCSurvivorPresetForeconSquadLead
-  name: forecon squad leader survivor preset
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: EntityPreset
-    primaryWeapons:
-    - [ WeaponShotgunM42A2, RMCBoxShotgunSlugs ]

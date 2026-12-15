@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: JanitorGear
   equipment:
@@ -8,23 +9,3 @@
   #storage:
     #back:
     #- Stuff
-
-- type: startingGear
-  id: JanitorMaidGear
-  equipment:
-    jumpsuit: ClothingUniformJumpskirtJanimaid
-    id: JanitorPDA
-    gloves: ClothingHandsGlovesJanitor
-    head: ClothingHeadHatCatEars
-    ears: ClothingHeadsetService
-    belt: ClothingBeltJanitorFilled
-
-- type: chameleonOutfit
-  id: JanitorChameleonOutfit
-  equipment:
-    head: ClothingHeadHatPurplesoft
-    eyes: ClothingEyesGlassesCheapSunglasses
-    mask: ClothingMaskGas
-    neck: ClothingNeckScarfStripedPurple
-    outerClothing: ClothingOuterWinterJani
-    gloves: ClothingHandsGlovesJanitor

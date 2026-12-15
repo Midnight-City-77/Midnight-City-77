@@ -127,12 +127,11 @@
       - CMUEncryptionKeyOpforMedical
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes:
+    trackerModes: []
     - SquadLeader
     - FireteamLeader
     - BattleBuddy
     - PrimaryLandingZone
-    - OpforSeniorEnlistedAdvisor
 
 - type: entity
   parent: AU14HeadsetOpforMarine

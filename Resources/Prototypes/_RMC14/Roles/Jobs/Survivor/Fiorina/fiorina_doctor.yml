@@ -1,7 +1,0 @@
-- type: startingGear
-  parent: RMCGearSurvivorDoctor
-  id: RMCGearSurvivorFiorinaDoctor
-  equipment:
-    jumpsuit: RMCScrubsLightBlue
-    head: ArmorHelmetPMC # TODO RMC14: W-Y armored cap resprite?
-    ears: RMCHeadsetDistressWeYa

@@ -26,14 +26,12 @@
     - scenarioName: lasalle_merc
       scenarioProbability: 0.25
     platoonsGovfor:
-    - USCM
     - WEYU
     - RMC
     - CMBCIU
     - HAZOPS
     - CMBCIU
-    platoonsOpfor:
-    - UPP
+    platoonsOpfor: []
     defaultgovfor: HAZOPS
     defaultopfor: UPP
     govforinship: true
@@ -46,18 +44,9 @@
     # Leave either out to use the server's cmu.survivor_joe settings.
     survivorjoes: true
     survivorjoehostilechance: 0.5
-    thirdparties:
-    - CMULasalleSurvLarge
-    - CMULasalleSurvMedium
-    - CMULasalleSurvSmall
-    - FreeCompanyRaiders
-    - NSPAInvestigationParty
-    - ProfessorVonBandolier
+    thirdparties: []
     # either at round start or 30 minutes in.
-    rarethirdparties:
-    - party: ProfessorVonBandolier
-      chance: 0.2
-      arrivals: [ 0s, 30m ]
+    rarethirdparties: []
     threats:
     - XenoThreat
     - NeomorphsThreat

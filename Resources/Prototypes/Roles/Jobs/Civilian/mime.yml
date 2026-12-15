@@ -1,15 +1,3 @@
-- type: startingGear
-  id: MimeGear
-  equipment:
-    gloves: ClothingHandsGlovesColorWhite
-    shoes: ClothingShoesColorWhite
-    id: MimePDA
-    pocket1: CrayonMime
-    ears: ClothingHeadsetService
-  storage:
-    back:
-    - RubberStampMime
-
 - type: entity
   parent: BaseAction
   id: ActionMimeInvisibleWall
@@ -26,10 +14,14 @@
   - type: InstantAction
     event: !type:InvisibleWallActionEvent
 
-- type: chameleonOutfit
-  id: MimeChameleonOutfit
+- type: startingGear
+  id: MimeGear
   equipment:
-    head: ClothingHeadHatMimesoft
-    eyes: ClothingEyesGlassesCheapSunglasses
-    neck: ClothingNeckScarfStripedZebra
-    outerClothing: ClothingOuterWinterMime
+    gloves: ClothingHandsGlovesColorWhite
+    shoes: ClothingShoesColorWhite
+    id: MimePDA
+    pocket1: CrayonMime
+    ears: ClothingHeadsetService
+  storage:
+    back:
+    - RubberStampMime

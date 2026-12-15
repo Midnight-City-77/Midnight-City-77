@@ -13,11 +13,8 @@
     camouflage: Jungle
     announcement: "A distress signal has been received from New Varadero, an island research station and mining outpost run by the Latin American branch of the Colonial Administration. A response force has been dispatched to investigate."
     platoonsGovfor:
-    - USCM
     - RMC
-    - LACN
     platoonsOpfor:
-    - UPP
     - VAIPO
     defaultgovfor: LACN
     defaultopfor: UPP

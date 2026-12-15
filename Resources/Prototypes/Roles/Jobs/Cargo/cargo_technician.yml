@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: CargoTechGear
   equipment:
@@ -6,13 +7,3 @@
   #storage:
     #back:
     #- Stuff
-
-- type: chameleonOutfit
-  id: CargoTechnicianChameleonOutfit
-  equipment:
-    head: ClothingHeadHatCargosoft
-    eyes: ClothingEyesGlassesCheapSunglasses
-    mask: ClothingMaskBreath
-    outerClothing: ClothingOuterWinterCargo
-    neck: ClothingNeckScarfStripedBrown
-    gloves: ClothingHandsGlovesFingerless

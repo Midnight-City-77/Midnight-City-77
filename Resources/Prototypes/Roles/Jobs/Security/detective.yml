@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: DetectiveGear
   equipment:
@@ -10,12 +11,3 @@
     - Flash
     - ForensicPad
     - ForensicScanner
-
-- type: chameleonOutfit
-  id: DetectiveChameleonOutfit
-  hasMindShield: true
-  equipment:
-    head: ClothingHeadHatFedoraBrown
-    mask: ClothingMaskGasSecurity
-    neck: ClothingNeckTieDet
-    gloves: ClothingHandsGlovesForensic

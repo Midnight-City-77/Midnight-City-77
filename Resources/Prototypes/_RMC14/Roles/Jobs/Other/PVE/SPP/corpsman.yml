@@ -1,7 +1,0 @@
-- type: startingGear
-  id: RMCJobSPPCorpsmanPVEGear
-  equipment:
-    id: RMCIDSPP
-
-- type: playTimeTracker
-  id: RMCJobSPPCorpsmanPVE

@@ -1,4 +1,3 @@
-# Best job.
 
 - type: startingGear
   id: CMOGear
@@ -8,14 +7,3 @@
   storage:
     back:
     - Flash
-
-- type: chameleonOutfit
-  id: ChiefMedicalOfficerChameleonOutfit
-  hasMindShield: true
-  equipment:
-    head: ClothingHeadHatBeretCmo
-    eyes: ClothingEyesHudMedical
-    mask: ClothingMaskSterile
-    neck: ClothingCloakCmo
-    outerClothing: ClothingOuterCoatLabCmo
-    gloves: ClothingHandsGlovesNitrile

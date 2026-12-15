@@ -18,23 +18,6 @@
       settings: short
     rules: cm-cultist-rules
 
-- type: startingGear
-  id: AU14GearCultist
-  equipment:
-    id: AU14IDCardColonyColonist
-    outerClothing: ClothingOuterRobesCult
-    jumpsuit: CMJumpsuitColonist
-    shoes: CMBootsBrownFilled
-    back: AU14CultistSatchelBlack
-    head: ClothingHeadHatHoodCulthood
-    pocket1: AU14PouchIFAKFill
-    pocket2: RMCFlashlight
-  inhand:
-  - AU14PortableVendorCultist
-  storage:
-    back:
-    - XenoEgg
-
 - type: entity
   parent: BaseMindRoleAntag
   id: MindRoleCultist
@@ -64,7 +47,3 @@
   setPreference: false
   objective: roles-antag-cultist-objective
   isCM: true
-
-- type: playTimeTracker
-  id: AU14JobCultist
-  isHumanoid: true

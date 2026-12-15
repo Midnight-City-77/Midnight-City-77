@@ -1,8 +1,0 @@
-- type: playTimeTracker
-  id: CMJobPVESectionSergeant
-  isHumanoid: true
-
-- type: startingGear
-  id: RMCGearPVESectionSergeant
-  equipment:
-    id: RMCDogtagPVESectionSergeant

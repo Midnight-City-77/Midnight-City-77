@@ -1,9 +1,0 @@
-- type: startingGear
-  parent: RMCGearSurvivorGoon
-  id: RMCGearSurvivorKutjevoGoon
-  equipment:
-    eyes: RMCGogglesKutjevo
-    head: RMCArmorHelmetPMCKutjevoSecurity
-    mask: RMCMaskKutjevoRespirator
-    jumpsuit: RMCJumpsuitVeteranPMCKutjevo
-    ears: RMCHeadsetDistressWeYa

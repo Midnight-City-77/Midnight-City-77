@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: PsychologistGear
   equipment:
@@ -7,14 +8,3 @@
   storage:
     back:
     - RubberStampPsychologist
-
-- type: chameleonOutfit
-  id: PsychologistChameleonOutfit
-  equipment:
-    head: ClothingHeadHatBeretMedic
-    eyes: ClothingEyesHudMedical
-    mask: ClothingMaskSterile
-    outerClothing: ClothingOuterCoatLab
-    neck: ClothingNeckStethoscope
-    belt: ClothingBeltMedical
-    gloves: ClothingHandsGlovesLatex

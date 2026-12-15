@@ -250,10 +250,6 @@
             amount: 2
             points: 8
             max: 2
-          - id: RuMCWeaponShotgunMR35
-            amount: 2
-            points: 10
-            max: 2
           - id: RMCWeaponRifleAK4047
             amount: 1
             points: 12

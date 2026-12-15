@@ -13,11 +13,8 @@
     announcement: "The Octanis Research Complex and attached colony of Hope's Retreat on charted exoplanet JE-1758 have gone silent, investigate the cause of this communications blackout."
     platoonsGovfor:
     - WEYU
-    - USCM
     - RMC
     - CMBCIU
-    - LACN
-    - UPP
     platoonsOpfor:
     - HAZOPS
     - VAIPO
@@ -28,36 +25,8 @@
     daycycleenabled: false
     thirdpartyinterval: 1800
     thirdparties:
-    - FreeCompanyRaiders
-    - USArmy
-    - USArmyAlt
-    - USArmyAlt2
-    - USArmyTank
-    - USArmyArmored
-    - ICRCReliefParty
-    - TimeSharesSalesman
-    - UACGLostTeam
-    - NSPAInvestigationParty
-    - LACNSniperteam
-    - RMCRRT
-    - UPPGROM
-    - UPPGROMAlt
     - cultistThirdParty
-    - CMBInvestigationParty
-    - CMBInvestigationPartyAlt
-    - XenoParasiteRunnerParty
-    - IPIE
-    - IPIESynth
-    - WYHT
-    - WYPMCParty
-    - WYPMCPartyAlt
     - biomorphThirdParty
-    - IASFSurvLarge
-    - IASFSurvMedium
-    - IASFSurvSmall
-    - WEYUSurvLarge
-    - WEYUSurvMedium
-    - WEYUSurvSmall
     threats:
     - XenoThreat
     - NeomorphsThreat

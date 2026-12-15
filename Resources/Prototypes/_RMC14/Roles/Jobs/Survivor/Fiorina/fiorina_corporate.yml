@@ -1,8 +1,0 @@
-- type: startingGear
-  parent: RMCGearSurvivorCorporate
-  id: RMCGearSurvivorFiorinaCorporateLiaison
-  equipment:
-    jumpsuit: CMJumpsuitLiaison
-    eyes: RMCHipsterGlasses
-    outerClothing: RMCArmorVestWeYa
-    shoes: RMCShoesLaceupBrown

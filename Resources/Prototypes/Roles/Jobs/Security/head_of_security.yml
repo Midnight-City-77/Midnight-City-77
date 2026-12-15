@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: HoSGear
   equipment:
@@ -10,11 +11,3 @@
     back:
     - Flash
     - MagazinePistol
-
-- type: chameleonOutfit
-  id: HeadOfSecurityChameleonOutfit
-  hasMindShield: true
-  equipment:
-    head: ClothingHeadHatBeretHoS
-    mask: ClothingMaskGasSecurity
-    neck: ClothingNeckCloakHos

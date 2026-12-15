@@ -22,7 +22,6 @@
     name: cmu-ghost-role-survivor-joe-hazmat-name
     description: cmu-ghost-role-survivor-joe-hazmat-description
   - type: Loadout
-    prototypes: [ AU14GearColonyWorkingJoeHazmat ]
 
 - type: entity
   parent: CMUMobWorkingJoeSurvivor
@@ -49,4 +48,3 @@
     name: cmu-ghost-role-survivor-joe-rogue-hazmat-name
     description: cmu-ghost-role-survivor-joe-rogue-hazmat-description
   - type: Loadout
-    prototypes: [ AU14GearColonyWorkingJoeHazmat ]

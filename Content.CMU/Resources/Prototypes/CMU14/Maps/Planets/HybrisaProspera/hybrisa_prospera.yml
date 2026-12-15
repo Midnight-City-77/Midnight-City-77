@@ -15,24 +15,15 @@
     announcement: "The colony of Hybrisa Prospera on LV-759 has gone silent. A response force has been dispatched to investigate."
     platoonsGovfor:
     - RMC
-    - LACN
-    - USCM
     platoonsOpfor:
     - VAIPO
     - WEYU
-    - UPP
     defaultgovfor: RMC
     defaultopfor: VAIPO
     govforinship: true
     opforinship: true
     daycycleenabled: false
-    thirdparties:
-    - IASFSurvLarge
-    - IASFSurvMedium
-    - IASFSurvSmall
-    - WEYUSurvLarge
-    - WEYUSurvMedium
-    - WEYUSurvSmall
+    thirdparties: []
     threats:
     - XenoThreat
     joboverrides: {}

@@ -95,14 +95,6 @@
         crate: CMUCrateWYSentry
     - name: WEYSEC Ammo
       entries:
-      - cost: 550
-        crate: CMUCrateBoxMagazineRifleL90Extended
-        maxStock: 1
-        startingStock: 1
-        stockReplenishDelay: 900
-        stockReplenishAmount: 1
-      - cost: 250
-        crate: CMUCrateBoxMagazineRifleL90
       - cost: 500
         crate: CMUBoxBulletsPistol9MMSH
       - cost: 80

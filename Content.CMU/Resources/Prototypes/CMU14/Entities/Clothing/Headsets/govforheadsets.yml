@@ -124,11 +124,10 @@
       - CMUEncryptionKeyGovforMedical
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes:
+    trackerModes: []
     - SquadLeader
     - FireteamLeader
     - BattleBuddy
-    - SeniorEnlistedAdvisor
     - PrimaryLandingZone
 
 - type: entity

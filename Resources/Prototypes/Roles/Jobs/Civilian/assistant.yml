@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: PassengerGear
   equipment:
@@ -6,13 +7,3 @@
   #storage:
     #back:
     #- Stuff
-
-- type: chameleonOutfit
-  id: PassengerChameleonOutfit
-  equipment:
-    head: ClothingHeadHatWelding
-    eyes: ClothingEyesGlassesCheapSunglasses
-    mask: ClothingMaskGas
-    neck: ClothingNeckMantle
-    outerClothing: ClothingOuterWinterCoat
-    gloves: ClothingHandsGlovesColorYellowBudget

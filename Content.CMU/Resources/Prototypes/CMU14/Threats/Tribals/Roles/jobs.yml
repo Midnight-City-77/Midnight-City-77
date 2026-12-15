@@ -1,8 +1,0 @@
-# --- Job + role prototypes -----------------------------------------------
-# Three tribal jobs, each parented directly to CMJobBase like the cultist
-# and WYHT roles. No abstract intermediary — every field is inline so the
-# standard GhostRoleApplySpecial pipe finds everything it needs.
-
-- type: playTimeTracker
-  id: AU14JobTribal
-  isHumanoid: true

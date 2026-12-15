@@ -3,39 +3,6 @@
   hostile:
   - GOVFOR
 
-- type: startingGear
-  id: CMUExpeditionScavengerGear
-  equipment:
-    head: RMCHeadMilitiaHood
-    jumpsuit: RMCJumpsuitCLFWebbing
-    outerClothing: RMCCoatMilitiaVest
-    gloves: CMHandsBlackMarine
-    shoes: RMCShoesBrown
-    pocket1: CMUExpeditionFieldDressing
-    back: CMUExpeditionFieldPack
-    belt: CMBeltMarine
-    pocket2: RMCPouchGeneralLarge
-    ears: CMUExpeditionHeadset
-  inhand:
-  - WeaponRifleMAR40
-  storage:
-    back:
-    - RMCM5Bayonet
-    - RMCShovel
-    - CMPackFlare
-    - CMUExpeditionBlastGrenade
-    - CMUExpeditionBlastGrenade
-    - CMUExpeditionSmokeGrenade
-    - CMUExpeditionSmokeGrenade
-    belt:
-    - RMCMagazineRifleMAR40
-    - RMCMagazineRifleMAR40
-    - RMCMagazineRifleMAR40
-    - RMCMagazineRifleMAR40
-    pocket2:
-    - CMUExpeditionSidearm
-    - CMMagazinePistolM1984
-
 - type: entity
   parent: CMMobHuman
   id: CMUExpeditionScavenger
@@ -86,103 +53,6 @@
     healOpportunityDelay: 10
   - type: FixedIdentity
     name: cmu-expedition-sentry-identity
-
-- type: startingGear
-  id: CMUExpeditionScavengerPoorGear
-  equipment:
-    head: RMCHeadMilitiaBucket
-    jumpsuit: RMCJumpsuitCLFWebbing
-    outerClothing: RMCCoatMilitia
-    gloves: CMHandsBlackMarine
-    shoes: RMCShoesBrown
-    pocket1: CMUExpeditionFieldDressing
-    back: CMUExpeditionFieldPack
-    belt: CMBeltMarine
-    pocket2: RMCPouchGeneralLarge
-    ears: CMUExpeditionHeadset
-  inhand:
-  - CMUExpeditionSidearm
-  storage:
-    back:
-    - RMCM5Bayonet
-    - RMCShovel
-    - CMPackFlare
-    - CMUExpeditionBlastGrenade
-    - CMUExpeditionSmokeGrenade
-    belt:
-    - CMMagazinePistolM1984
-    - CMMagazinePistolM1984
-    - CMMagazinePistolM1984
-    pocket2:
-    - CMUExpeditionFieldDressing
-
-- type: startingGear
-  id: CMUExpeditionScavengerRichGear
-  equipment:
-    head: RMCArmorHelmetMercenaryReinforced
-    jumpsuit: RMCJumpsuitMercenaryHeavy
-    outerClothing: RMCArmorMercenaryHeavy
-    gloves: CMHandsBlackMarine
-    shoes: RMCShoesBrown
-    pocket1: CMUExpeditionFieldDressing
-    back: CMUExpeditionFieldPack
-    belt: CMBeltMarine
-    pocket2: RMCPouchGeneralLarge
-    ears: CMUExpeditionHeadset
-  inhand:
-  - CMUExpeditionAssaultRifle
-  storage:
-    back:
-    - RMCM5Bayonet
-    - RMCShovel
-    - CMPackFlare
-    - CMUExpeditionBlastGrenade
-    - CMUExpeditionBlastGrenade
-    - CMUExpeditionBlastGrenade
-    - CMUExpeditionSmokeGrenade
-    - CMUExpeditionSmokeGrenade
-    belt:
-    - CMMagazineRifleM54C
-    - CMMagazineRifleM54C
-    - CMMagazineRifleM54C
-    - CMMagazineRifleM54C
-    - CMMagazineRifleM54C
-    pocket2:
-    - CMUExpeditionSidearm
-    - CMMagazinePistolM1984
-
-- type: startingGear
-  id: CMUExpeditionScavengerScoutGear
-  equipment:
-    head: RMCHeadMilitiaHood
-    jumpsuit: RMCJumpsuitCLFWebbing
-    outerClothing: RMCCoatMilitiaHarness
-    gloves: CMHandsBlackMarine
-    shoes: RMCShoesBrown
-    pocket1: CMUExpeditionFieldDressing
-    back: CMUExpeditionFieldPack
-    belt: CMBeltMarine
-    pocket2: RMCPouchGeneralLarge
-    ears: CMUExpeditionHeadset
-  inhand:
-  - RMCWeaponRifleMAR30
-  storage:
-    back:
-    - RMCM5Bayonet
-    - RMCShovel
-    - CMPackFlare
-    - CMUExpeditionBlastGrenade
-    - CMUExpeditionBlastGrenade
-    - CMUExpeditionSmokeGrenade
-    - CMUExpeditionSmokeGrenade
-    belt:
-    - RMCMagazineRifleMAR40
-    - RMCMagazineRifleMAR40
-    - RMCMagazineRifleMAR40
-    - RMCMagazineRifleMAR40
-    pocket2:
-    - CMUExpeditionSidearm
-    - CMMagazinePistolM1984
 
 - type: entity
   parent: CMUExpeditionScavenger
@@ -312,3 +182,130 @@
   - type: Stack
     stackType: CMUExpeditionFieldDressing
     count: 3
+
+- type: startingGear
+  id: CMUExpeditionScavengerPoorGear
+  equipment:
+    head: RMCHeadMilitiaBucket
+    jumpsuit: RMCJumpsuitCLFWebbing
+    outerClothing: RMCCoatMilitia
+    gloves: CMHandsBlackMarine
+    shoes: RMCShoesBrown
+    pocket1: CMUExpeditionFieldDressing
+    back: CMUExpeditionFieldPack
+    belt: CMBeltMarine
+    pocket2: RMCPouchGeneralLarge
+    ears: CMUExpeditionHeadset
+  inhand:
+  - CMUExpeditionSidearm
+  storage:
+    back:
+    - RMCM5Bayonet
+    - RMCShovel
+    - CMPackFlare
+    - CMUExpeditionBlastGrenade
+    - CMUExpeditionSmokeGrenade
+    belt:
+    - CMMagazinePistolM1984
+    - CMMagazinePistolM1984
+    - CMMagazinePistolM1984
+    pocket2:
+    - CMUExpeditionFieldDressing
+- type: startingGear
+  id: CMUExpeditionScavengerGear
+  equipment:
+    head: RMCHeadMilitiaHood
+    jumpsuit: RMCJumpsuitCLFWebbing
+    outerClothing: RMCCoatMilitiaVest
+    gloves: CMHandsBlackMarine
+    shoes: RMCShoesBrown
+    pocket1: CMUExpeditionFieldDressing
+    back: CMUExpeditionFieldPack
+    belt: CMBeltMarine
+    pocket2: RMCPouchGeneralLarge
+    ears: CMUExpeditionHeadset
+  inhand:
+  - WeaponRifleMAR40
+  storage:
+    back:
+    - RMCM5Bayonet
+    - RMCShovel
+    - CMPackFlare
+    - CMUExpeditionBlastGrenade
+    - CMUExpeditionBlastGrenade
+    - CMUExpeditionSmokeGrenade
+    - CMUExpeditionSmokeGrenade
+    belt:
+    - RMCMagazineRifleMAR40
+    - RMCMagazineRifleMAR40
+    - RMCMagazineRifleMAR40
+    - RMCMagazineRifleMAR40
+    pocket2:
+    - CMUExpeditionSidearm
+    - CMMagazinePistolM1984
+- type: startingGear
+  id: CMUExpeditionScavengerRichGear
+  equipment:
+    head: RMCArmorHelmetMercenaryReinforced
+    jumpsuit: RMCJumpsuitMercenaryHeavy
+    outerClothing: RMCArmorMercenaryHeavy
+    gloves: CMHandsBlackMarine
+    shoes: RMCShoesBrown
+    pocket1: CMUExpeditionFieldDressing
+    back: CMUExpeditionFieldPack
+    belt: CMBeltMarine
+    pocket2: RMCPouchGeneralLarge
+    ears: CMUExpeditionHeadset
+  inhand:
+  - CMUExpeditionAssaultRifle
+  storage:
+    back:
+    - RMCM5Bayonet
+    - RMCShovel
+    - CMPackFlare
+    - CMUExpeditionBlastGrenade
+    - CMUExpeditionBlastGrenade
+    - CMUExpeditionBlastGrenade
+    - CMUExpeditionSmokeGrenade
+    - CMUExpeditionSmokeGrenade
+    belt:
+    - CMMagazineRifleM54C
+    - CMMagazineRifleM54C
+    - CMMagazineRifleM54C
+    - CMMagazineRifleM54C
+    - CMMagazineRifleM54C
+    pocket2:
+    - CMUExpeditionSidearm
+    - CMMagazinePistolM1984
+- type: startingGear
+  id: CMUExpeditionScavengerScoutGear
+  equipment:
+    head: RMCHeadMilitiaHood
+    jumpsuit: RMCJumpsuitCLFWebbing
+    outerClothing: RMCCoatMilitiaHarness
+    gloves: CMHandsBlackMarine
+    shoes: RMCShoesBrown
+    pocket1: CMUExpeditionFieldDressing
+    back: CMUExpeditionFieldPack
+    belt: CMBeltMarine
+    pocket2: RMCPouchGeneralLarge
+    ears: CMUExpeditionHeadset
+  inhand:
+  - RMCWeaponRifleMAR30
+  storage:
+    back:
+    - RMCM5Bayonet
+    - RMCShovel
+    - CMPackFlare
+    - CMUExpeditionBlastGrenade
+    - CMUExpeditionBlastGrenade
+    - CMUExpeditionSmokeGrenade
+    - CMUExpeditionSmokeGrenade
+    belt:
+    - RMCMagazineRifleMAR40
+    - RMCMagazineRifleMAR40
+    - RMCMagazineRifleMAR40
+    - RMCMagazineRifleMAR40
+    pocket2:
+    - CMUExpeditionSidearm
+    - CMMagazinePistolM1984

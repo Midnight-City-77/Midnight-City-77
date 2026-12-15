@@ -13,14 +13,11 @@
     camouflage: Desert
     announcement: "The joint military base and frontier settlement of Stable Garrison has stopped responding. A response force has been dispatched to re-establish contact."
     platoonsGovfor:
-    - LACN
-    - USCM
     - CMBCIU
     - RMC
     - HAZOPS
     - VAIPO
     platoonsOpfor:
-    - UPP
     - WEYU
     defaultgovfor: USCM
     defaultopfor: UPP
@@ -29,37 +26,10 @@
     daycycleenabled: true
     thirdpartyinterval: 1800
     thirdparties:
-    - ICRCReliefParty
-    - TimeSharesSalesman
-    - UPPGROM
-    - UPPGROMAlt
-    - UPPGROMAlt2
-    - USArmyTank
-    - UACGLostTeam
-    - LACNSniperteam
     - cultistThirdParty
-    - CMBInvestigationParty
-    - CMBInvestigationPartyAlt
     - cultistThirdPartyNoQueen
-    - ProfessorVonBandolier
-    - XenoParasiteRunnerParty
-    - ApeThirdParty
-    - IPIE
-    - IPIESynth
-    - WYHT
-    - WYPMCParty
-    - WYPMCPartyAlt
     - biomorphThirdParty
     - tribalThirdParty
-    - DrugSmuggler
-    - CMBParoleeTransport
-    - CMBParoleeTransportBig
-    - ForeignCrimeGang
-    - MigratingCivs
-    - MigratingCivsMedium
-    - MigratingCivsLarge
-    - MissionariesParty
-    - MissionariesPartyMedium
     threats:
     - XenoThreat
     - NeomorphsThreat

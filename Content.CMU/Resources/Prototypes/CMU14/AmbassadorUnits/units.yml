@@ -46,35 +46,6 @@
     channels:
     - ICSCSOF
 
-- type: startingGear
-  id: RUMCGearMercBase
-  equipment:
-    mask: RMCMaskScarfTan
-    back: RMCSatchelLightpackFreelancerStandard
-    belt: RMCMAR40BeltFilled
-    suitstorage: WeaponRifleMAR40
-    gloves: RMCHandsVeteranPMC
-    jumpsuit: RMCJumpsuitFreelancer
-    outerClothing: CMArmorFreelancer
-    shoes: RMCBootsSPPFilled
-    pocket1: RMCPouchFirstAidERTFill
-    pocket2: RMCPouchFlareFilled
-
-- type: startingGear
-  parent: RUMCGearMercBase
-  id: RUMCGearMercLeaderBase
-  equipment:
-    belt: RMCMAR50BeltFilled
-    suitstorage: RMCWeaponMar50LMG
-    back: RMCSatchelLightpackFreelancerLeader
-
-- type: startingGear
-  parent: RUMCGearMercLeaderBase
-  id: RUMCGearUPPMercLeader
-  equipment:
-    id: RUMCIDCardUPPMercLeader
-    ears: RUMCHeadsetUnitUPP
-
 - type: entity
   parent: CMIDCardBase
   categories: [ HideSpawnMenu ]
@@ -113,13 +84,6 @@
 - type: playTimeTracker
   id: RUMCJobUPPMercLeader
   isHumanoid: true
-
-- type: startingGear
-  parent: RUMCGearMercBase
-  id: RUMCGearUPPMerc
-  equipment:
-    id: RUMCIDCardUPPMerc
-    ears: RUMCHeadsetUnitUPP
 
 - type: entity
   parent: CMIDCardBase
@@ -160,13 +124,6 @@
   id: RUMCJobUPPMerc
   isHumanoid: true
 
-- type: startingGear
-  parent: RUMCGearMercLeaderBase
-  id: RUMCGearTWEMercLeader
-  equipment:
-    id: RUMCIDCardTWEMercLeader
-    ears: RUMCHeadsetUnitTWE
-
 - type: entity
   parent: CMIDCardBase
   categories: [ HideSpawnMenu ]
@@ -205,13 +162,6 @@
 - type: playTimeTracker
   id: RUMCJobTWEMercLeader
   isHumanoid: true
-
-- type: startingGear
-  parent: RUMCGearMercBase
-  id: RUMCGearTWEMerc
-  equipment:
-    id: RUMCIDCardTWEMerc
-    ears: RUMCHeadsetUnitTWE
 
 - type: entity
   parent: CMIDCardBase
@@ -252,13 +202,6 @@
   id: RUMCJobTWEMerc
   isHumanoid: true
 
-- type: startingGear
-  parent: RUMCGearMercLeaderBase
-  id: RUMCGearUAMercLeader
-  equipment:
-    id: RUMCIDCardUAMercLeader
-    ears: RUMCHeadsetUnitUA
-
 - type: entity
   parent: CMIDCardBase
   categories: [ HideSpawnMenu ]
@@ -297,13 +240,6 @@
 - type: playTimeTracker
   id: RUMCJobUAMercLeader
   isHumanoid: true
-
-- type: startingGear
-  parent: RUMCGearMercBase
-  id: RUMCGearUAMerc
-  equipment:
-    id: RUMCIDCardUAMerc
-    ears: RUMCHeadsetUnitUA
 
 - type: entity
   parent: CMIDCardBase
@@ -344,13 +280,6 @@
   id: RUMCJobUAMerc
   isHumanoid: true
 
-- type: startingGear
-  parent: RUMCGearMercLeaderBase
-  id: RUMCGearICSCMercLeader
-  equipment:
-    id: RUMCIDCardICSCMercLeader
-    ears: RUMCHeadsetUnitICSC
-
 - type: entity
   parent: CMIDCardBase
   categories: [ HideSpawnMenu ]
@@ -389,13 +318,6 @@
 - type: playTimeTracker
   id: RUMCJobICSCMercLeader
   isHumanoid: true
-
-- type: startingGear
-  parent: RUMCGearMercBase
-  id: RUMCGearICSCMerc
-  equipment:
-    id: RUMCIDCardICSCMerc
-    ears: RUMCHeadsetUnitICSC
 
 - type: entity
   parent: CMIDCardBase
@@ -436,21 +358,6 @@
   id: RUMCJobICSCMerc
   isHumanoid: true
 
-- type: startingGear
-  id: RUMCGearUPPMedic
-  equipment:
-    outerClothing: RMCOuterClothingExternalWebbingBrownFull
-    jumpsuit: CMJumpsuitSPPMedic
-    shoes: RMCBootsSPPFilled
-    head: CMHeadCapSPP
-    belt: AU14BeltMedicBagProdigyFilled
-    pocket1: AU14PouchIFAKFill
-    pocket2: AU14PouchIFAKFill
-    back: RMCSatchelLightpackFreelancerMedic
-    eyes: RMCGlassesMedicalHUDGlasses
-    id: RUMCIDCardUPPMedic
-    ears: RUMCHeadsetUnitUPP
-
 - type: entity
   parent: CMIDCardBase
   categories: [ HideSpawnMenu ]
@@ -487,20 +394,6 @@
 - type: playTimeTracker
   id: RUMCJobUPPMedic
   isHumanoid: true
-
-- type: startingGear
-  id: RUMCGearUPPEngineer
-  equipment:
-    outerClothing: RMCOuterClothingExternalWebbingBrownFull
-    jumpsuit: CMJumpsuitSPPEngi
-    shoes: RMCBootsSPPFilled
-    head: RMCHardhatOrange
-    belt: CMBeltUtilityFilled
-    pocket1: AU14PouchIFAKFill
-    back: AU14MolleBackpack
-    eyes: RMCWeldingGoggles
-    id: RUMCIDCardUPPEngineer
-    ears: RUMCHeadsetUnitUPP
 
 - type: entity
   parent: CMIDCardBase
@@ -539,22 +432,6 @@
   id: RUMCJobUPPEngineer
   isHumanoid: true
 
-- type: startingGear
-  id: RUMCGearTWEMedic
-  equipment:
-    head: RMCHeadParaBeret
-    jumpsuit: RMCJumpsuitMarineParaPDW90
-    outerClothing: RMCArmorParaVest
-    gloves: RMCHandsVeteranRoyalMarine
-    shoes: RMCBootsRoyalFilled
-    belt: RMCMedicalL75RCMFillPara
-    pocket1: RMCPouchFirstAidSplintsGauzeOintment
-    pocket2: RMCPouchFlareL96Filled
-    back: RMCBackpackRCMMedicPVPFilledParaMedic
-    eyes: RMCGlassesMedicalHUDGlasses
-    id: RUMCIDCardTWEMedic
-    ears: RUMCHeadsetUnitTWE
-
 - type: entity
   parent: CMIDCardBase
   categories: [ HideSpawnMenu ]
@@ -591,22 +468,6 @@
 - type: playTimeTracker
   id: RUMCJobTWEMedic
   isHumanoid: true
-
-- type: startingGear
-  id: RUMCGearTWEEngineer
-  equipment:
-    head: RMCHeadParaBeret
-    jumpsuit: RMCJumpsuitMarineParaPDW90
-    outerClothing: RMCArmorParaVest
-    gloves: RMCHandsVeteranRoyalMarine
-    shoes: RMCBootsRoyalFilled
-    belt: CMBeltUtilityFilled
-    pocket1: RMCPouchFirstAidSplintsGauzeOintment
-    pocket2: RMCPouchFlareL96Filled
-    back: RMCSatchelLightpackFilledPara
-    eyes: RMCWeldingGoggles
-    id: RUMCIDCardTWEEngineer
-    ears: RUMCHeadsetUnitTWE
 
 - type: entity
   parent: CMIDCardBase
@@ -645,21 +506,6 @@
   id: RUMCJobTWEEngineer
   isHumanoid: true
 
-- type: startingGear
-  id: RUMCGearUAMedic
-  equipment:
-    outerClothing: AU14ArmorUSArmyNormal
-    jumpsuit: AU14ArmyJumpsuitArmored
-    gloves: AU14PVEHandsInsulatedBlackMarine
-    shoes: AU14BootsUSArmyFilled
-    head: AU14HelmetUSArmy
-    belt: AU14BeltMedicBagSupportSynthRMC
-    pocket1: AU14PouchIFAKFill
-    back: AU14MolleBackpack
-    eyes: RMCGlassesMedicalHUDGlasses
-    id: RUMCIDCardUAMedic
-    ears: RUMCHeadsetUnitUA
-
 - type: entity
   parent: CMIDCardBase
   categories: [ HideSpawnMenu ]
@@ -696,21 +542,6 @@
 - type: playTimeTracker
   id: RUMCJobUAMedic
   isHumanoid: true
-
-- type: startingGear
-  id: RUMCGearUAEngineer
-  equipment:
-    outerClothing: AU14ArmorUSArmyNormal
-    jumpsuit: AU14ArmyJumpsuitArmored
-    gloves: AU14PVEHandsInsulatedBlackMarine
-    shoes: AU14BootsUSArmyFilled
-    head: AU14HelmetUSArmy
-    belt: AU14BeltUtilityCombatFilled
-    pocket1: AU14PouchIFAKFill
-    back: AU14MolleBackpack
-    eyes: RMCWeldingGoggles
-    id: RUMCIDCardUAEngineer
-    ears: RUMCHeadsetUnitUA
 
 - type: entity
   parent: CMIDCardBase

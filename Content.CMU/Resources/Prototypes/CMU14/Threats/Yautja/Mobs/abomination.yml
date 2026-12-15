@@ -330,11 +330,3 @@
     id: CMUXenoAbomination
   - type: RMCSurgeryXenoHeart
     item: RMCOrganXenoHeartT3
-
-- type: playTimeTracker
-  id: CMUJobXenoPredalienLarva
-  isXeno: true
-
-- type: playTimeTracker
-  id: CMUJobXenoAbomination
-  isXeno: true

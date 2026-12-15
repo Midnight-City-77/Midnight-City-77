@@ -44,15 +44,5 @@
   - type: RMCHeadset
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
-    defaultMode: ProvostTeamLeader
-    trackerModes:
-    - ProvostMarshal
-    - ProvostDeputyMarshal
-    - ProvostChiefInspector
-    - ProvostInspector
-    - ProvostTeamLeader
-    - ProvostAdvisor
-    - CommandingOfficer
-    - ExecutiveOfficer
-    - SeniorEnlistedAdvisor
-    - ChiefMilitaryPolice
+    trackerModes: []
+    - MilitaryWarden

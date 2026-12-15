@@ -12,14 +12,11 @@
     camouflage: Desert
     announcement: "The frontier colony on LV-624 'Green Hell' has gone silent. A response force has been dispatched to investigate the blackout."
     platoonsGovfor:
-    - LACN
-    - USCM
     - CMBCIU
     - WEYU
     - RMC
     - HAZOPS
     platoonsOpfor:
-    - UPP
     - VAIPO
     defaultgovfor: USCM
     defaultopfor: UPP
@@ -28,45 +25,10 @@
     daycycleenabled: true
     inRotation: false
     thirdparties:
-    - WYExecutivesSurv
-    - DiplomaticAttachesSurv
-    - WEYUSurvLarge
-    - WEYUSurvMedium
-    - WEYUSurvSmall
-    - CLFSurvsBig
-    - CLFSurvsMedium
-    - CLFSurvsSmall
-    - ICRCReliefParty
-    - TimeSharesSalesman
-    - UACGLostTeam
-    - USArmyTank
-    - NSPAInvestigationParty
-    - LACNSniperteam
-    - RMCRRT
-    - USArmyArmored
     - cultistThirdParty
     - cultistThirdPartyNoQueen
-    - CMBInvestigationParty
-    - CMBInvestigationPartyAlt
-    - ProfessorVonBandolier
-    - XenoParasiteRunnerParty
-    - ApeThirdParty
-    - IPIE
-    - IPIESynth
-    - WYHT
-    - WYPMCParty
-    - WYPMCPartyAlt
     - biomorphThirdParty
     - tribalThirdParty
-    - DrugSmuggler
-    - CMBParoleeTransport
-    - CMBParoleeTransportBig
-    - ForeignCrimeGang
-    - MigratingCivs
-    - MigratingCivsMedium
-    - MigratingCivsLarge
-    - MissionariesParty
-    - MissionariesPartyMedium
     # threats:
     # - XenoThreat # map has no threat spawn markers
     # - NeomorphsThreat # map has no threat spawn markers

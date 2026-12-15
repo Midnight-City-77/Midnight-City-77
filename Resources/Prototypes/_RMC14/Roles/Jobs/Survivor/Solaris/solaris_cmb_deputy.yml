@@ -1,5 +1,0 @@
-- type: startingGear
-  parent: RMCGearSurvivorCMBDeputy
-  id: RMCGearSurvivorSolarisCMBDeputy
-  equipment:
-    shoes: RMCBootsPMC

@@ -12,14 +12,11 @@
     camouflage: Urban
     announcement: "The mining colony of Barker's Lament on LV-376 has gone dark."
     platoonsGovfor:
-    - LACN
     - WEYU
-    - USCM
     - RMC
     - CMBCIU
     - VAIPO
     platoonsOpfor:
-    - UPP
     - HAZOPS
     defaultgovfor: WEYU
     defaultopfor: UPP
@@ -28,31 +25,8 @@
     daycycleenabled: true
     thirdpartyinterval: 1800
     thirdparties:
-    - DiplomaticAttachesSurv
-    - ICRCReliefParty
-    - USArmyTank
-    - WYHT
-    - IPIE
-    - IPIESynth
-    - WYPMCParty
-    - WYPMCPartyAlt
-    - CMBInvestigationParty
-    - CMBInvestigationPartyAlt
-    - UPPGROM
-    - ICRCReliefParty
-    - UACGLostTeam
-    - USArmy
     - biomorphThirdParty
     - tribalThirdParty
-    - DrugSmuggler
-    - CMBParoleeTransport
-    - CMBParoleeTransportBig
-    - ForeignCrimeGang
-    - MigratingCivs
-    - MigratingCivsMedium
-    - MigratingCivsLarge
-    - MissionariesParty
-    - MissionariesPartyMedium
     threats:
     - XenoThreat
     - NeomorphsThreat

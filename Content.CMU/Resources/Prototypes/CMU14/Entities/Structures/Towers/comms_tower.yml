@@ -43,11 +43,9 @@
     state: On
     channels:
     - Colony
-    - ColonyMedical
     - radioWEYU
     - radioCMB
     - radioCLF
-    - CMUIntelSection
     - radioGovforAlpha
     - radioGovforBravo
     - radioGovforCharlie
@@ -143,11 +141,9 @@
     state: Off
     channels:
     - Colony
-    - ColonyMedical
     - radioWEYU
     - radioCMB
     - radioCLF
-    - CMUIntelSection
 
 # ├──[ MAP SPAWNS ]──────────────────────────────────────────────────┤
 - type: entity

@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: SecurityOfficerGear
   equipment:
@@ -8,12 +9,3 @@
     back:
     - Flash
     - MagazinePistol
-
-- type: chameleonOutfit
-  id: SecurityOfficerChameleonOutfit
-  hasMindShield: true
-  equipment:
-    head: ClothingHeadHatBeretSecurity
-    mask: ClothingMaskGasSecurity
-    neck: Dinkystar
-    gloves: ClothingHandsGlovesColorBlack

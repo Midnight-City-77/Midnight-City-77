@@ -55,35 +55,6 @@
 
 # Syndicate Operative Outfit - Monkey
 - type: startingGear
-  id: SyndicateOperativeGearMonkey
-  equipment:
-    head: ClothingHeadHatOutlawHat
-    jumpsuit: ClothingUniformJumpsuitOperative
-    mask: CigaretteSyndicate
-
-# Syndicate Operative Outfit - Barratry
-- type: startingGear
-  id: SyndicateOperativeGearExtremelyBasic
-  equipment:
-    jumpsuit: ClothingUniformJumpsuitOperative
-    back: ClothingBackpackSyndicate
-    shoes: ClothingShoesBootsCombatFilled
-    gloves: ClothingHandsGlovesColorBlack
-  storage:
-    back:
-    - WeaponPistolViper
-    - PinpointerSyndicateNuclear
-    - DeathAcidifierImplanter
-
-- type: startingGear
-  id: SyndicateOperativeClothing
-  equipment:
-    jumpsuit: ClothingUniformJumpsuitOperative
-    back: ClothingBackpackSyndicate
-    shoes: ClothingShoesBootsSyndieFilled
-    gloves: ClothingHandsGlovesColorBlack
-
-- type: startingGear
   id: SyndicateReinforcementMedic
   equipment:
     jumpsuit: ClothingUniformJumpsuitOperative
@@ -98,7 +69,7 @@
     pocket1: HandheldHealthAnalyzer
     pocket2: PillCanisterBicaridine
   inhand:
-    - MedkitCombatFilled
+  - MedkitCombatFilled
   storage:
     back:
     - Defibrillator
@@ -108,7 +79,18 @@
     - WeaponPistolViper
     - Syringe
     - Syringe
-
+- type: startingGear
+  id: SyndicateReinforcementThief
+  parent: SyndicateOperativeClothing
+  equipment:
+    pocket1: WeaponPistolViper
+    pocket2: MagazinePistolHighCapacity
+  inhand:
+  - ToolboxSyndicateFilled
+  storage:
+    back:
+    - SyndicateJawsOfLife
+    - CameraBug
 - type: startingGear
   id: SyndicateReinforcementSpy
   equipment:
@@ -118,27 +100,28 @@
     gloves: ClothingHandsGlovesColorBlack
     pocket1: WeaponPistolViper
     pocket2: VoiceMaskImplanter
-  inhand:
-    - ClothingBackpackChameleonFillAgent
 - type: startingGear
-  id: SyndicateReinforcementThief
-  parent: SyndicateOperativeClothing
+  id: SyndicateOperativeGearExtremelyBasic
   equipment:
-    pocket1: WeaponPistolViper
-    pocket2: MagazinePistolHighCapacity
-  inhand:
-    - ToolboxSyndicateFilled
+    jumpsuit: ClothingUniformJumpsuitOperative
+    back: ClothingBackpackSyndicate
+    shoes: ClothingShoesBootsCombatFilled
+    gloves: ClothingHandsGlovesColorBlack
   storage:
     back:
-    - SyndicateJawsOfLife
-    - CameraBug
-
-#Syndicate Operative Outfit - Basic
+    - WeaponPistolViper
+    - PinpointerSyndicateNuclear
+    - DeathAcidifierImplanter
 - type: startingGear
-  id: SyndicateOperativeGearBasic
-  parent: SyndicateOperativeGearExtremelyBasic
+  id: SyndicateOperativeGearMonkey
   equipment:
-    ears: ClothingHeadsetAltSyndicate
-    gloves: ClothingHandsGlovesCombat
-    pocket1: BaseUplinkRadio40TC
-    id: SyndiPDA
+    head: ClothingHeadHatOutlawHat
+    jumpsuit: ClothingUniformJumpsuitOperative
+    mask: CigaretteSyndicate
+- type: startingGear
+  id: SyndicateOperativeClothing
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitOperative
+    back: ClothingBackpackSyndicate
+    shoes: ClothingShoesBootsSyndieFilled
+    gloves: ClothingHandsGlovesColorBlack

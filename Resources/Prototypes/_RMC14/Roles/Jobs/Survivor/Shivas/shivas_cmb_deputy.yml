@@ -1,9 +1,0 @@
-- type: startingGear
-  parent: RMCGearSurvivorCMBDeputy
-  id: RMCGearSurvivorShivasCMBDeputy
-  equipment:
-    head: RMCHeadUshanka
-    mask: CMMaskCoif
-    outerClothing: RMCCoatSnowSurvivorCMBDeputy
-    gloves: RMCHandsVeteran
-    shoes: RMCBootsPMC

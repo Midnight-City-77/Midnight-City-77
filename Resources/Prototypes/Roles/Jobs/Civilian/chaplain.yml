@@ -1,3 +1,4 @@
+
 - type: startingGear
   id: ChaplainGear
   equipment:
@@ -7,13 +8,3 @@
   storage:
     back:
     - RubberStampChaplain
-
-- type: chameleonOutfit
-  id: ChaplainChameleonOutfit
-  equipment:
-    head: ClothingHeadHatPlaguedoctor
-    eyes: ClothingEyesGlasses
-    mask: ClothingMaskPlague
-    neck: ClothingNeckStoleChaplain
-    outerClothing: ClothingOuterPlagueSuit
-    gloves: ClothingHandsGlovesColorBlack

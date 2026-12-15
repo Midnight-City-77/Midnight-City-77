@@ -1,8 +1,0 @@
-- type: startingGear
-  parent: RMCGearSurvivorScientist
-  id: RMCGearSurvivorNewVaraderoResearcher
-  equipment:
-    jumpsuit: CMJumpsuitResearch
-    outerClothing: RMCLabcoatScience
-    shoes: RMCShoesLaceup
-    back: RMCSatchelChemistryFill
