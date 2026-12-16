@@ -1,0 +1,127 @@
+# Midnight City: Arasaka job spawn points.
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCArasakaSecBoardSpawn
+  name: Arasaka Security Board Member Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCArasakaSecurityBoardMember
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: auxiliary_support_officer
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCArasakaCorporateSecurityLeaderSpawn
+  name: Arasaka Corporate Security Leader Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCArasakaCorporateSecurityLeader
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: commanding_officer
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCArasakaCorporateSecurityAgentSpawn
+  name: Arasaka Corporate Security Agent Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCArasakaCorporateSecurityAgent
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: military_police
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCArasakaMedicalDoctorSpawn
+  name: Arasaka Medical Doctor Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCArasakaMedicalDoctor
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: doctor
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCArasakaRepresentativeSpawn
+  name: Arasaka Representative Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCArasakaRepresentative
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: corp_liaison
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCArasakaCorporateSecurityOverwatchSpawn
+  name: Arasaka Corporate Security Overwatch Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCArasakaCorporateSecurityOverwatch
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: intel_officer
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCArasakaTechnicianSpawn
+  name: Arasaka Technician Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCArasakaTechnician
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: maintenance_tech
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCArasakaScientistSpawn
+  name: Arasaka Scientist Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCArasakaScientist
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: researcher
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCArasakaCounterIntelAgentSpawn
+  name: Arasaka Counter Intel Agent Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCArasakaCounterIntelAgent
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: intel_officer

@@ -1,4 +1,4 @@
-#platoon command
+# platoon command
 cm-job-name-platoon-operations-officer = Platoon Operations Officer
 cm-job-description-platoon-operations-officer = Assist the Platoon Commander in leading, provide overwatch to the section.
 cm-job-prefix-platoon-operations-officer = POO

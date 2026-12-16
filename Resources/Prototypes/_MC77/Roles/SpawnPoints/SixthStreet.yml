@@ -1,0 +1,57 @@
+# Midnight City: 6th Street job spawn points.
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MC6thStreetCaptainSpawn
+  name: 6th Street Captain Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCCaptain
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: squad_leader
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MC6thStreetLieutenantSpawn
+  name: 6th Street Lieutenant Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCLieutenant
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: fireteam_leader
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MC6thStreetCorporalSpawn
+  name: 6th Street Corporal Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCCorporal
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: rifleman
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MC6thStreetPrivateSpawn
+  name: 6th Street Private Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCPrivate
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: rifleman

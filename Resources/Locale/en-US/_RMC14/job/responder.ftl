@@ -13,38 +13,38 @@ rmc-ghost-role-information-responder-rules = You are a [color=red][bold]Fax Resp
                                              Do NOT abuse the authority of this role. Misuse of your powers or failure to meet expectations will result in removal, or worse.
 
 
-#UNMC fax responder
+# UNMC fax responder
 rmc-job-name-unmc-responder = USCM Communications Officer
 rmc-job-description-unmc-responder = "You are acting on behalf of USCM Regional Command to respond to faxes sent to USCM High Command."
 
-#We-Ya fax responder
+# We-Ya fax responder
 rmc-job-name-weya-responder = We-Yu Communications Executive
 rmc-job-description-weya-responder = "You are acting on behalf of the Regional We-Yu special services department to respond to faxes."
 
-#Provost fax responder
+# Provost fax responder
 rmc-job-name-provost-responder = Provost Communications Officer
 rmc-job-description-provost-responder = "You are acting on behalf of the regions Provost Marshal Office to respond to faxes sent to the Provost Marshal Office."
 
-#Free Press fax responder
+# Free Press fax responder
 rmc-job-name-free-press-responder = Free Press
 rmc-job-description-free-press-responder = "You are a promiment regional editor, a member of the Free Press."
 
-#CLF fax responder
+# CLF fax responder
 rmc-job-name-clf-responder = CLF Information Correspondent
 rmc-job-description-clf-responder = "You are a member of a regional CLF cell. Inform and receive information from local cells."
 rmc-job-prefix-clf-responder = INFO
 
-#SPP fax responder
+# SPP fax responder
 rmc-job-name-spp-responder = UPP Communications Officer
 rmc-job-description-spp-responder = "You are acting on behalf of UPP Regional Command to respond to faxes sent to UPP Command."
 
-#TSE fax responder
+# TSE fax responder
 rmc-job-name-tse-responder = TWE Communications Officer
 # cmu edit start: lore names
 rmc-job-description-tse-responder = "You are acting on behalf of TWE Regional Command to respond to faxes sent to TWE Command."
 # cmu edit end
 
-#CMB fax responder
+# CMB fax responder
 rmc-job-name-cmb-responder = CMB Communications Officer
 rmc-job-description-cmb-responder = "You are a dispatcher of the local branch of the CMB. Respond to faxes accordingly."
 

@@ -1,0 +1,99 @@
+# Midnight City: Maelstrom job spawn points.
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMaelstromCrewBossSpawn
+  name: Maelstrom Crew Boss Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCCrewBoss
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: squad_leader
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMaelstromHandsSpawn
+  name: Maelstrom Hands Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCHands
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: weapons_specialist
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMaelstromWireheadsSpawn
+  name: Maelstrom Wireheads Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCWireheads
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: maintenance_tech
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMaelstromPsychosSpawn
+  name: Maelstrom Psychos Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCPsychos
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: weapons_specialist
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMaelstromCogsSpawn
+  name: Maelstrom Cogs Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCCogs
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: maintenance_tech
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMaelstromGonksSpawn
+  name: Maelstrom Gonks Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCGonks
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: rifleman
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMaelstromFanaticsSpawn
+  name: Maelstrom Fanatics Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCFanatics
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: rifleman
