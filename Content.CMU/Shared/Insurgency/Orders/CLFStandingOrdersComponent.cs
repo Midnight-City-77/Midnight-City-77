@@ -16,7 +16,7 @@ public sealed partial class CLFStandingOrdersComponent : Component
     ///     but only the cell's leadership speaks for the cell.
     /// </summary>
     [DataField]
-    public List<ProtoId<JobPrototype>> AuthorJobs = new() { "AU14JobCLFCellLeader" };
+    public List<ProtoId<JobPrototype>> AuthorJobs = new();
 
     /// <summary>
     ///     Orders longer than this are trimmed. A few lines a runner can carry in their

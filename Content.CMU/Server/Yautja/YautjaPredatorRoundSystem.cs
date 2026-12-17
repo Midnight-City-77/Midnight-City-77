@@ -322,7 +322,7 @@ public sealed partial class YautjaPredatorRoundSystem : GameRuleSystem<YautjaPre
 
     private void OnPlayerBeforeSpawn(PlayerBeforeSpawnEvent ev)
     {
-        if (!TryGetActivePredatorRule(out var rule) || ev.JobId != rule.Comp.PredatorJob.Id)
+        if (!TryGetActivePredatorRule(out var rule) || ev.JobId != rule.Comp.PredatorJob)
         {
             return;
         }

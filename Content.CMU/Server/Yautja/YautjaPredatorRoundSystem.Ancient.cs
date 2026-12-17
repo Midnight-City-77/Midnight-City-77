@@ -11,7 +11,7 @@ namespace Content.Server.CMU14.Yautja;
 // come aboard to deal with a misbehaving pred IC without fighting the normal slot cap
 public sealed partial class YautjaPredatorRoundSystem
 {
-    public static readonly ProtoId<JobPrototype> AncientJob = "CMUYautjaAncient";
+    public static readonly string AncientJob = "CMUYautjaAncient";
 
     public bool IsAncientSlotEligible(ICommonSession session)
     {
@@ -55,7 +55,7 @@ public sealed partial class YautjaPredatorRoundSystem
         // only on the ship's station, same reason as SetSlots
         foreach (var station in GetPredatorStations(rule.PredatorJob, rule.HunterShipMap))
         {
-            _stationJobs.TrySetJobSlot(station, AncientJob.Id, slots, true);
+            _stationJobs.TrySetJobSlot(station, AncientJob, slots, true);
             break;
         }
     }

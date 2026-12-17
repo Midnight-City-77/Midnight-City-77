@@ -1,0 +1,15 @@
+# Midnight City: Civilian job spawn points.
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCCivilianSpawn
+  name: Civilian Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCCivilian
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: mess_tech

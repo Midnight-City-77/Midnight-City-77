@@ -1,50 +1,14 @@
-- type: job
-  parent: CMJobBase
-  id: AU14BiomorphSpider
-  name: au14-job-name-biomorph-spider
-  playTimeTracker: AU14JobBiomorphSpider
-  joinNotifyCrew: false
-  hidden: true
-  hasIcon: false
-
 - type: playTimeTracker
   id: AU14JobBiomorphSpider
   isXeno: false
-
-- type: job
-  parent: CMJobBase
-  id: AU14BiomorphGrunt
-  name: au14-job-name-biomorph-grunt
-  playTimeTracker: AU14JobBiomorphGrunt
-  joinNotifyCrew: false
-  hidden: true
-  hasIcon: false
 
 - type: playTimeTracker
   id: AU14JobBiomorphGrunt
   isXeno: false
 
-- type: job
-  parent: CMJobBase
-  id: AU14BiomorphSkitter
-  name: au14-job-name-biomorph-skitter
-  playTimeTracker: AU14JobBiomorphSkitter
-  joinNotifyCrew: false
-  hidden: true
-  hasIcon: false
-
 - type: playTimeTracker
   id: AU14JobBiomorphSkitter
   isXeno: false
-
-- type: job
-  parent: CMJobBase
-  id: AU14BiomorphMimic
-  name: au14-job-name-biomorph-mimic
-  playTimeTracker: AU14JobBiomorphMimic
-  joinNotifyCrew: false
-  hidden: true
-  hasIcon: false
 
 - type: playTimeTracker
   id: AU14JobBiomorphMimic

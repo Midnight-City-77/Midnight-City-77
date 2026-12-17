@@ -125,7 +125,7 @@ public sealed partial class AdminVerbSystem
     [Dependency] private DamageableSystem _damage = default!;
 
     private static readonly EntProtoId MouseProto = "CMMobMouse";
-    private static readonly ProtoId<RandomHumanoidSettingsPrototype> RiflemanProto = "RMCUnassignedRifleman";
+    private static readonly ProtoId<RandomHumanoidSettingsPrototype> RiflemanProto = "RMCEventHumanoid";
     private static readonly ProtoId<DamageGroupPrototype> CriticalDamage = "Brute";
 
     // All smite verbs have names so invokeverb works.

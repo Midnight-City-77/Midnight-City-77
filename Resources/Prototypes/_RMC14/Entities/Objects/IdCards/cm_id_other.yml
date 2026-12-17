@@ -4,7 +4,6 @@
   name: senior enlisted advisor ID card
   components:
   - type: PresetIdCard
-    job: CMSeniorEnlistedAdvisor
 
 - type: entity
   parent: CMIDCardBase
@@ -12,7 +11,6 @@
   name: correspondent ID card
   components:
   - type: PresetIdCard
-    job: CMCorrespondent
 
 - type: entity
   parent: CMIDCardLanyard
@@ -20,7 +18,6 @@
   name: colonist ID card
   components:
   - type: PresetIdCard
-    job: CMSurvivor
   - type: ItemIFF
     factions:
     - FactionSurvivor
@@ -31,7 +28,6 @@
   name: doctor colonist ID card
   components:
   - type: PresetIdCard
-    job: CMSurvivorDoctor
   - type: ItemIFF
     factions:
     - FactionSurvivor
@@ -42,7 +38,6 @@
   name: engineer colonist ID card
   components:
   - type: PresetIdCard
-    job: CMSurvivorEngineer
   - type: ItemIFF
     factions:
     - FactionSurvivor
@@ -53,7 +48,6 @@
   name: researcher colonist ID card
   components:
   - type: PresetIdCard
-    job: CMSurvivorScientist
   - type: ItemIFF
     factions:
     - FactionSurvivor
@@ -69,7 +63,6 @@
   - type: Clothing
     sprite: _RMC14/Objects/CMIDs/id.rsi
   - type: PresetIdCard
-    job: CMSurvivorSecurity
   - type: ItemIFF
     factions:
     - FactionSurvivor
@@ -88,7 +81,6 @@
     - FactionWEYU
     - FactionMarine
   - type: PresetIdCard
-    job: CMLiaison
 
 - type: entity
   parent: CMIDCardSilver
@@ -125,7 +117,6 @@
     factions:
     - FactionWEYU
   - type: PresetIdCard
-    job: CMLiaison
 
 - type: entity
   parent: CMIDCardLiaison
@@ -137,7 +128,6 @@
     - FactionWEYU
     - FactionSurvivor
   - type: PresetIdCard
-    job: CMSurvivorCorporate
 
 - type: entity
   parent: CMIDCardLiaisonColony
@@ -145,7 +135,6 @@
   name: we-ya corporate security ID card
   components:
   - type: PresetIdCard
-    job: CMSurvivorGoon
 
 - type: entity
   parent: CMIDCardLiaison
@@ -153,7 +142,6 @@
   name: executive legal specialist ID card
   components:
   - type: PresetIdCard
-    job: CMCorporateExecutiveSupervisorLegal
 
 - type: entity
   parent: CMIDCardLiaison
@@ -161,7 +149,6 @@
   name: executive corporate supervisor ID card
   components:
   - type: PresetIdCard
-    job: CMCorporateExecutiveSupervisor
 
 - type: entity
   parent: CMIDCardLiaison
@@ -169,7 +156,6 @@
   name: interstellar commerce bureau liaison ID card
   components:
   - type: PresetIdCard
-    job: CMICBLiaison
 
 - type: entity
   parent: CMIDCardBase
@@ -177,7 +163,6 @@
   name: mess tech's ID card
   components:
   - type: PresetIdCard
-    job: CMMessTech
 
 - type: entity
   parent: CMIDCardGold
@@ -191,7 +176,6 @@
   - type: Clothing
     sprite: _RMC14/Objects/CMIDs/pizza.rsi
   - type: PresetIdCard
-    job: CMPizzaDeliverer
 
 - type: entity
   parent: CMIDCardGold
@@ -200,7 +184,6 @@
   description: A coveted gold badge signifying that the wearer is one of the few CMB Marshals patroling the outer rim. It is a sign of justice, authority, and protection. Protecting those who can't. This badge represents a commitment to a sworn oath always kept.
   components:
   - type: PresetIdCard
-    job: CMBureauMarshal
   - type: ItemIFF
     factions:
     - FactionMarine
@@ -213,7 +196,6 @@
   description: The silver badge which represents that the wearer is a Bureau Deputy. It is a sign of justice, authority, and protection. Protecting those who can't. This badge represents a commitment to a sworn oath always kept.
   components:
   - type: PresetIdCard
-    job: CMBureauDeputy
   - type: ItemIFF
     factions:
     - FactionMarine
@@ -239,7 +221,6 @@
   name: bureau observer ID card
   components:
   - type: PresetIdCard
-    job: CMBureauObserver
 
 - type: entity
   parent: CMIDCardBase
@@ -252,7 +233,6 @@
   name: synth ID card
   components:
   - type: PresetIdCard
-    job: RMCJobSynthetic
 
 - type: entity
   parent: CMIDCardLanyard
@@ -261,7 +241,6 @@
   suffix: Survivor
   components:
   - type: PresetIdCard
-    job: RMCJobSyntheticColony
   - type: ItemIFF
     factions:
     - FactionSurvivor

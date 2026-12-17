@@ -9,12 +9,6 @@
   - type: Loadout
     prototypes: [ AU14GearMobMentorObserver ]
 
-- type: startingGear
-  id: AU14GearMobMentorObserver
-  equipment:
-    head: CMHeadCapDrill
-
-# Observer inventory (mghost and aghost): full human slot set.
 - type: inventoryTemplate
   id: CMUAghost
   slots:
@@ -143,3 +137,8 @@
     blacklist:
       tags:
       - PetOnly
+
+- type: startingGear
+  id: AU14GearMobMentorObserver
+  equipment:
+    head: CMHeadCapDrill

@@ -1,4 +1,4 @@
-#this file is a mess and i apologize for it - MACMAN2003
+# this file is a mess and i apologize for it - MACMAN2003
 
 research-database-details = [bold]Database details:[/bold]
 cmu-paper-header-wy =[italic][bold]Official Weyland-Yutani Document[/bold][/italic]

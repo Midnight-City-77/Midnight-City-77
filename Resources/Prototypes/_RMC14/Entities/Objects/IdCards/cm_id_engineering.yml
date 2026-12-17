@@ -1,10 +1,9 @@
-﻿- type: entity
+- type: entity
   parent: CMIDCardSilver
   id: CMIDCardChiefEngineer
   name: chief engineer ID card
   components:
   - type: PresetIdCard
-    job: CMChiefEngineer
 
 - type: entity
   parent: CMIDCardBase
@@ -12,7 +11,6 @@
   name: ordnance tech's ID card
   components:
   - type: PresetIdCard
-    job: CMOrdnanceTech
 
 - type: entity
   parent: CMIDCardBase
@@ -20,4 +18,3 @@
   name: maintenance tech's ID card
   components:
   - type: PresetIdCard
-    job: CMMaintTech

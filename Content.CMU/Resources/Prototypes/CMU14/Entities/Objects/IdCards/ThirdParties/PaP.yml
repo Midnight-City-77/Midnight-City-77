@@ -4,7 +4,6 @@
   name: UPP PaP Investigator ID card
   components:
   - type: PresetIdCard
-    job: AU14PAPThirdpartyInvestigator
   - type: ItemIFF
     factions:
     - GOVFOR
@@ -15,7 +14,6 @@
   name: UPP PaP Observer ID card
   components:
   - type: PresetIdCard
-    job: AU14PAPThirdpartyObserver
   - type: ItemIFF
     factions:
     - GOVFOR
@@ -26,7 +24,6 @@
   name: UPP PaP Senior Investigator ID card
   components:
   - type: PresetIdCard
-    job: AU14PAPThirdpartySeniorInvestigator
   - type: ItemIFF
     factions:
     - GOVFOR

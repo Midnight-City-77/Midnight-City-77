@@ -72,7 +72,6 @@
     - TacticalSignLanguage
   roundStart: true
   platoons:
-    - USCM
     - HAZOPS
   platoonDenial: origin-ua-artificial-womb-platoon-denied
 

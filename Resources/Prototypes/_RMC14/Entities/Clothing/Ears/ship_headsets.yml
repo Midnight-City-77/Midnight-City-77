@@ -144,8 +144,7 @@
     - MarineCommand
   - type: GrantSquadLeaderTracker
     defaultMode: Quartermaster
-    trackerModes:
-    - Quartermaster
+    trackerModes: []
 
 - type: entity
   parent: CMHeadsetRequisition
@@ -174,8 +173,7 @@
       - CMEncryptionKeyEngineer
   - type: GrantSquadLeaderTracker
     defaultMode: ChiefEngineer
-    trackerModes:
-    - ChiefEngineer
+    trackerModes: []
 
 - type: entity
   parent: RMCHeadsetShip
@@ -191,9 +189,8 @@
       - CMEncryptionKeyCommon
       - CMEncryptionKeyMedical
   - type: GrantSquadLeaderTracker
-    defaultMode: ChiefMedicalOfficer
-    trackerModes:
-    - ChiefMedicalOfficer
+    defaultMode: SquadLeader
+    trackerModes: []
 
 - type: entity
   parent: RMCHeadsetShip
@@ -209,9 +206,8 @@
       - CMEncryptionKeyCommon
       - CMEncryptionKeyResearcher
   - type: GrantSquadLeaderTracker
-    defaultMode: ChiefMedicalOfficer
-    trackerModes:
-    - ChiefMedicalOfficer
+    defaultMode: SquadLeader
+    trackerModes: []
 
 # ├──[ DEPARTMENT HEADS & COMMAND ]──────────────────────────────────┤
 - type: entity
@@ -233,8 +229,7 @@
     radioTextIncrease: 3
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
-    trackerModes:
-    - ExecutiveOfficer
+    trackerModes: []
 
 - type: entity
   parent: RMCHeadsetShip
@@ -257,12 +252,9 @@
     channels:
     - MarineAlpha
   - type: GrantSquadLeaderTracker
-    defaultMode: ProvostMarshal
+    defaultMode: MilitaryWarden
     trackerModes:
-    - ProvostMarshal
-    - ProvostDeputyMarshal
-    - ProvostChiefInspector
-    - ProvostInspector
+    - MilitaryWarden
 
 - type: entity
   parent: CMHeadsetHighCommand
@@ -270,15 +262,9 @@
   suffix: SL Tracker
   components:
   - type: GrantSquadLeaderTracker
-    defaultMode: ProvostTeamLeader
+    defaultMode: MilitaryWarden
     trackerModes:
-    - ProvostMarshal
-    - ProvostDeputyMarshal
-    - ProvostChiefInspector
-    - ProvostInspector
-    - ProvostTeamLeader
-    - ProvostAdvisor
-    - ExecutiveOfficer
+    - MilitaryWarden
 
 - type: entity
   parent: CMHeadsetSeniorCommand
@@ -300,8 +286,6 @@
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
     trackerModes:
-    - ExecutiveOfficer
-    - ChiefMilitaryPolice
     - Rifleman
 
 - type: entity
@@ -443,10 +427,8 @@
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
     trackerModes:
-    - ExecutiveOfficer
     - AuxiliarySupportOfficer
     - MilitaryWarden
-    - ProvostInspector
 
 - type: entity
   parent: RMCHeadsetShip
@@ -490,7 +472,6 @@
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
     trackerModes:
-    - ExecutiveOfficer
     - SquadLeader
     - PrimaryLandingZone
 
@@ -509,11 +490,10 @@
       - CMEncryptionKeyCommon
       - CMEncryptionKeyMPO
   - type: GrantSquadLeaderTracker
-    defaultMode: ChiefMilitaryPolice
+    defaultMode: MilitaryWarden
     trackerModes:
-    - ChiefMilitaryPolice
     - MilitaryWarden
-    - ProvostInspector
+    - MilitaryWarden
 
 - type: entity
   parent: CMHeadsetCMP
@@ -522,12 +502,10 @@
   description: It seems oddly similar to the CMP's... Smells like donuts too.
   components:
   - type: GrantSquadLeaderTracker
-    defaultMode: ChiefMilitaryPolice
+    defaultMode: AuxiliarySupportOfficer
     trackerModes:
-    - ExecutiveOfficer
     - AuxiliarySupportOfficer
-    - ChiefMilitaryPolice
-    - ProvostInspector
+    - MilitaryWarden
 
 - type: entity
   parent: CMHeadsetMPO
@@ -538,8 +516,7 @@
   - type: RMCHeadset
     radioTextIncrease: 2
   - type: GrantSquadLeaderTracker
-    defaultMode: ExecutiveOfficer
+    defaultMode: MilitaryWarden
     trackerModes:
-    - ExecutiveOfficer
-    - ChiefMilitaryPolice
+    - MilitaryWarden
     - MilitaryWarden

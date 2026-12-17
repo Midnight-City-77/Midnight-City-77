@@ -85,7 +85,7 @@ public abstract partial class SharedDropshipSystem : EntitySystem
     private TimeSpan _hijackInitialDelay;
 
     private static readonly EntProtoId<ARESLogTypeComponent> LogCat = "ARESTabDropshipLogs";
-    private static readonly ProtoId<JobPrototype> QueenRole = "CMXenoQueen";
+    private static readonly string QueenRole = "CMXenoQueen";
 
     public override void Initialize()
     {

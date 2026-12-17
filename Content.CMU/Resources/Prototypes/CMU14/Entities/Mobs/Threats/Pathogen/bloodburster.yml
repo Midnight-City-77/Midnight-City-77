@@ -33,7 +33,6 @@
       Dead: XenoDead
     displayDamageInAlert: true
   - type: Xeno
-    role: CMUJobPathogenBloodburster
     tier: 0
     hudOffset: -0.1, 0.25
     unlockAt: 0

@@ -122,7 +122,6 @@ WarpPointBeaconService: null
 
 # 2023-12-30
 ClothingEyesGlassesCosmeticSunglasses: ClothingEyesGlassesSunglasses
-SpawnPointAssistant: SpawnPointPassenger
 
 # 2024-01-04
 #WeaponPistolM4A3: CMWeaponPistolM4A3
@@ -291,18 +290,6 @@ BodyBag_Container: BodyBag
 BodyBag_Folded: BodyBagFolded
 
 # 2024-04-20
-SpawnPointCombatTech: CMSpawnPointCombatTech
-SpawnPointCommandingOfficer: CMSpawnPointCommandingOfficer
-SpawnPointExecutiveOfficer: CMSpawnPointExecutiveOfficer
-SpawnPointFireteamLeader: CMSpawnPointFireteamLeader
-SpawnPointHospitalCorpsman: CMSpawnPointHospitalCorpsman
-SpawnPointMaintTech: CMSpawnPointMaintTech
-SpawnPointOrdnanceTech: CMSpawnPointOrdnanceTech
-SpawnPointRifleman: CMSpawnPointRifleman
-SpawnPointSeniorEnlistedAdvisor: CMSpawnPointSeniorEnlistedAdvisor
-SpawnPointSquadLeader: CMSpawnPointSquadLeader
-SpawnPointStaffOfficer: CMSpawnPointStaffOfficer
-SpawnPointWeaponsSpecialist: CMSpawnPointWeaponsSpecialist
 
 # 2024-04-25
 CMHypersleepChamber: CMHyperSleepChamber
@@ -399,7 +386,6 @@ CMAutoLathe: CMAutolathe
 ClothingOuterCoatInspector: ClothingOuterCoatJensen
 
 # 2024-06-22
-CMSpawnPointSmartGunner: CMSpawnPointSmartGunOperator
 CMFaxUPP: CMFaxSPP
 CMFaxTwE: CMFaxTSE
 CMBoxMagazineRifleM41A: RMCBoxMagazineRifleM54C
@@ -1311,11 +1297,6 @@ CMWebbingPouch: RMCWebbingDropPouch
 ClothingNeckStethoscope: RMCStethoscope
 
 # 2025-06-30
-ClosetL3Filled: CMClosetBioFilled
-ClosetL3VirologyFilled: CMClosetBioVirologyFilled
-ClosetL3SecurityFilled: CMClosetBioSecurityFilled
-ClosetL3JanitorFilled: CMClosetBioJanitorFilled
-ClosetL3ScienceFilled: CMClosetBioScientistFilled
 ClosetL3: CMClosetBio
 FireAxeCabinet: RMCFireAxeCabinet
 FireAxeCabinetOpen: RMCFireAxeCabinetFilled

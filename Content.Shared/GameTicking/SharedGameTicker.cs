@@ -24,9 +24,9 @@ namespace Content.Shared.GameTicking
         // See ideally these would be pulled from the job definition or something.
         // But this is easier, and at least it isn't hardcoded.
         //TODO: Move these, they really belong in StationJobsSystem or a cvar.
-        public static readonly ProtoId<JobPrototype> FallbackOverflowJob = "AU14JobGOVFORSquadRifleman";
+        public static readonly ProtoId<JobPrototype> FallbackOverflowJob = "MCCivilian";
 
-        public const string FallbackOverflowJobName = "au14-job-name-govforsquadrifleman";
+        public const string FallbackOverflowJobName = "mc-job-name-civilian";
 
         // TODO network.
         // Probably most useful for replays, round end info, and probably things like lobby menus.

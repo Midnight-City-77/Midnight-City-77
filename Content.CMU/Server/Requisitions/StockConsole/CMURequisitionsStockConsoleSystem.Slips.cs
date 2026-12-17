@@ -28,9 +28,6 @@ public sealed partial class CMURequisitionsStockConsoleSystem
 {
     [Dependency] private AccessReaderSystem _access = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
-    [Dependency] private IComponentFactory _compFactory = default!;
-    [Dependency] private SharedJobSystem _jobs = default!;
-    [Dependency] private SharedMindSystem _mind = default!;
     [Dependency] private SharedHandsSystem _hands = default!;
     [Dependency] private PaperSystem _paper = default!;
     [Dependency] private PopupSystem _popup = default!;
@@ -49,20 +46,11 @@ public sealed partial class CMURequisitionsStockConsoleSystem
             before: [typeof(SharedCMAutomatedVendorSystem)]);
     }
 
-    /// <summary>Squad leaders and command staff, including their OPFOR mirrors, can order more on one slip.</summary>
+    /// <summary>Squad leaders can order more on one slip.</summary>
     private int GetMaxSlipItems(Entity<CMURequisitionsStockConsoleComponent> ent, EntityUid user)
     {
         if (HasComp<SquadLeaderComponent>(user))
             return ent.Comp.CommandMaxSlipItems;
-
-        if (_mind.TryGetMind(user, out var mindId, out _) &&
-            _jobs.MindTryGetJobId(mindId, out var job) &&
-            job is { } jobId &&
-            _prototypes.Index(ent.Comp.CommandJobGroup).TryGetComponent(out JobGroupComponent? group, _compFactory) &&
-            (group.Jobs.Contains(jobId) || FofJobs.Mirror(jobId.Id) is { } mirror && group.Jobs.Contains(mirror)))
-        {
-            return ent.Comp.CommandMaxSlipItems;
-        }
 
         return ent.Comp.MaxSlipItems;
     }

@@ -5,7 +5,6 @@
   name: UPP line infantry rifleman ID card
   components:
   - type: PresetIdCard
-    job: CMUJobUPPLineRifleman
   - type: ItemIFF
     factions:
     - AUUpp
@@ -17,7 +16,6 @@
   name: UPP line infantry medic ID card
   components:
   - type: PresetIdCard
-    job: CMUJobUPPLineMedic
   - type: ItemIFF
     factions:
     - AUUpp
@@ -29,7 +27,6 @@
   name: UPP line infantry sapper ID card
   components:
   - type: PresetIdCard
-    job: CMUJobUPPLineSapper
   - type: ItemIFF
     factions:
     - AUUpp
@@ -41,7 +38,6 @@
   name: UPP line infantry specialist ID card
   components:
   - type: PresetIdCard
-    job: CMUJobUPPLineSpecialist
   - type: ItemIFF
     factions:
     - AUUpp
@@ -53,7 +49,6 @@
   name: UPP line infantry squad leader ID card
   components:
   - type: PresetIdCard
-    job: CMUJobUPPLineLeader
   - type: ItemIFF
     factions:
     - AUUpp
@@ -65,7 +60,6 @@
   name: UPP naval infantry commando ID card
   components:
   - type: PresetIdCard
-    job: CMUJobUPPLineCommando
   - type: ItemIFF
     factions:
     - AUUpp
@@ -77,7 +71,6 @@
   name: UPP naval infantry commando medic ID card
   components:
   - type: PresetIdCard
-    job: CMUJobUPPLineCommandoMedic
   - type: ItemIFF
     factions:
     - AUUpp
@@ -89,7 +82,6 @@
   name: UPP naval infantry commando leader ID card
   components:
   - type: PresetIdCard
-    job: CMUJobUPPLineCommandoLeader
   - type: ItemIFF
     factions:
     - AUUpp
@@ -101,7 +93,6 @@
   name: UPP support synthetic ID card
   components:
   - type: PresetIdCard
-    job: CMUJobUPPLineSynthetic
   - type: ItemIFF
     factions:
     - AUUpp
@@ -113,7 +104,6 @@
   name: UPP kommissar ID card
   components:
   - type: PresetIdCard
-    job: CMUJobUPPKommissar
   - type: ItemIFF
     factions:
     - AUUpp
@@ -125,7 +115,6 @@
   name: UPP division kommissar ID card
   components:
   - type: PresetIdCard
-    job: CMUJobUPPDivisionKommissar
   - type: ItemIFF
     factions:
     - AUUpp

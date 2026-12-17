@@ -80,8 +80,7 @@
     graph: bed
     node: medicalbed
   - type: GuideHelp
-    guides:
-    - MedicalDoctor
+    guides: []
   - type: AmbientMusicMarkerMedical
 
 - type: entity

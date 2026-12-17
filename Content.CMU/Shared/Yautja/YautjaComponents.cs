@@ -1843,14 +1843,6 @@ public sealed partial class YautjaHivebreakerComponent : Component
     [DataField]
     public List<ProtoId<JobPrototype>> BannedXenoRoles = new()
     {
-        "CMXenoQueen",
-        "RMCXenoKing",
-        "CMUXenoPredalienLarva",
-        "CMXenoDrone",
-        "CMXenoCarrier",
-        "CMXenoBurrower",
-        "CMXenoHivelord",
-        "CMUYautjaHellhound",
     };
 
     [DataField]

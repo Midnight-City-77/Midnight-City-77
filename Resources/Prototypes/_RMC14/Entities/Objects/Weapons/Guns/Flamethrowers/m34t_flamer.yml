@@ -155,7 +155,7 @@
     solutions:
       rmc_flamer_tank:
         maxVol: 450
-        reagents: [ ]
+        reagents: []
   - type: PhysicalComposition
     materialComposition:
       CMSteel: 3750

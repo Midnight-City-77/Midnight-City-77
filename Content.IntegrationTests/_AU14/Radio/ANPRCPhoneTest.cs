@@ -25,7 +25,7 @@ public sealed class ANPRCPhoneTest
 {
     private static readonly EntProtoId FilledPack = "ANPRC117GRadioFilled";
 
-    private static readonly ProtoId<JobPrototype> Rifleman = "AU14JobGOVFORSquadRifleman";
+    private static readonly string Rifleman = "AU14JobGOVFORSquadRifleman";
 
     private const string BackSlot = "back";
 

@@ -66,8 +66,10 @@ public sealed partial class ThreatSystem : EntitySystem
     [Dependency] private GameTicker _ticker = default!;
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
-    private static readonly ProtoId<JobPrototype> ThreatLeaderJobId = new("AU14JobThreatLeader");
-    private static readonly ProtoId<JobPrototype> ThreatMemberJobId = new("AU14JobThreatMember");
+    private static readonly string ThreatLeaderJobIdName = "AU14JobThreatLeader";
+    private static ProtoId<JobPrototype> ThreatLeaderJobId => new(ThreatLeaderJobIdName);
+    private static ProtoId<JobPrototype> ThreatMemberJobId => new(ThreatMemberJobIdName);
+    private static readonly string ThreatMemberJobIdName = "AU14JobThreatMember";
     private static readonly EntProtoId ThreatMindRoleId = new("MindRoleThreat");
     private static readonly ProtoId<NpcFactionPrototype> ThreatNpcFaction = new("THREAT");
 

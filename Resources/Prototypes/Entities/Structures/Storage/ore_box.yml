@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   parent: [ BaseStructureDynamic, StructureHealthContainer ]
   id: OreBox
   name: ore box
@@ -56,7 +56,7 @@
   - type: ContainerContainer
     containers:
       storagebase: !type:Container
-        ents: [ ]
+        ents: []
   - type: Fixtures
     fixtures:
       fix1:

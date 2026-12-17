@@ -28,48 +28,17 @@ public sealed partial class ColonyAntagsRuleSystem : GameRuleSystem<ColonyAntags
     [Dependency] private AntagSelectionSystem _antag = default!;
     [Dependency] private AntagPitySystem _pity = default!;
 
-    // Every entry is a per round weighted coin flip. Extreme antags sit below the
-    // drama antags; keep the total draw roughly constant when tuning for ~5 draws.
-    public static readonly Dictionary<string, float> AntagRulePrototypes = new()
-    {
-        { "DrugDealer", 0.55f },
-        { "Fugitive", 0.55f },
-        { "RunawaySynth", 0.45f },
-        { "StrikeOrganizer", 0.45f },
-        { "CLFVeteran", 0.45f },
-        { "BountyHunter", 0.40f },
-        { "Arsonist", 0.35f },
-        { "CLFSaboteur", 0.35f },
-        { "Vigilante", 0.35f },
-        { "Replicant", 0.35f },
-        { "Cannibal", 0.25f },
-        { "CLFSleeperAgent", 0.15f },
-        { "CLFSleeperAgentCommand", 0.05f },
-        { "SerialKiller", 0.20f },
-        { "Rider", 0.20f },
-        { EarlyWarning.EWJoeRuleSystem.AntagId, 0.10f }
-    };
+    // Colony antag job restrictions were tied to deleted CMU/RMC jobs. Their
+    // prototypes were removed so they cannot roll on MC77 jobs.
+    public static readonly Dictionary<string, float> AntagRulePrototypes = new();
 
     /// <summary>
     /// Rules the antag demand boost never raises, so their weight above is a hard ceiling.
     /// </summary>
-    public static readonly HashSet<string> DemandExemptRules = new()
-    {
-        EarlyWarning.EWJoeRuleSystem.AntagId
-    };
-
-    public const float CorporateAntagChance = 0.35f;
-    public static readonly Dictionary<string, float> CorporateRuleWeights = new()
-    {
-        { "CorporateRivals", 2f },
-        { "CorporateSpy", 1f },
-        { "WeylandYutaniAgent", 1f }
-    };
+    public static readonly HashSet<string> DemandExemptRules = new();
 
     public static bool IsColonyAntagRule(string protoId)
-        => protoId == EarlyWarning.EWJoeRuleSystem.AntagId
-        || AntagRulePrototypes.ContainsKey(protoId)
-        || CorporateRuleWeights.ContainsKey(protoId);
+        => AntagRulePrototypes.ContainsKey(protoId);
 
     protected override void Added(EntityUid uid, ColonyAntagsRuleComponent component, GameRuleComponent gameRule, GameRuleAddedEvent args)
     {
@@ -83,9 +52,6 @@ public sealed partial class ColonyAntagsRuleSystem : GameRuleSystem<ColonyAntags
 
         foreach (var (antag, chance) in AntagRulePrototypes)
         {
-            if (antag == EarlyWarning.EWJoeRuleSystem.AntagId && GameTicker.CurrentPreset?.ID != "ColonyFall")
-                continue;
-
             var effective = chance;
             if (demand != null && !DemandExemptRules.Contains(antag))
                 effective = MathF.Min(chance + boost * demand.GetValueOrDefault(antag), MathF.Max(chance, cap));
@@ -93,9 +59,6 @@ public sealed partial class ColonyAntagsRuleSystem : GameRuleSystem<ColonyAntags
             if (_random.Prob(effective))
                 GameTicker.AddGameRule(antag);
         }
-
-        if (_random.Prob(CorporateAntagChance))
-            GameTicker.AddGameRule(_random.Pick(CorporateRuleWeights));
     }
 
     // One demand point is one max weight player whose enabled antag preferences all

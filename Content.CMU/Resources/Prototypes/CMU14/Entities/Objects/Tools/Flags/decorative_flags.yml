@@ -23,13 +23,6 @@
   - type: CMUDecorativeFlag
 
 - type: entity
-  parent: RuMCFlagCarriableBEAR
-  id: CMUFlagCarriableDecorativeBEAR
-  suffix: Decorative
-  components:
-  - type: CMUDecorativeFlag
-
-- type: entity
   parent: RMCFlagCarriableUN
   id: CMUFlagCarriableDecorativeUN
   suffix: Decorative

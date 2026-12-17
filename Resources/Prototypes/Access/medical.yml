@@ -17,6 +17,5 @@
 - type: accessGroup
   id: Medical
   tags:
-  - ChiefMedicalOfficer
   - Medical
   - Chemistry

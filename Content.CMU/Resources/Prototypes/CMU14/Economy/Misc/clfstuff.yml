@@ -379,9 +379,7 @@
         amount: 3
         points: 5
     - name: Radio Operator Issue
-      jobs:
-      - AU14JobCLFRadioOperator
-      - AU14JobCLFCellLeader
+      jobs: []
       entries:
       - id: ANPRC117GRadioCLFFilled
         amount: 1

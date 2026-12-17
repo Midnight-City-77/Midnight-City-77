@@ -11,5 +11,5 @@ namespace Content.Shared.CMU14.Threats.Mobs.Wendigo;
 public sealed partial class CMUWendigoJobComponent : Component
 {
     [DataField]
-    public ProtoId<JobPrototype> Job = "CMXenoWendigo";
+    public string Job = "CMXenoWendigo";
 }

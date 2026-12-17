@@ -1,4 +1,4 @@
-﻿# Be careful with these as they get removed on shutdown too!
+# Be careful with these as they get removed on shutdown too!
 - type: entity
   id: AiHeld
   description: Components added / removed from an entity that gets inserted into an AI core.
@@ -112,8 +112,7 @@
       locked: false
       disableEject: true
       whitelist:
-        tags:
-        - StationAi
+        tags: []
   - type: ContainerContainer
     containers:
       station_ai_mind_slot: !type:ContainerSlot
@@ -336,7 +335,6 @@
   components:
   - type: ContainerSpawnPoint
     containerId: station_ai_mind_slot
-    job: StationAi
 
 # The station AI core assembly
 - type: entity
@@ -450,7 +448,6 @@
   - type: Tag
     tags:
     - HideContextMenu
-    - StationAi
     - NoConsoleSound
   - type: StartingMindRole
     mindRole: "MindRoleSiliconBrain"
@@ -471,7 +468,6 @@
     roleRules: ghost-role-information-silicon-rules
     mindRoles:
     - MindRoleGhostRoleSilicon
-    job: StationAi
 
 # Hologram projection that the AI's eye tracks.
 - type: entity
@@ -579,7 +575,6 @@
       rules: ghost-role-information-silicon-rules
       raffle:
         settings: default
-      job: Borg
     - type: GhostTakeoverAvailable
 
 - type: entity
@@ -613,7 +608,6 @@
       rules: ghost-role-information-silicon-rules
       raffle:
         settings: default
-      job: Borg
     - type: GhostTakeoverAvailable
 
 - type: entity
@@ -669,7 +663,6 @@
     raffle:
       settings: default
     reregister: false
-    job: Borg
   - type: GhostTakeoverAvailable
 
 - type: entity
@@ -705,7 +698,6 @@
       raffle:
         settings: default
       reregister: false
-      job: Borg
     - type: GhostTakeoverAvailable
 
 - type: entity
@@ -743,7 +735,6 @@
     raffle:
       settings: default
     reregister: false
-    job: Borg
   - type: GhostTakeoverAvailable
 
 - type: entity
@@ -782,7 +773,6 @@
     raffle:
       settings: default
     reregister: false
-    job: Borg
   - type: GhostTakeoverAvailable
 
 - type: entity
@@ -820,7 +810,6 @@
     raffle:
       settings: default
     reregister: false
-    job: Borg
   - type: GhostTakeoverAvailable
 
 - type: entity
@@ -859,5 +848,4 @@
     raffle:
       settings: default
     reregister: false
-    job: Borg
   - type: GhostTakeoverAvailable

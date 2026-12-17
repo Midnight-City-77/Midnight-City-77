@@ -1,36 +1,3 @@
-- type: job
-  id: Mime
-  name: job-name-mime
-  description: job-description-mime
-  playTimeTracker: JobMime
-  requirements:
-    - !type:OverallPlaytimeRequirement
-      time: 4h
-  startingGear: MimeGear
-  icon: "JobIconMime"
-  supervisors: job-supervisors-hop
-  access:
-  - Theatre
-  - Maintenance
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: MimePowers
-      preventWriting: true
-    - type: FrenchAccent
-
-- type: startingGear
-  id: MimeGear
-  equipment:
-    gloves: ClothingHandsGlovesColorWhite
-    shoes: ClothingShoesColorWhite
-    id: MimePDA
-    pocket1: CrayonMime
-    ears: ClothingHeadsetService
-  storage:
-    back:
-    - RubberStampMime
-
 - type: entity
   parent: BaseAction
   id: ActionMimeInvisibleWall
@@ -47,11 +14,14 @@
   - type: InstantAction
     event: !type:InvisibleWallActionEvent
 
-- type: chameleonOutfit
-  id: MimeChameleonOutfit
-  job: Mime
+- type: startingGear
+  id: MimeGear
   equipment:
-    head: ClothingHeadHatMimesoft
-    eyes: ClothingEyesGlassesCheapSunglasses
-    neck: ClothingNeckScarfStripedZebra
-    outerClothing: ClothingOuterWinterMime
+    gloves: ClothingHandsGlovesColorWhite
+    shoes: ClothingShoesColorWhite
+    id: MimePDA
+    pocket1: CrayonMime
+    ears: ClothingHeadsetService
+  storage:
+    back:
+    - RubberStampMime

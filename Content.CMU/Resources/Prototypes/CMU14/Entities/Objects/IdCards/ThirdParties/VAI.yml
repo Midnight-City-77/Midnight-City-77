@@ -5,7 +5,6 @@
   name: vai contractor ID card
   components:
   - type: PresetIdCard
-    job: AU14VAIMercenary
   - type: ItemIFF
     factions:
     - FactionVAI

@@ -1,0 +1,164 @@
+# Midnight City: 6th Street
+# Tier: Minor
+
+# The Captain
+- type: job
+  parent: CMJobBase
+  id: MCCaptain
+  name: mc-job-name-6th-street-captain
+  description: mc-job-description-6th-street-captain
+  setPreference: true
+  playTimeTracker: MCJob6thStreetCaptain
+  weight: 4
+  startingGear: MCGear6thStreetCaptain
+  icon: "CMJobIconSquadLeader"
+  joinNotifyCrew: true
+  supervisors: cm-job-supervisors-mc-6th-street
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 2
+        RMCSkillCqc: 2
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 2
+        RMCSkillIntel: 1
+        RMCSkillLeadership: 3
+        RMCSkillMedical: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-6th-street-captain
+
+# The Lieutenant
+- type: job
+  parent: CMJobBase
+  id: MCLieutenant
+  name: mc-job-name-6th-street-lieutenant
+  description: mc-job-description-6th-street-lieutenant
+  setPreference: true
+  playTimeTracker: MCJob6thStreetLieutenant
+  weight: 3
+  startingGear: MCGear6thStreetLieutenant
+  icon: "CMJobIconFireteamLeader"
+  supervisors: cm-job-supervisors-mc-6th-street
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 2
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 2
+        RMCSkillLeadership: 2
+        RMCSkillMedical: 1
+        RMCSkillVehicles: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-6th-street-lieutenant
+
+# The Corporal
+- type: job
+  parent: CMJobBase
+  id: MCCorporal
+  name: mc-job-name-6th-street-corporal
+  description: mc-job-description-6th-street-corporal
+  setPreference: true
+  playTimeTracker: MCJob6thStreetCorporal
+  weight: 2
+  startingGear: MCGear6thStreetCorporal
+  icon: "RMCJobIconRifleman"
+  supervisors: cm-job-supervisors-mc-6th-street
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 2
+        RMCSkillCqc: 1
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 2
+        RMCSkillMedical: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-6th-street-corporal
+
+# The Private
+- type: job
+  parent: CMJobBase
+  id: MCPrivate
+  name: mc-job-name-6th-street-private
+  description: mc-job-description-6th-street-private
+  setPreference: true
+  playTimeTracker: MCJob6thStreetPrivate
+  weight: 1
+  startingGear: MCGear6thStreetPrivate
+  icon: "RMCJobIconRifleman"
+  supervisors: cm-job-supervisors-mc-6th-street
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 1
+        RMCSkillCqc: 1
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-6th-street-private
+
+- type: startingGear
+  id: MCGear6thStreetCaptain
+  equipment:
+    jumpsuit: MCJumpsuitColonistArmband
+    outerClothing: RMCArmorVestFlak
+    gloves: CMHandsBrown
+    shoes: CMBootsBrown
+    ears: CMHeadset
+    id: CMIDCardColonist
+    pocket1: RMCPouchGeneralLarge
+
+- type: startingGear
+  id: MCGear6thStreetLieutenant
+  equipment:
+    jumpsuit: MCJumpsuitColonistArmband
+    outerClothing: RMCArmorVestCivilian
+    gloves: CMHandsBrown
+    shoes: CMBootsBrown
+    ears: CMHeadset
+    id: CMIDCardColonist
+
+- type: startingGear
+  id: MCGear6thStreetCorporal
+  equipment:
+    jumpsuit: MCJumpsuitColonistArmband
+    outerClothing: RMCArmorVestCivilian
+    gloves: CMHandsBrown
+    shoes: CMBootsBrown
+    ears: CMHeadset
+    id: CMIDCardColonist
+
+- type: startingGear
+  id: MCGear6thStreetPrivate
+  equipment:
+    jumpsuit: MCJumpsuitColonistArmband
+    gloves: CMHandsBrown
+    shoes: CMBootsBrown
+    id: CMIDCardColonist
+
+- type: playTimeTracker
+  id: MCJob6thStreetCaptain
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJob6thStreetLieutenant
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJob6thStreetCorporal
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJob6thStreetPrivate
+  isHumanoid: true

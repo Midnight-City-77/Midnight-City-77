@@ -1,10 +1,9 @@
-﻿- type: entity
+- type: entity
   parent: CMIDCardStandardDogtag
   id: CMDogtagRifleman
   name: Rifleman's dogtags
   components:
   - type: PresetIdCard
-    job: CMRifleman
 
 - type: entity
   parent: [ RMCIDCardStandardDogtagHidden, CMDogtagRifleman ]
@@ -17,7 +16,6 @@
   name: Combat Tech's dogtags
   components:
   - type: PresetIdCard
-    job: CMCombatTech
 
 - type: entity
   parent: [ RMCIDCardStandardDogtagHidden, CMDogtagCombatTech ]
@@ -30,7 +28,6 @@
   name: Fireteam Leader's dogtags
   components:
   - type: PresetIdCard
-    job: CMFireteamLeader
 
 - type: entity
   parent: [ RMCIDCardStandardDogtagHidden, CMDogtagFireteamLeader ]
@@ -43,7 +40,6 @@
   name: Hospital Corpsman's dogtags
   components:
   - type: PresetIdCard
-    job: CMHospitalCorpsman
 
 - type: entity
   parent: [ RMCIDCardStandardDogtagHidden, CMDogtagHospitalCorpsman ]
@@ -56,7 +52,6 @@
   name: Smart Gun Operator's dogtags
   components:
   - type: PresetIdCard
-    job: CMSmartGunOperator
 
 - type: entity
   parent: [ RMCIDCardStandardDogtagHidden, CMDogtagSmartGunOperator ]
@@ -69,7 +64,6 @@
   name: Squad Leader's dogtags
   components:
   - type: PresetIdCard
-    job: CMSquadLeader
 
 - type: entity
   parent: [ RMCIDCardStandardDogtagHidden, CMDogtagSquadLeader ]
@@ -82,7 +76,6 @@
   name: Weapons Specialist's dogtags
   components:
   - type: PresetIdCard
-    job: CMWeaponsSpecialist
 
 - type: entity
   parent: [ RMCIDCardStandardDogtagHidden, CMDogtagWeaponsSpecialist ]
@@ -97,7 +90,6 @@
   name: Hospital Corpsman's dogtags
   components:
   - type: PresetIdCard
-    job: CMPVEHospitalCorpsman
 
 - type: entity
   parent: [ RMCIDCardStandardDogtagHidden, RMCDogtagPVEHospitalCorpsman ]
@@ -110,7 +102,6 @@
   name: Rifleman's dogtags
   components:
   - type: PresetIdCard
-    job: CMPVERifleman
 
 - type: entity
   parent: [ RMCIDCardStandardDogtagHidden, RMCDogtagPVERifleman ]
@@ -123,7 +114,6 @@
   name: Smart Gun Operator's dogtags
   components:
   - type: PresetIdCard
-    job: CMPVESmartGunOperator
 
 - type: entity
   parent: [ RMCIDCardStandardDogtagHidden, RMCDogtagPVESmartGunOperator ]
@@ -136,7 +126,6 @@
   name: Squad Leader's dogtags
   components:
   - type: PresetIdCard
-    job: CMPVESquadLeader
 
 - type: entity
   parent: [ RMCIDCardStandardDogtagHidden, RMCDogtagPVESquadLeader ]
@@ -149,7 +138,6 @@
   name: Section Sergeant's dogtags
   components:
   - type: PresetIdCard
-    job: CMPVESectionSergeant
 
 - type: entity
   parent: [ RMCIDCardStandardDogtagHidden, RMCDogtagPVESectionSergeant ]

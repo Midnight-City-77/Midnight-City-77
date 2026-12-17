@@ -63,8 +63,7 @@ public sealed partial class SquadSystem : EntitySystem
     [Dependency] private SharedRMCBanSystem _rmcBan = default!;
     [Dependency] private SharedCMChatSystem _rmcChat = default!;
 
-    private static readonly ProtoId<JobPrototype> SquadLeaderJob = "CMSquadLeader";
-    private static readonly ProtoId<JobPrototype> IntelOfficerJob = "CMIntelOfficer";
+    private const string SquadLeaderJobId = "CMSquadLeader";
     public static readonly EntProtoId<SquadTeamComponent> EchoSquadId = "SquadEcho";
 
     private static readonly Dictionary<string, HashSet<ProtoId<RadioChannelPrototype>>>
@@ -440,9 +439,6 @@ public sealed partial class SquadSystem : EntitySystem
                 jobBuilder.Add(job);
         }
 
-        if (_prototypes.TryIndex(IntelOfficerJob, out var intelJob))
-            jobBuilder.Add(intelJob);
-
         SquadRolePrototypes = jobBuilder.ToImmutable();
     }
 
@@ -779,12 +775,6 @@ public sealed partial class SquadSystem : EntitySystem
         if (HasComp<SquadLeaderComponent>(toPromote))
             return;
 
-        if (_rmcBan.IsJobBanned(toPromote.Owner, SquadLeaderJob))
-        {
-            _popup.PopupCursor(Loc.GetString("rmc-overwatch-console-marine-unfit-to-lead", ("marineName", Name(toPromote))), user, PopupType.MediumCaution);
-            return;
-        }
-
         if (_mobState.IsDead(toPromote))
         {
             _popup.PopupCursor(Loc.GetString("rmc-overwatch-console-marine-is-kia-exclamation", ("marineName", Name(toPromote))), user, PopupType.MediumCaution);
@@ -933,7 +923,7 @@ public sealed partial class SquadSystem : EntitySystem
 
     public bool IsSquadLeader(ProtoId<JobPrototype> job)
     {
-        return job == SquadLeaderJob;
+        return job.Id == SquadLeaderJobId;
     }
 
     public bool HasSpaceForRole(Entity<SquadTeamComponent> squad, ProtoId<JobPrototype> job)

@@ -17,6 +17,7 @@
   rules:
   - AuVoteRule
   - ColonyAntags
+  - MC77AddRoster
 
 - type: gamePreset
   id: DistressSignal
@@ -55,6 +56,9 @@
   - AuVoteRule
   - PlatoonSpawn
   - RemoveAllJobs
+  # MC77AddRoster has no shipFaction, and in a Distress round a no-faction AddJobsRule zeroes every
+  # station job before adding its own: it has to run right after RemoveAllJobs, before the govfor rules.
+  - MC77AddRoster
   - AddGovfor
   - AddGovforAuxiliaryStaffDistress
   - DistressAntags
@@ -86,69 +90,4 @@
   - AddClf
   - ColonyAntags
   - InsWinConditionsRule
-
-- type: gamePreset
-  id: ForceOnForce
-  allowDiggingDown: false
-  alias:
-  - forceonforce
-  name: cmu-gamemode-forceonforce-name
-  showInVote: true
-  description: cmu-gamemode-forceonforce-desc
-  minPlayers: 165
-  burrowedLarvaEnabled: false
-  requiresOpforVote: true
-  requiresGovforVote: true
-  strandedYautjaEnabled: true
-  thirdPartyAutoSpawn: true
-  thirdPartyInterval: 1800
-  thirdPartyRatio: 0.10
-  maxThirdParties: 4
-  dropshipFabricatorStartingPoints: 25000
-  supportedPlanets:
-  - ForceOnForcePlanetPool
-  rules:
-  - AuVoteRule
-  - PlatoonSpawn
-  - RemoveAllJobs
-  - AddGovfor
-  - AddGovforAuxiliaryStaff
-  - AddOpfor
-  - AddOpforAuxiliaryStaff
-  - AddColonist
-  - FoFAntags
-  - FoFTimeLimitRule
-
-- type: gamePreset
-  id: Jailbreak
-  alias:
-  - jailbreak
-  name: Jailbreak
-  showInVote: false
-  description: Jailbreak mode
-  rules:
-  - AuVoteRule
-  supportedPlanets:
-  - AuPlanetFiorina
-
-- type: gamePreset
-  id: Prometheus
-  alias:
-  - prometheus
-  name: Prometheus
-  showInVote: false
-  description: Prometheus mode
-  rules:
-  - AuVoteRule
-
-- type: gamePreset
-  id: Criminal
-  alias:
-  - criminal
-  name: Criminal
-  showInVote: false
-  description: Criminal mode
-  rules:
-  - AuVoteRule
-  supportedPlanets:
-  - AuPlanetFiorina
+  - MC77AddRoster

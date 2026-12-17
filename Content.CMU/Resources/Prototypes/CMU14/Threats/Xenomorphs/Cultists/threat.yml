@@ -15,8 +15,7 @@
 
 - type: partySpawn
   id: cultistPartyThreat
-  leadersToSpawn:
-    CMXenoQueen: 1
+  leadersToSpawn: {}
   gruntsToSpawn:
     cultistJob: 3
   spawnTogether: true
@@ -28,8 +27,7 @@
 
 - type: partySpawn
   id: cultistParty
-  leadersToSpawn:
-    CMXenoQueen: 1
+  leadersToSpawn: {}
   gruntsToSpawn:
     cultistJob: 2
   spawnTogether: true

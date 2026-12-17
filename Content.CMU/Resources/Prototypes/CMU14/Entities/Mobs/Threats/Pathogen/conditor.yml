@@ -43,7 +43,6 @@
         Quantity: 1
   - type: XenoDevour
   - type: Xeno
-    role: CMU14JobPathogenConditor
     tier: 3
     hudOffset: -0.1, 0.25
     emoteSounds: Pathogen

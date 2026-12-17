@@ -229,14 +229,19 @@ namespace Content.Client.Lobby.UI
             #region Gender
 
             // CMU14: one loadout selection shared by every job.
+            // The MC77 roster has no loadout prototypes, so the button only shows when one exists.
+            GlobalLoadoutButton.Visible = _prototypeManager.HasIndex<RoleLoadoutPrototype>(HumanoidCharacterProfile.GlobalLoadoutId);
             GlobalLoadoutButton.OnPressed += _ =>
             {
                 if (Profile == null)
                     return;
 
+                if (!_prototypeManager.TryIndex<RoleLoadoutPrototype>(HumanoidCharacterProfile.GlobalLoadoutId, out var globalLoadoutProto))
+                    return;
+
                 var loadout = Profile.GetLoadoutOrDefault(HumanoidCharacterProfile.GlobalLoadoutId,
                     _playerManager.LocalSession, Profile.Species, _entManager, _prototypeManager).Clone();
-                OpenLoadout(null, loadout, _prototypeManager.Index<RoleLoadoutPrototype>(HumanoidCharacterProfile.GlobalLoadoutId),
+                OpenLoadout(null, loadout, globalLoadoutProto,
                     HumanoidCharacterProfile.GlobalLoadoutId, Loc.GetString("cmu-global-loadout-button"));
             };
 

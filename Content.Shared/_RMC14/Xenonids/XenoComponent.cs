@@ -14,8 +14,8 @@ namespace Content.Shared._RMC14.Xenonids;
 [Access(typeof(XenoSystem))]
 public sealed partial class XenoComponent : Component
 {
-    [DataField(required: true), AutoNetworkedField]
-    public ProtoId<JobPrototype> Role;
+    [DataField, AutoNetworkedField]
+    public ProtoId<JobPrototype> Role = "MCCivilian";
 
     [DataField, AutoNetworkedField]
     public List<EntProtoId> ActionIds = new();

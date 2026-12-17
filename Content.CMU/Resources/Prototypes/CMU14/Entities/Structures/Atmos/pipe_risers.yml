@@ -2,7 +2,7 @@
 # Screwdriver is reserved for construction, so layer cycling is locked.
 # Multitool opens the service panel; with the panel open, crowbar deconstructs.
 - type: entity
-  parent: [CMUGasPipeFourway, ConstructibleMachine]
+  parent: [ConstructibleMachine]
   id: CMUPipeRiserUp
   name: PR3-UG Pipe Riser, Up
   suffix: CM14, MultiZ
@@ -31,7 +31,7 @@
     pairKind: pipe
 
 - type: entity
-  parent: [CMUGasPipeFourway, ConstructibleMachine]
+  parent: [ConstructibleMachine]
   id: CMUPipeRiserDown
   name: PR3-DG Pipe Riser, Down
   suffix: CM14, MultiZ

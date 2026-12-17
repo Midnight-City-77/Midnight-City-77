@@ -132,7 +132,6 @@
     - FireteamLeader
     - BattleBuddy
     - PrimaryLandingZone
-    - OpforSeniorEnlistedAdvisor
 
 - type: entity
   parent: AU14HeadsetOpforMarine

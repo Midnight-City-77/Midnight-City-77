@@ -8,7 +8,6 @@ using Content.Shared._RMC14.Announce;
 using Content.Shared._RMC14.Input;
 using Content.Shared._RMC14.Inventory;
 using Content.Shared.Chat;
-using Content.Shared.CMU14.Round.Antags.Rider;
 using Content.Shared.CMU14.Threats;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Inventory;
@@ -49,51 +48,6 @@ public sealed class CMUInboxClientTest : GameTest
                 Assert.That(filter.Build(AnnouncementTarget.Govfor).Recipients, Does.Not.Contain(ServerSession));
             }
         });
-    }
-
-    [Test]
-    public async Task LocalYautjaSpeechFollowsTheControllingRider()
-    {
-        var map = await Pair.CreateTestMap();
-        EntityUid hunter = default;
-        EntityUid rider = default;
-        EntityUid host = default;
-        await Server.WaitPost(() =>
-        {
-            hunter = SEntMan.SpawnEntity("CMUMobYautja", map.GridCoords);
-            rider = SEntMan.SpawnEntity("CMURiderHatchling", map.GridCoords);
-            host = SEntMan.SpawnEntity("CMMobHuman", map.GridCoords);
-            Server.System<LanguageSystem>().SetLanguage(hunter, "Yautja");
-        });
-
-        var messages = new List<ChatMessage>();
-        var controller = Client.ResolveDependency<IUserInterfaceManager>().GetUIController<ChatUIController>();
-        await Client.WaitPost(() => controller.MessageAdded += messages.Add);
-        try
-        {
-            foreach (var (body, seized, expected) in new[] { (rider, false, true), (host, false, false), (host, true, true) })
-            {
-                await Server.WaitPost(() => Server.PlayerMan.SetAttachedEntity(ServerSession!, body));
-                await Pair.RunTicksSync(3);
-                await Client.WaitPost(messages.Clear);
-                await Server.WaitPost(() =>
-                {
-                    var controlling = SEntMan.GetComponent<RiderComponent>(rider);
-                    SEntMan.EnsureComponent<RiddenComponent>(host).Rider = rider;
-                    controlling.SeizeActive = seized;
-                    Server.System<ChatSystem>().TrySendInGameICMessage(hunter, "listen to the hunter", InGameICChatType.Speak,
-                        hideChat: false, ignoreActionBlocker: true);
-                    controlling.SeizeActive = false;
-                });
-                await Pair.RunTicksSync(3);
-                await Client.WaitAssertion(() => Assert.That(messages.Any(message => message.Channel == ChatChannel.Local &&
-                    message.Message.Contains("listen to the hunter", StringComparison.OrdinalIgnoreCase)), Is.EqualTo(expected)));
-            }
-        }
-        finally
-        {
-            await Client.WaitPost(() => controller.MessageAdded -= messages.Add);
-        }
     }
 
     [Test]

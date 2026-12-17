@@ -77,7 +77,6 @@
   name: commanding officer ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORPlatCo
 
 - type: entity
   parent: CMUIDCardGoldGOVFOR
@@ -85,7 +84,6 @@
   name: plt. executive officer ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORAdjutant
 
 - type: entity
   parent: CMUIDCardSilverGOVFOR
@@ -93,7 +91,6 @@
   name: plt. operations officer ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORPlatOp
 
 - type: entity
   parent: CMUIDCardSilverGOVFOR
@@ -101,7 +98,6 @@
   name: engineering officer ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFOROfficerEngi
 
 - type: entity
   parent: CMUIDCardSilverGOVFOR
@@ -109,7 +105,6 @@
   name: intelligence officer ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFOROfficerIntel
 
 - type: entity
   parent: CMUIDCardSilverGOVFOR
@@ -117,7 +112,6 @@
   name: logistics officer ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFOROfficerLogistics
 
 - type: entity
   parent: CMUIDCardSilverGOVFOR
@@ -125,7 +119,6 @@
   name: chief military police ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFOROfficerMP
 
 - type: entity
   parent: CMUIDCardSilverGOVFOR
@@ -133,7 +126,6 @@
   name: chief medical officer ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFOROfficerMedical
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -141,7 +133,6 @@
   name: transport pilot dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORDSPilot
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -149,7 +140,6 @@
   name: gunship pilot dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORGunshipPilot
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -157,7 +147,6 @@
   name: fighter pilot dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORFighterPilot
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -165,7 +154,6 @@
   name: fighter systems officer dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORFighterSystemsOfficer
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -173,7 +161,6 @@
   name: dropship crew chief dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORDCC
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -181,7 +168,6 @@
   name: platoon sergeant dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORSectionSergeant
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -189,7 +175,6 @@
   name: squad leader dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORSquadSergeant
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -197,7 +182,6 @@
   name: squad rifleman dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORSquadRifleman
 
 - type: entity
   parent: AU14IDCardGOVFOR
@@ -205,7 +189,6 @@
   name: combat correspondent ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORCombatCorrespondent
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -213,7 +196,6 @@
   name: weapons specialist dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORWeaponsSpecialist
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -221,7 +203,6 @@
   name: drone operator dog tags
   components:
   - type: PresetIdCard
-    job: CMUJobGOVFORDroneOperator
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -229,7 +210,6 @@
   name: squad automatic rifleman dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORSquadAutomaticRifleman
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -237,7 +217,6 @@
   name: platoon corpsman dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORPlatoonCorpsman
 
 - type: entity
   parent: AU14IDCardGOVFOR
@@ -245,7 +224,6 @@
   name: nurse ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORNurse
 
 - type: entity
   parent: AU14IDCardGOVFORNurse
@@ -277,7 +255,6 @@
   name: fireteam leader dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORRadioTelephoneOperator
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -285,7 +262,6 @@
   name: radio traffic operator dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORRadioTrafficOperator
 
 - type: entity
   parent: AU14IDCardGOVFOR
@@ -293,7 +269,6 @@
   name: logistics technician ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORAuxTech
 
 - type: entity
   parent: AU14IDCardGOVFOR
@@ -301,7 +276,6 @@
   name: engineering technician ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFOREngineeringTech
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -309,7 +283,6 @@
   name: vehicle crewman dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORVehicleCrewman
 
 - type: entity
   parent: CMUDogTagsGOVFOR
@@ -317,7 +290,6 @@
   name: vehicle commander dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORVehicleCommander
 
 - type: entity
   parent: AU14IDCardGOVFOR
@@ -325,7 +297,6 @@
   name: support synthetic ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORAuxSupportSynth
 
 - type: entity
   parent: AU14IDCardGOVFORAuxSupportSynth
@@ -373,7 +344,6 @@
   name: combat technician dog tags
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORSquadCombatTech
 
 - type: entity
   parent: CMUIDCardSilverGOVFOR
@@ -381,7 +351,6 @@
   name: advisor ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORadvisor
 
 - type: entity
   parent: CMUIDCardSilverGOVFOR
@@ -389,7 +358,6 @@
   name: doctor ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORMilitaryDoctor
 
 - type: entity
   parent: AU14IDCardGOVFORDoctor
@@ -421,7 +389,6 @@
   name: military policeman ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORMilitaryPoliceMan
 
 - type: entity
   parent: AU14IDCardGOVFOR
@@ -430,7 +397,6 @@
   name: Working Joe ID card
   components:
   - type: PresetIdCard
-    job: AU14JobGOVFORWorkingJoe
 
 - type: entity
   parent: AU14IDCardGOVFOR
@@ -438,7 +404,6 @@
   name: high command adjutant ID card
   components:
   - type: PresetIdCard
-    job: CMUJobGOVFORAdjutantDress
 
 - type: entity
   parent: CMIDCardGold
@@ -447,7 +412,6 @@
   name: brigadier general ID card
   components:
   - type: PresetIdCard
-    job: CMUJobGOVFORBrigadierGeneral
   - type: ItemIFF
     factions:
     - GOVFOR
@@ -458,4 +422,3 @@
   name: VIP escort detail ID card
   components:
   - type: PresetIdCard
-    job: CMUJobGOVFORVipEscort

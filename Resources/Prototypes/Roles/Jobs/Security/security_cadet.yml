@@ -1,27 +1,3 @@
-- type: job
-  id: SecurityCadet
-  name: job-name-cadet
-  description: job-description-cadet
-  playTimeTracker: JobSecurityCadet
-  requirements:
-    - !type:OverallPlaytimeRequirement
-      time: 10h
-    - !type:DepartmentTimeRequirement
-      department: Security
-      time: 10h
-      inverted: true # stop playing intern if you're good at security!
-  startingGear: SecurityCadetGear
-  icon: "JobIconSecurityCadet"
-  supervisors: job-supervisors-security
-  access:
-  - Security
-  - Brig
-  - Maintenance
-  - External
-  - Cryogenics
-  special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
 
 - type: startingGear
   id: SecurityCadetGear
@@ -37,15 +13,3 @@
     back:
     - Flash
     - MagazinePistol
-
-- type: chameleonOutfit
-  id: SecurityCadetChameleonOutfit
-  job: SecurityCadet
-  hasMindShield: true
-  equipment:
-    head: ClothingHeadHelmetBasic
-    eyes: ClothingEyesHudSecurity
-    mask: ClothingMaskGasSecurity
-    neck: ClothingNeckScarfStripedRed
-    belt: ClothingBeltSecurity
-    gloves: ClothingHandsGlovesColorBlack

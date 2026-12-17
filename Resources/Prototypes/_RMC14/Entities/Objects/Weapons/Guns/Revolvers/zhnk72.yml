@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   parent: [RMCBaseSlideMagazineVisualsBallistic, RMCWeaponRevolverBase]
   id: RMCWeaponRevolverZHNK72
   name: ZHNK-72 revolver

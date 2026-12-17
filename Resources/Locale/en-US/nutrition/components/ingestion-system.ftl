@@ -30,11 +30,20 @@ ingestion-verb-drink = Drink
   *[false] {""}
 }
 
-edible-nom = Nom. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "eat") }
+edible-nom = Nom. {$flavors}{ $satiated ->
+    [true] {" "}You don't feel like you could eat any more.
+   *[false] {""}
+}
 edible-nom-other = Nom.
-edible-slurp = Slurp. {$flavors}{ -edible-satiated(satiated: $satiated, verb: "drink") }
+edible-slurp = Slurp. {$flavors}{ $satiated ->
+    [true] {" "}You don't feel like you could drink any more.
+   *[false] {""}
+}
 edible-slurp-other = Slurp.
-edible-swallow = You swallow { THE($food) }.{ -edible-satiated(satiated: $satiated, verb: "swallow") }
+edible-swallow = You swallow { THE($food) }.{ $satiated ->
+    [true] {" "}You don't feel like you could swallow any more.
+   *[false] {""}
+}
 edible-gulp = Gulp. {$flavors}
 edible-gulp-other = Gulp.
 
@@ -57,5 +66,8 @@ edible-verb-pill = swallow
 ## Force feeding
 
 edible-force-feed = {CAPITALIZE(THE($user))} is trying to make you {$verb} something!
-edible-force-feed-success = {CAPITALIZE(THE($user))} forced you to {$verb} something! {$flavors}{ -edible-satiated(satiated: $satiated, verb: $verb) }
+edible-force-feed-success = {CAPITALIZE(THE($user))} forced you to {$verb} something! {$flavors}{ $satiated ->
+    [true] {" "}You don't feel like you could { $verb } any more.
+   *[false] {""}
+}
 edible-force-feed-success-user = You successfully feed {THE($target)}

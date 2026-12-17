@@ -44,8 +44,6 @@
   id: BaseNukeops
   prefRoles:
   - GenericTeamAntagonist # For antag ban purposes
-  roleLoadout:
-  - RoleSurvivalNukie
   components:
   - type: NukeOperative
   - type: NpcFactionMember
@@ -139,16 +137,6 @@
   equipment:
     pocket2: BaseUplinkRadio40TC
 
-- type: chameleonOutfit
-  id: NukeopsOutfit
-  name: roles-antag-nuclear-operative-name
-  startingGear: SyndicateOperativeGearFullNoUplink
-  icon: "JobIconSyndicateOperative"
-  equipment:
-    head: ClothingHeadHelmetHardsuitSyndie
-    neck: ClothingNeckScarfStripedSyndieRed
-
-#Nuclear Operative Commander Gear
 - type: startingGear
   id: SyndicateCommanderGearFull
   parent: SyndicateOperativeGearFull
@@ -159,16 +147,6 @@
   inhand:
   - NukeOpsDeclarationOfWar
 
-- type: chameleonOutfit
-  id: NukeopsCommanderOutfit
-  name: roles-antag-nuclear-operative-commander-name
-  startingGear: SyndicateCommanderGearFull
-  icon: "JobIconSyndicateCommander"
-  equipment:
-    head: ClothingHeadHelmetHardsuitSyndieCommander
-    neck: ClothingNeckScarfStripedSyndieGreen
-
-#Nuclear Operative Medic Gear
 - type: startingGear
   id: SyndicateOperativeMedicFull
   parent: SyndicateOperativeGearFull
@@ -190,16 +168,6 @@
     - CombatMedipen
     - DeathAcidifierImplanter
 
-- type: chameleonOutfit
-  id: NukeopsMedicOutfit
-  name: roles-antag-nuclear-operative-agent-name
-  startingGear: SyndicateOperativeMedicFull
-  icon: "JobIconSyndicateCorpsman"
-  equipment:
-    head: ClothingHeadHelmetHardsuitSyndieMedic
-    neck: ClothingNeckScarfStripedLightBlue
-
-#Lone Operative Gear
 - type: startingGear
   id: SyndicateLoneOperativeGearFull
   parent: SyndicateOperativeGearFull

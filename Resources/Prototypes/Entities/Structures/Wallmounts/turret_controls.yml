@@ -110,30 +110,19 @@
     - Atmospherics
     - Bar
     - BasicSilicon
-    - Borg
     - Brig
-    - Detective
-    - Captain
     - Cargo
     - Chapel
     - Chemistry
-    - ChiefEngineer
-    - ChiefMedicalOfficer
     - Command
     - Cryogenics
     - Engineering
     - External
-    - HeadOfPersonnel
-    - HeadOfSecurity
     - Hydroponics
-    - Janitor
     - Kitchen
-    - Lawyer
     - Maintenance
     - Medical
-    - Quartermaster
     - Research
-    - ResearchDirector
     - Salvage
     - Security
     - Service
@@ -192,13 +181,11 @@
   - type: TurretTargetSettings
     exemptAccessLevels:
     - BasicSilicon
-    - Borg
   - type: DeployableTurretController
     accessGroups:
     - Silicon
     accessLevels:
     - BasicSilicon
-    - Borg
 
 - type: entity
   parent: WeaponEnergyTurretStationControlPanelBase
@@ -215,7 +202,6 @@
     exemptAccessLevels:
     - Security
     - BasicSilicon
-    - Borg
 
 - type: entity
   parent: WeaponEnergyTurretStationControlPanelBase
@@ -232,4 +218,3 @@
     exemptAccessLevels:
     - Command
     - BasicSilicon
-    - Borg

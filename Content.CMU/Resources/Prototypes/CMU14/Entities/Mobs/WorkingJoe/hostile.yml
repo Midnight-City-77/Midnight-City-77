@@ -14,38 +14,12 @@
   - CLF
   - AUBureau
   - AUWeYu
-  - CMULasalle
   - UNMC # legacy
   - NanoTrasen # legacy
   - SPP # legacy
   - Halcyon # legacy
   - TSE # legacy
   - WeYa # legacy
-
-- type: startingGear
-  id: CMUGearHostileWorkingJoe
-  equipment:
-    shoes: CMBootsBlack
-    jumpsuit: CMJumpsuitAverageJoe
-    pocket1: RMCPouchTools
-  # Crowbar for unpowered doors and podlocks, welder for damaged Joes; the free pocket takes a reset key.
-  storage:
-    pocket1:
-    - CMCrowbar
-    - CMWelder
-
-- type: startingGear
-  id: CMUGearHostileWorkingJoeHazmat
-  equipment:
-    shoes: AU14BootsCBRN
-    gloves: RMCHandsVeteranCBRN
-    jumpsuit: AU14JoeHazmat
-    pocket1: RMCPouchTools
-  # Crowbar for unpowered doors and podlocks, welder for damaged Joes; the free pocket takes a reset key.
-  storage:
-    pocket1:
-    - CMCrowbar
-    - CMWelder
 
 - type: entity
   parent: AU14MobWorkingJoe
@@ -408,3 +382,27 @@
   components:
   - type: ConditionalSpawner
     chance: 0.8
+
+- type: startingGear
+  id: CMUGearHostileWorkingJoe
+  equipment:
+    shoes: CMBootsBlack
+    jumpsuit: CMJumpsuitAverageJoe
+    pocket1: RMCPouchTools
+  # Crowbar for unpowered doors and podlocks, welder for damaged Joes; the free pocket takes a reset key.
+  storage:
+    pocket1:
+    - CMCrowbar
+    - CMWelder
+- type: startingGear
+  id: CMUGearHostileWorkingJoeHazmat
+  equipment:
+    shoes: AU14BootsCBRN
+    gloves: RMCHandsVeteranCBRN
+    jumpsuit: AU14JoeHazmat
+    pocket1: RMCPouchTools
+  # Crowbar for unpowered doors and podlocks, welder for damaged Joes; the free pocket takes a reset key.
+  storage:
+    pocket1:
+    - CMCrowbar
+    - CMWelder

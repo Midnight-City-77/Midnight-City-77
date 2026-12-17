@@ -46,7 +46,6 @@
       650: Critical
       750: Dead
   - type: Xeno
-    role: CMXenoRavager
     actionIds:
     - ActionXenoRest
     - ActionXenoRegurgitate
@@ -63,8 +62,7 @@
     standHealingMultiplier: 0.66
   - type: XenoHeavy
   - type: XenoDevolve
-    devolvesTo:
-    - CMXenoLurker
+    devolvesTo: []
   - type: XenoDevour
   - type: XenoPlasma
     plasma: 300
@@ -244,7 +242,6 @@
   - type: XenoShield
   - type: XenoStrain
     name: rmc-xeno-berserker-name
-    baseCaste: CMXenoRavager # CMU14: allow returning to the unstrained caste.
     description: rmc-xeno-berserker-description
     popup: rmc-xeno-berserker-popup
   - type: XenoPlasma
@@ -336,7 +333,6 @@
     explosionArmor: 100
   - type: XenoStrain
     name: rmc-xeno-hedgehog-name
-    baseCaste: CMXenoRavager # CMU14: allow returning to the unstrained caste.
     description: rmc-xeno-hedgehog-description
     popup: rmc-xeno-hedgehog-popup
   - type: XenoPlasma

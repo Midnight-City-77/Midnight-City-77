@@ -1,0 +1,99 @@
+# Midnight City: RCPD job spawn points.
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCStateMarshallSpawn
+  name: State Marshal Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCStateMarshall
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: chief_military_police
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCStateCaptainSpawn
+  name: State Captain Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCStateCaptain
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: warden
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCChiefRangerSpawn
+  name: Chief Ranger Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCChiefRanger
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: military_police
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCStateRangerSpawn
+  name: State Ranger Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCStateRanger
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: military_police
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCStateOfficerSpawn
+  name: State Officer Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCStateOfficer
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: military_police
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCDispatcherSpawn
+  name: Dispatcher Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCDispatcher
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: intel_officer
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCStateDetectiveSpawn
+  name: State Detective Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCStateDetective
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: intel_officer

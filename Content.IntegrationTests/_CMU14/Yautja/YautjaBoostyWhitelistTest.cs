@@ -21,7 +21,7 @@ namespace Content.IntegrationTests.CMU14.Yautja;
 [TestFixture]
 public sealed class YautjaBoostyWhitelistTest
 {
-    private static readonly Robust.Shared.Prototypes.ProtoId<JobPrototype> CMUYautjaHunterPrototype = "CMUYautjaHunter";
+    private static readonly string CMUYautjaHunterPrototype = "CMUYautjaHunter";
 
     [Test]
     public async Task BoostyPrioritiesOneThroughFourAllowHunterAndPriorityFiveDoesNot()

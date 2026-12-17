@@ -28,7 +28,7 @@
       - CMAutolathe
       vendorDefinitions:
       - name: CLF UPP Weapon Vendor.
-        baseModel: AU14UPPWeaponsVendor
+        baseModel: AU14ShopkeeperVendor
         sections:
         - name: Weapons
           entries:
@@ -56,10 +56,6 @@
             amount: 3
             points: 3
             max: 3
-          - id: RuMCMachineGunTachanka
-            amount: 2
-            points: 3
-            max: 2
           - id: RMCWeaponSMGType19
             amount: 10
             points: 3
@@ -102,10 +98,6 @@
             amount: 4
             points: 2
             max: 4
-          - id: RuMCMagazineTachankaLarge
-            amount: 30
-            points: 1
-            max: 30
           - id: RMCMagazineSMGType19Drum
             amount: 10
             points: 3
@@ -115,10 +107,6 @@
             points: 1
             max: 10
           - id: CMMagazinePistolM1984
-            amount: 5
-            points: 2
-            max: 5
-          - id: RuMCMagazineUTES-C
             amount: 5
             points: 2
             max: 5
@@ -138,10 +126,6 @@
             amount: 4
             points: 5
             max: 4
-          - id: RuMCWeaponLauncherDisposableFolded
-            amount: 1
-            points: 10
-            max: 1
         - name: Exclusive Weaponry
           entries:
           - id: AU14KitUPPMarksmanType88
@@ -151,10 +135,6 @@
           - id: CMUType23ShotgunCase
             amount: 1
             points: 50
-            max: 1
-          - id: RuMCUTES-CMount
-            amount: 1
-            points: 17
             max: 1
           - id: AU14KitUPPHATHJRA12
             amount: 1
@@ -207,10 +187,6 @@
             amount: 5
             points: 2
             max: 5
-          - id: RuMCArmorBEAR_Heavy
-            amount: 5
-            points: 5
-            max: 5
           - id: AU14UPPNavalInfantryHelmet
             amount: 10
             points: 4
@@ -219,22 +195,10 @@
             amount: 10
             points: 5
             max: 10
-          - id: RuMCArmorBEAR_Light
-            amount: 5
-            points: 7
-            max: 5
           - id: ArmorHelmetSPPHeavy
             amount: 5
             points: 7
             max: 5
-          - id: RuMCArmorBEAR_alt
-            amount: 1
-            points: 30
-            max: 1
-          - id: RuMCBEARInfantryHelmet
-            amount: 1
-            points: 20
-            max: 1
           - id: AU14AltynCustom
             amount: 3
             points: 10

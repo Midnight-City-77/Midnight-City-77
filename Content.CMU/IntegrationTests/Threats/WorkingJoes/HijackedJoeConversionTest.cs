@@ -120,7 +120,7 @@ public sealed class HijackedJoeConversionTest
             var ghostRole = entities.GetComponent<GhostRoleComponent>(mindless);
             Assert.Multiple(() =>
             {
-                Assert.That(ghostRole.JobProto?.Id, Is.EqualTo(CMUHijackedJoeSystem.HijackedJoeJob.Id));
+                Assert.That(ghostRole.JobProto?.Id, Is.EqualTo(CMUHijackedJoeSystem.HijackedJoeJob));
                 Assert.That(ghostRole.Taken, Is.False);
                 Assert.That(ghostRole.Requirements, Is.Not.Null.And.Empty, "no playtime or trait gate");
                 Assert.That(ghostRole.MindRoles.Select(r => r.Id), Does.Contain("CMUMindRoleHijackedJoe"));

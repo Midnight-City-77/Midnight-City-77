@@ -39,8 +39,7 @@
     - type: StaticPrice
       price: 30
     - type: GuideHelp
-      guides:
-      - MedicalDoctor
+      guides: []
 
 - type: entity
   id: Defibrillator

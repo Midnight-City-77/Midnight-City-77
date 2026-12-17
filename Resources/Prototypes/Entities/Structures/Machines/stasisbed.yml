@@ -54,7 +54,6 @@
         mask:
         - LowImpassable
   - type: GuideHelp
-    guides:
-    - MedicalDoctor
+    guides: []
   - type: PowerSwitch
   - type: AmbientMusicMarkerMedical

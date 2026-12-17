@@ -38,7 +38,6 @@
       35: Critical
       70: Dead
   - type: Xeno
-    role: CMXenoLarva
     actionIds:
     - ActionXenoRest
     - ActionXenoWatch
@@ -64,11 +63,7 @@
     canEvolveWithoutGranter: true
     requiresGranter: false
     max: 60
-    evolvesTo:
-    - CMXenoDrone
-    - CMXenoDefender
-    - CMXenoSentinel
-    - CMXenoRunner
+    evolvesTo: []
   - type: XenoHide
   - type: Fixtures
     fixtures:

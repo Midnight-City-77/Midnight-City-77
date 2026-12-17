@@ -80,7 +80,6 @@
     - id: AU14WeaponRifleM41AMK1ReconSuppressed
     - id: CMMagazineRifleM54CMK1
       amount: 5
-    - id: AU14PouchSlingBinocs
 
 - type: entity
   parent: RMCBaseEquipmentCase

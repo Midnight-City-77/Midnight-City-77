@@ -11,7 +11,7 @@ namespace Content.Client.CMU14.Passport;
 public sealed class CMUPassportBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
     /// <summary>The photo shows the holder in this job's (colony) clothes.</summary>
-    private static readonly ProtoId<JobPrototype> PortraitJob = "AU14JobCivilianColonist";
+    private static readonly string PortraitJob = "AU14JobCivilianColonist";
 
     [Dependency] private IPrototypeManager _prototypes = default!;
     [Dependency] private IUserInterfaceManager _ui = default!;
@@ -42,7 +42,7 @@ public sealed class CMUPassportBoundUserInterface(EntityUid owner, Enum uiKey) :
             .WithGender(passport.PortraitGender)
             .WithCharacterAppearance(appearance);
 
-        _prototypes.TryIndex(PortraitJob, out var job);
+        _prototypes.TryIndex<JobPrototype>(PortraitJob, out var job);
         return _ui.GetUIController<LobbyUIController>().LoadProfileEntity(profile, job, job != null);
     }
 

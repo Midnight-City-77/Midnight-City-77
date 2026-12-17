@@ -29,7 +29,7 @@ public sealed partial class YautjaPredatorRoundSystem
         if (ev.JobId is not { } job || !TryGetActivePredatorRule(out var rule))
             return;
 
-        if (job == rule.Comp.PredatorJob.Id || job == AncientJob.Id)
+        if (job == rule.Comp.PredatorJob || job == AncientJob)
             _huntersThisRound.Add(ev.Player.UserId);
     }
 
@@ -40,7 +40,7 @@ public sealed partial class YautjaPredatorRoundSystem
     public void PrepareLateJoinSlot(ICommonSession session, string job)
     {
         if (!TryGetActivePredatorRule(out var rule) ||
-            job != rule.Comp.PredatorJob.Id ||
+            job != rule.Comp.PredatorJob ||
             !CanUseHuntWhitelist(session) ||
             !GetRankSpawnPolicy(ResolveRankForSession(session)).BypassSlotCap)
         {

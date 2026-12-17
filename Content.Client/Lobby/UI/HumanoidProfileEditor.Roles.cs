@@ -376,6 +376,7 @@ public sealed partial class HumanoidProfileEditor
         yield return InsurgencyCivilianJobList;
         yield return ColonyCivilianJobList;
         yield return ColonyThreatJobList;
+        yield return DistressCivilianJobList;
         yield return DistressGovernmentJobList;
         yield return DistressThreatJobList;
     }
@@ -494,6 +495,37 @@ public sealed partial class HumanoidProfileEditor
                 ColonyCivilianJobList,
                 GamemodeColonyFall,
                 $"colony-civilian-{department.ID}",
+                title);
+            yield break;
+        }
+
+        // MC77: the fork's own factions carry a dedicated tag so the colony-only systems (mail,
+        // early warning Joe spawns, colony budgets) don't claim them, but their roles are still
+        // offered on every gamemode's job list.
+        if (department.Faction == "mc77")
+        {
+            var title = department.CustomName ?? Loc.GetString(
+                "humanoid-profile-editor-department-jobs-label",
+                ("departmentName", departmentName));
+            yield return (
+                InsurgencyCivilianJobList,
+                GamemodeInsurgency,
+                $"insurgency-mc77-{department.ID}",
+                title);
+            yield return (
+                DistressCivilianJobList,
+                GamemodeDistressSignal,
+                $"distress-mc77-{department.ID}",
+                title);
+            yield return (
+                FoFColonyJobList,
+                GamemodeForceOnForce,
+                $"fof-mc77-{department.ID}",
+                title);
+            yield return (
+                ColonyCivilianJobList,
+                GamemodeColonyFall,
+                $"colony-mc77-{department.ID}",
                 title);
             yield break;
         }

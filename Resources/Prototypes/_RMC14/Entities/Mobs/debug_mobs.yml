@@ -5,8 +5,6 @@
   suffix: RMC14
   components:
   - type: Marine
-  - type: Loadout
-    prototypes: [ CMGearStaffOfficer ]
 
 - type: entity
   parent: MarkerBase

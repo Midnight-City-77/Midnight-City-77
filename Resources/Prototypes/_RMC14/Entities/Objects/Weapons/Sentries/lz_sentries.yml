@@ -214,4 +214,3 @@
     curve: !type:BoolCurve
   - !type:CanFaceCon
     curve: !type:BoolCurve
-

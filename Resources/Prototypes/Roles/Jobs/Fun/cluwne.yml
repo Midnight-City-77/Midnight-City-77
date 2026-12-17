@@ -1,3 +1,8 @@
+
+- type: startingGear
+  id: HoloClownGear
+  equipment:
+    pocket1: BikeHorn
 - type: startingGear
   id: CluwneGear
   equipment:
@@ -8,20 +13,3 @@
     id: CluwnePDA
     gloves: ClothingHandsGlovesCluwne
     pocket1: CluwneHorn
-
-- type: startingGear
-  id: HoloClownGear
-  equipment:
-    pocket1: BikeHorn
-
-- type: chameleonOutfit
-  id: CluwneChameleonOutfit
-  name: job-title-cluwne
-  startingGear: CluwneGear
-  icon: JobIconCluwne
-  equipment:
-    head: ClothingHeadHatXmasCrown
-    eyes: ClothingEyesBlindfold
-    ears: ClothingHeadsetGrey
-    neck: ClothingHeadHatFlowerWreath
-    outerClothing: ClothingOuterClownPriest

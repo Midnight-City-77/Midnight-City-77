@@ -29,7 +29,7 @@ public sealed partial class KillAllXenoRuleSystem : GameRuleSystem<KillAllXenoRu
     [Dependency] private CMURoundStatisticsSystem _roundStats = default!;
     [Dependency] private ThreatRuleHelper _threatRuleHelper = default!;
 
-    private static readonly ProtoId<JobPrototype> LesserDroneRole = "CMXenoLesserDrone";
+    private static readonly string LesserDroneRole = "CMXenoLesserDrone";
     private static readonly TimeSpan CheckEvery = TimeSpan.FromSeconds(5);
     private const string DefaultWinMsg = "The threat has been eliminated!";
 

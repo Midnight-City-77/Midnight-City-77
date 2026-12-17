@@ -4,10 +4,6 @@
   name: au14-department-colony
   description: au14-department-colony-description
   color: "#e3ce94"
-  roles:
-    - AU14JobCivilianJournalist
-    - AU14JobCivilianUSASFRecruiter
-    - AU14JobCivilianColonySynthetic
+  roles: []
   departmentRadio: null
-  headOfDepartment: AU14JobCivilianColonyAdministrator
   faction: colonist

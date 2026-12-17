@@ -1,0 +1,289 @@
+# Midnight City: Maelstrom
+# Tier: Minor
+
+# Crew Boss
+- type: job
+  parent: CMJobBase
+  id: MCCrewBoss
+  name: mc-job-name-maelstrom-crew-boss
+  description: mc-job-description-maelstrom-crew-boss
+  setPreference: true
+  playTimeTracker: MCJobMaelstromCrewBoss
+  weight: 4
+  startingGear: MCGearMaelstromCrewBoss
+  icon: "CMJobIconSquadLeader"
+  joinNotifyCrew: true
+  supervisors: cm-job-supervisors-mc-maelstrom
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 2
+        RMCSkillCqc: 2
+        RMCSkillEndurance: 3
+        RMCSkillEngineer: 2
+        RMCSkillFirearms: 2
+        RMCSkillIntel: 1
+        RMCSkillLeadership: 3
+        RMCSkillMeleeWeapons: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-maelstrom-crew-boss
+
+# Hands
+- type: job
+  parent: CMJobBase
+  id: MCHands
+  name: mc-job-name-maelstrom-hands
+  description: mc-job-description-maelstrom-hands
+  setPreference: true
+  playTimeTracker: MCJobMaelstromHands
+  weight: 3
+  startingGear: MCGearMaelstromHands
+  icon: "CMJobIconWeaponsSpecialist"
+  supervisors: cm-job-supervisors-mc-maelstrom
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 1
+        RMCSkillCqc: 2
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 3
+        RMCSkillMedical: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-maelstrom-hands
+
+# Wireheads
+- type: job
+  parent: CMJobBase
+  id: MCWireheads
+  name: mc-job-name-maelstrom-wireheads
+  description: mc-job-description-maelstrom-wireheads
+  setPreference: true
+  playTimeTracker: MCJobMaelstromWireheads
+  weight: 2
+  startingGear: MCGearMaelstromWireheads
+  icon: "CMJobIconMaintTech"
+  supervisors: cm-job-supervisors-mc-maelstrom
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 2
+        RMCSkillEndurance: 2
+        RMCSkillEngineer: 3
+        RMCSkillFirearms: 2
+        RMCSkillMedical: 2
+        RMCSkillResearch: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-maelstrom-wireheads
+
+# Psychos
+- type: job
+  parent: CMJobBase
+  id: MCPsychos
+  name: mc-job-name-maelstrom-psychos
+  description: mc-job-description-maelstrom-psychos
+  setPreference: true
+  playTimeTracker: MCJobMaelstromPsychos
+  weight: 2
+  startingGear: MCGearMaelstromPsychos
+  icon: "CMJobIconWeaponsSpecialist"
+  supervisors: cm-job-supervisors-mc-maelstrom
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillCqc: 3
+        RMCSkillEndurance: 3
+        RMCSkillExecution: 2
+        RMCSkillFirearms: 2
+        RMCSkillMedical: 1
+        RMCSkillMeleeWeapons: 3
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-maelstrom-psychos
+
+# Cogs
+- type: job
+  parent: CMJobBase
+  id: MCCogs
+  name: mc-job-name-maelstrom-cogs
+  description: mc-job-description-maelstrom-cogs
+  setPreference: true
+  playTimeTracker: MCJobMaelstromCogs
+  weight: 1
+  startingGear: MCGearMaelstromCogs
+  icon: "CMJobIconMaintTech"
+  supervisors: cm-job-supervisors-mc-maelstrom
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 2
+        RMCSkillEndurance: 2
+        RMCSkillEngineer: 2
+        RMCSkillFirearms: 1
+        RMCSkillPowerLoader: 1
+        RMCSkillVehicles: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-maelstrom-cogs
+
+# Gonks
+- type: job
+  parent: CMJobBase
+  id: MCGonks
+  name: mc-job-name-maelstrom-gonks
+  description: mc-job-description-maelstrom-gonks
+  setPreference: true
+  playTimeTracker: MCJobMaelstromGonks
+  weight: 1
+  startingGear: MCGearMaelstromGonks
+  icon: "RMCJobIconRifleman"
+  supervisors: cm-job-supervisors-mc-maelstrom
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 1
+        RMCSkillCqc: 1
+        RMCSkillEndurance: 1
+        RMCSkillFirearms: 1
+        RMCSkillMeleeWeapons: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-maelstrom-gonks
+
+# Fanatics
+- type: job
+  parent: CMJobBase
+  id: MCFanatics
+  name: mc-job-name-maelstrom-fanatics
+  description: mc-job-description-maelstrom-fanatics
+  setPreference: true
+  playTimeTracker: MCJobMaelstromFanatics
+  weight: 1
+  startingGear: MCGearMaelstromFanatics
+  icon: "RMCJobIconRifleman"
+  supervisors: cm-job-supervisors-mc-maelstrom
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillCqc: 2
+        RMCSkillEndurance: 2
+        RMCSkillExecution: 1
+        RMCSkillFirearms: 2
+        RMCSkillMeleeWeapons: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-maelstrom-fanatics
+
+- type: startingGear
+  id: MCGearMaelstromCrewBoss
+  equipment:
+    jumpsuit: CMJumpsuitSPPCiv4
+    outerClothing: RMCArmorVestFlak
+    head: RMCArmorHelmetSkullcap
+    gloves: CMHandsBlackInsulated
+    shoes: CMBootsGrey
+    ears: CMHeadset
+    id: CMIDCardColonist
+    pocket1: RMCPouchGeneralLarge
+
+- type: startingGear
+  id: MCGearMaelstromHands
+  equipment:
+    jumpsuit: CMJumpsuitSPPCiv2
+    outerClothing: RMCArmorVestFlak
+    head: RMCArmorHelmetSkullcap
+    gloves: CMHandsBlackInsulated
+    shoes: CMBootsGrey
+    ears: CMHeadset
+    id: CMIDCardColonist
+    pocket1: RMCPouchGeneralLarge
+
+- type: startingGear
+  id: MCGearMaelstromWireheads
+  equipment:
+    jumpsuit: CMJumpsuitSPPCiv3
+    outerClothing: RMCArmorVest
+    gloves: CMHandsInsulated
+    shoes: CMBootsGrey
+    ears: CMHeadset
+    id: CMIDCardColonist
+
+- type: startingGear
+  id: MCGearMaelstromPsychos
+  equipment:
+    jumpsuit: CMJumpsuitSPPCiv2
+    outerClothing: RMCArmorVestFlak
+    head: RMCArmorHelmetSkullcap
+    gloves: CMHandsBlackInsulated
+    shoes: CMBootsGrey
+    id: CMIDCardColonist
+
+- type: startingGear
+  id: MCGearMaelstromCogs
+  equipment:
+    jumpsuit: CMJumpsuitSPPCiv3
+    gloves: CMHandsInsulated
+    shoes: CMBootsGrey
+    ears: CMHeadset
+    id: CMIDCardColonist
+
+- type: startingGear
+  id: MCGearMaelstromGonks
+  equipment:
+    jumpsuit: CMJumpsuitSPPCiv1
+    gloves: CMHandsBlackInsulated
+    shoes: CMBootsGrey
+    id: CMIDCardColonist
+
+- type: startingGear
+  id: MCGearMaelstromFanatics
+  equipment:
+    jumpsuit: CMJumpsuitSPPCiv1
+    outerClothing: RMCArmorVestCivilian
+    gloves: CMHandsBlackInsulated
+    shoes: CMBootsGrey
+    id: CMIDCardColonist
+
+- type: playTimeTracker
+  id: MCJobMaelstromCrewBoss
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMaelstromHands
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMaelstromWireheads
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMaelstromPsychos
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMaelstromCogs
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMaelstromGonks
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobMaelstromFanatics
+  isHumanoid: true

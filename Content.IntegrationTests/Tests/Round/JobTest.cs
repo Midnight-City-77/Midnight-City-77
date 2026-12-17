@@ -23,9 +23,9 @@ namespace Content.IntegrationTests.Tests.Round;
 [Ignore("RMC14 does not use upstream roles")]
 public sealed class JobTest : GameTest
 {
-    private static readonly ProtoId<JobPrototype> Passenger = "Passenger";
-    private static readonly ProtoId<JobPrototype> Engineer = "StationEngineer";
-    private static readonly ProtoId<JobPrototype> Captain = "Captain";
+    private static readonly string Passenger = "Passenger";
+    private static readonly string Engineer = "StationEngineer";
+    private static readonly string Captain = "Captain";
 
     private static string _map = "JobTestMap";
     private const string JobWeightOverrideMap = "JobWeightOverrideTestMap";
@@ -153,9 +153,9 @@ public sealed class JobTest : GameTest
         Assert.That(pair.Client.AttachedEntity, Is.Null);
 
         var stationJobs = pair.Server.System<StationJobsSystem>();
-        var captain = pair.Server.ProtoMan.Index(Captain);
-        var engineer = pair.Server.ProtoMan.Index(Engineer);
-        var passenger = pair.Server.ProtoMan.Index(Passenger);
+        var captain = pair.Server.ProtoMan.Index<JobPrototype>(Captain);
+        var engineer = pair.Server.ProtoMan.Index<JobPrototype>(Engineer);
+        var passenger = pair.Server.ProtoMan.Index<JobPrototype>(Passenger);
         Assert.That(stationJobs.TryGetJobWeight(captain, null, out var captainWeight), Is.True);
         Assert.That(stationJobs.TryGetJobWeight(engineer, null, out var engineerWeight), Is.True);
         Assert.That(stationJobs.TryGetJobWeight(passenger, null, out var passengerWeight), Is.True);
@@ -183,9 +183,9 @@ public sealed class JobTest : GameTest
         var ticker = pair.Server.System<GameTicker>();
 
         var stationJobs = pair.Server.System<StationJobsSystem>();
-        var passenger = pair.Server.ProtoMan.Index(Passenger);
-        var engineer = pair.Server.ProtoMan.Index(Engineer);
-        var captain = pair.Server.ProtoMan.Index(Captain);
+        var passenger = pair.Server.ProtoMan.Index<JobPrototype>(Passenger);
+        var engineer = pair.Server.ProtoMan.Index<JobPrototype>(Engineer);
+        var captain = pair.Server.ProtoMan.Index<JobPrototype>(Captain);
         var map = pair.Server.ProtoMan.Index<GameMapPrototype>(JobWeightOverrideMap);
         Assert.That(stationJobs.TryGetJobWeight(passenger, map.JobWeights, out var passengerWeight), Is.True);
         Assert.That(stationJobs.TryGetJobWeight(engineer, map.JobWeights, out var engineerWeight), Is.True);

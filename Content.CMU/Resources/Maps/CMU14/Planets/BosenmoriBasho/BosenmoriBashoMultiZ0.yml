@@ -113978,13 +113978,6 @@ entities:
     - type: Icon
       sprite: CMU14/HunterShip/obj/structures/props/ice_colony/props.rsi
       state: "flamingo"
-- proto: RuMCHammer
-  entities:
-  - uid: 33165
-    components:
-    - type: Transform
-      parent: 1
-      pos: 4.5,140.5
 - proto: CMSeatPassenger
   entities:
   - uid: 49682

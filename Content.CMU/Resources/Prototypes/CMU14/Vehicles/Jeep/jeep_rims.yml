@@ -10,7 +10,7 @@
   pattern: Dish
   count: 4
   nuts: 4
-  regions: [ ]
+  regions: []
 
 - type: cmuRimDesign
   id: CMURimFiveSpoke

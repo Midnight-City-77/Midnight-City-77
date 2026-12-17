@@ -1,16 +1,3 @@
-- type: job
-  id: Psychologist
-  name: job-name-psychologist
-  description: job-description-psychologist
-  playTimeTracker: JobPsychologist
-  startingGear: PsychologistGear
-  icon: "JobIconPsychologist"
-  supervisors: job-supervisors-cmo
-  access:
-  - Medical
-  - Maintenance
-  extendedAccess:
-  - Chemistry
 
 - type: startingGear
   id: PsychologistGear
@@ -21,15 +8,3 @@
   storage:
     back:
     - RubberStampPsychologist
-
-- type: chameleonOutfit
-  id: PsychologistChameleonOutfit
-  job: Psychologist
-  equipment:
-    head: ClothingHeadHatBeretMedic
-    eyes: ClothingEyesHudMedical
-    mask: ClothingMaskSterile
-    outerClothing: ClothingOuterCoatLab
-    neck: ClothingNeckStethoscope
-    belt: ClothingBeltMedical
-    gloves: ClothingHandsGlovesLatex

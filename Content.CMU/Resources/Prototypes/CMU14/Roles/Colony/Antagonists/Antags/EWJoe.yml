@@ -1,13 +1,12 @@
 # Early Warning Joe: a Working Joe secretly corrupted by the Grand Machine.
 # Design notes D1-D15 and the balance sheet are referenced by ID in the comments below.
 
+# Data source for PromoteToEWJoe (Working Joes shipment promotion). No rule selects
+# this specifier, so it cannot roll on a round-start job.
 - type: antagSpecifier
   id: EWJoe
   prefRoles: [ EWJoeRole ]
-  # Only players who spawned as a colony Working Joe (D1/D2). The platoon Joes are a later decision (Q2).
-  jobWhitelist:
-  - AU14JobColonyWorkingJoe
-  - AU14JobColonyWorkingJoeHazmat
+  jobWhitelist: []
   briefing:
     text: ew-joe-role-greeting
     color: DarkOrange
@@ -18,26 +17,6 @@
   mindRoles:
   - MindRoleEWJoe
 
-- type: entity
-  id: EWJoe
-  parent: BaseGameRule
-  components:
-  - type: GameRule
-  - type: EWJoeRule
-  - type: AntagSelection
-    agentName: ew-joe-agent-name
-    selectionTime: JobsAssigned
-    antags:
-    - !type:FixedAntagCount
-      proto: EWJoe
-      count: 1
-
-# Distress Signal and Force on Force clear the planet's jobs, so no colony Working Joe is there to corrupt.
-# Their rules (rolled by DistressAntags and FoFAntags) spawn one on the planet instead, as an antag ghost role.
-# Taking it needs the synthetic whitelist and no role ban from the colony Working Joe job (the spawner's
-# GhostRole job), plus the antag's bans and playtime; the job's trait requirements are skipped and
-# preferences are not consulted. EWJoeRuleSystem places it at a colony Joe spawn point on the planet, else
-# another spawn point there, else a random tile of the planet's station. The colony Joe mob brings its kit.
 - type: antagSpecifier
   id: EWJoeDistressHost
   prefRoles: [ EWJoeRole ]
@@ -96,9 +75,6 @@
     name: ghost-role-information-ew-joe-name
     description: ghost-role-information-ew-joe-description
     rules: ghost-role-information-ew-joe-rules
-    # the synthetic whitelist and the Working Joe preview come from the job; the empty override skips
-    # the job's trait requirements (synthetic whitelist only)
-    job: AU14JobColonyWorkingJoe
     requirements: []
   - type: Sprite
     sprite: CMU14/Mobs/WorkingJoe/parts.rsi

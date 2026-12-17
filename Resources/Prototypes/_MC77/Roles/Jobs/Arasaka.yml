@@ -1,0 +1,417 @@
+# Midnight City: Arasaka
+# Tier: Major
+
+# Corporate Security Leader
+- type: job
+  parent: CMJobBase
+  id: MCArasakaCorporateSecurityLeader
+  name: mc-job-name-arasaka-corporate-security-leader
+  description: mc-job-description-arasaka-corporate-security-leader
+  setPreference: true
+  playTimeTracker: MCJobArasakaCorporateSecurityLeader
+  weight: 4
+  startingGear: MCGearArasakaCorporateSecurityLeader
+  icon: "CMJobIconCommandingOfficer"
+  joinNotifyCrew: true
+  supervisors: cm-job-supervisors-mc-arasaka
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 2
+        RMCSkillCqc: 3
+        RMCSkillEndurance: 2
+        RMCSkillEngineer: 1
+        RMCSkillFirearms: 3
+        RMCSkillFireman: 2
+        RMCSkillIntel: 2
+        RMCSkillJtac: 1
+        RMCSkillLeadership: 3
+        RMCSkillMedical: 1
+        RMCSkillMeleeWeapons: 2
+        RMCSkillNavigations: 1
+        RMCSkillOverwatch: 1
+        RMCSkillPolice: 2
+        RMCSkillVehicles: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-arasaka-corporate-security-leader
+
+# Corporate Security Agent
+- type: job
+  parent: CMJobBase
+  id: MCArasakaCorporateSecurityAgent
+  name: mc-job-name-arasaka-corporate-security-agent
+  description: mc-job-description-arasaka-corporate-security-agent
+  setPreference: true
+  playTimeTracker: MCJobArasakaCorporateSecurityAgent
+  weight: 3
+  startingGear: MCGearArasakaCorporateSecurityAgent
+  icon: "CMJobIconMilitaryPolice"
+  supervisors: cm-job-supervisors-mc-arasaka
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 1
+        RMCSkillCqc: 2
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 2
+        RMCSkillFireman: 2
+        RMCSkillIntel: 1
+        RMCSkillMedical: 1
+        RMCSkillMeleeWeapons: 1
+        RMCSkillPolice: 2
+        RMCSkillVehicles: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-arasaka-corporate-security-agent
+
+# Medical Doctor
+- type: job
+  parent: CMJobBase
+  id: MCArasakaMedicalDoctor
+  name: mc-job-name-arasaka-medical-doctor
+  description: mc-job-description-arasaka-medical-doctor
+  setPreference: true
+  playTimeTracker: MCJobArasakaMedicalDoctor
+  weight: 3
+  startingGear: MCGearArasakaMedicalDoctor
+  icon: "CMJobIconDoctor"
+  supervisors: cm-job-supervisors-mc-arasaka
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillEndurance: 1
+        RMCSkillFirearms: 1
+        RMCSkillFireman: 1
+        RMCSkillIntel: 1
+        RMCSkillMedical: 3
+        RMCSkillResearch: 2
+        RMCSkillSurgery: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-arasaka-medical-doctor
+
+# Arasaka Representative
+- type: job
+  parent: CMJobBase
+  id: MCArasakaRepresentative
+  name: mc-job-name-arasaka-representative
+  description: mc-job-description-arasaka-representative
+  setPreference: true
+  playTimeTracker: MCJobArasakaRepresentative
+  weight: 4
+  startingGear: MCGearArasakaRepresentative
+  icon: "CMJobIconLiaison"
+  joinNotifyCrew: true
+  supervisors: cm-job-supervisors-mc-arasaka
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillEndurance: 1
+        RMCSkillFirearms: 1
+        RMCSkillIntel: 2
+        RMCSkillLeadership: 2
+        RMCSkillMedical: 1
+        RMCSkillPolice: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-arasaka-representative
+
+# Corporate Security Overwatch
+- type: job
+  parent: CMJobBase
+  id: MCArasakaCorporateSecurityOverwatch
+  name: mc-job-name-arasaka-corporate-security-overwatch
+  description: mc-job-description-arasaka-corporate-security-overwatch
+  setPreference: true
+  playTimeTracker: MCJobArasakaCorporateSecurityOverwatch
+  weight: 3
+  startingGear: MCGearArasakaCorporateSecurityOverwatch
+  icon: "CMJobIconIntelOfficer"
+  supervisors: cm-job-supervisors-mc-arasaka
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillEndurance: 1
+        RMCSkillFirearms: 2
+        RMCSkillFireman: 1
+        RMCSkillIntel: 2
+        RMCSkillJtac: 2
+        RMCSkillLeadership: 2
+        RMCSkillOverwatch: 3
+        RMCSkillPolice: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-arasaka-corporate-security-overwatch
+
+# Arasaka Technician
+- type: job
+  parent: CMJobBase
+  id: MCArasakaTechnician
+  name: mc-job-name-arasaka-technician
+  description: mc-job-description-arasaka-technician
+  setPreference: true
+  playTimeTracker: MCJobArasakaTechnician
+  weight: 2
+  startingGear: MCGearArasakaTechnician
+  icon: "CMJobIconMaintTech"
+  supervisors: cm-job-supervisors-mc-arasaka
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 3
+        RMCSkillEndurance: 1
+        RMCSkillEngineer: 3
+        RMCSkillFirearms: 1
+        RMCSkillFireman: 1
+        RMCSkillPowerLoader: 2
+        RMCSkillVehicles: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-arasaka-technician
+
+# Arasaka Scientist
+- type: job
+  parent: CMJobBase
+  id: MCArasakaScientist
+  name: mc-job-name-arasaka-scientist
+  description: mc-job-description-arasaka-scientist
+  setPreference: true
+  playTimeTracker: MCJobArasakaScientist
+  weight: 2
+  startingGear: MCGearArasakaScientist
+  icon: "CMJobIconResearcher"
+  supervisors: cm-job-supervisors-mc-arasaka
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 1
+        RMCSkillEndurance: 1
+        RMCSkillEngineer: 1
+        RMCSkillIntel: 2
+        RMCSkillMedical: 2
+        RMCSkillResearch: 3
+        RMCSkillSurgery: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-arasaka-scientist
+
+# Arasaka Counter Intel Agent
+- type: job
+  parent: CMJobBase
+  id: MCArasakaCounterIntelAgent
+  name: mc-job-name-arasaka-counter-intel-agent
+  description: mc-job-description-arasaka-counter-intel-agent
+  setPreference: true
+  playTimeTracker: MCJobArasakaCounterIntelAgent
+  weight: 3
+  startingGear: MCGearArasakaCounterIntelAgent
+  icon: "CMJobIconIntelOfficer"
+  supervisors: cm-job-supervisors-mc-arasaka
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillCqc: 2
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 2
+        RMCSkillIntel: 3
+        RMCSkillLeadership: 1
+        RMCSkillMedical: 1
+        RMCSkillMeleeWeapons: 1
+        RMCSkillPolice: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-arasaka-counter-intel-agent
+
+- type: startingGear
+  id: MCGearArasakaCorporateSecurityLeader
+  equipment:
+    jumpsuit: CMJumpsuitLiaisonCharcoal
+    outerClothing: RMCArmorVestSeniorOfficer
+    head: RMCArmorHelmetPMCBlack
+    gloves: CMHandsBlackInsulated
+    shoes: CMBootsBlack
+    ears: CMHeadsetSeniorCommand
+    id: CMIDCardPMCExecutive
+    pocket1: RMCPouchGeneralLarge
+    pocket2: RMCPouchGeneralLarge
+
+- type: startingGear
+  id: MCGearArasakaCorporateSecurityAgent
+  equipment:
+    jumpsuit: CMJumpsuitLiaisonBlack
+    outerClothing: RMCArmorVestOfficer
+    head: RMCArmorHelmetPMCTactical
+    gloves: CMHandsBlackInsulated
+    shoes: CMBootsBlack
+    ears: CMHeadsetIntel
+    id: CMIDCardPMC
+    pocket1: RMCPouchGeneralLarge
+
+- type: startingGear
+  id: MCGearArasakaMedicalDoctor
+  equipment:
+    jumpsuit: CMJumpsuitCMO
+    gloves: CMHandsLatex
+    shoes: CMBootsBlack
+    ears: CMHeadsetMedical
+    id: CMIDCardDoctor
+
+- type: startingGear
+  id: MCGearArasakaRepresentative
+  equipment:
+    jumpsuit: CMJumpsuitLiaisonFormal
+    gloves: CMHandsCaptain
+    shoes: CMBootsBlack
+    ears: CMHeadsetSeniorCommand
+    id: CMIDCardLiaison
+
+- type: startingGear
+  id: MCGearArasakaCorporateSecurityOverwatch
+  equipment:
+    jumpsuit: CMJumpsuitLiaisonBlue
+    outerClothing: RMCArmorVestIntel
+    gloves: CMHandsBlackInsulated
+    shoes: CMBootsBlack
+    ears: CMHeadsetIntel
+    id: CMIDCardIntelOfficer
+
+- type: startingGear
+  id: MCGearArasakaTechnician
+  equipment:
+    jumpsuit: CMJumpsuitMaintTech
+    outerClothing: RMCArmorVest
+    head: CMArmorHelmetM10Tech
+    gloves: CMHandsInsulated
+    shoes: CMBootsBlack
+    ears: CMHeadsetEngineer
+    id: CMIDCardMaintTech
+
+- type: startingGear
+  id: MCGearArasakaScientist
+  equipment:
+    jumpsuit: CMJumpsuitResearch
+    gloves: CMHandsLatex
+    shoes: CMBootsBlack
+    ears: CMHeadsetResearcher
+    id: CMIDCardResearcher
+
+- type: startingGear
+  id: MCGearArasakaCounterIntelAgent
+  equipment:
+    jumpsuit: CMJumpsuitLiaisonBlack
+    outerClothing: RMCArmorBulletproof
+    gloves: CMHandsBlackInsulated
+    shoes: CMBootsBlack
+    ears: CMHeadsetIntel
+    id: CMIDCardIntelOfficer
+
+- type: playTimeTracker
+  id: MCJobArasakaCorporateSecurityLeader
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobArasakaCorporateSecurityAgent
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobArasakaMedicalDoctor
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobArasakaRepresentative
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobArasakaCorporateSecurityOverwatch
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobArasakaTechnician
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobArasakaScientist
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobArasakaCounterIntelAgent
+  isHumanoid: true
+
+# Security Board Member (department head)
+- type: job
+  parent: CMJobBase
+  id: MCArasakaSecurityBoardMember
+  name: mc-job-name-asbm
+  description: mc-job-description-asbm
+  setPreference: true
+  playTimeTracker: MCJobArasakaSecurityBoardMember
+  requirements:
+  - !type:DepartmentTimeRequirement
+    department: MC_Arasaka
+    time: 18000 # 5 hours
+  weight: 5
+  startingGear: MCGearASBM
+  icon: "CMJobIconASO"
+  requireAdminNotify: false
+  joinNotifyCrew: true
+  roleWeight: 0.25
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 2
+        RMCSkillEndurance: 1
+        RMCSkillEngineer: 2
+        RMCSkillFirearms: 2
+        RMCSkillFireman: 1
+        RMCSkillIntel: 2
+        RMCSkillJtac: 3
+        RMCSkillLeadership: 3
+        RMCSkillMedical: 2
+        RMCSkillNavigations: 1
+        RMCSkillOverwatch: 1
+        RMCSkillPilot: 2
+        RMCSkillResearch: 1
+        RMCSkillPolice: 1
+        RMCSkillPowerLoader: 2
+        RMCSkillSurgery: 1
+        RMCSkillVehicles: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-asbm
+
+- type: startingGear
+  id: MCGearASBM
+  equipment:
+    jumpsuit: CMJumpsuitBO
+    outerClothing: CMCoatASO
+    shoes: CMBootsBlack
+    id: CMIDCardASO
+    ears: CMHeadsetSeniorCommand
+    pocket1: RMCPouchGeneralLarge
+    pocket2: RMCPouchGeneralLarge
+  storage:
+    pocket1:
+    - RMCRangefinder
+
+- type: playTimeTracker
+  id: MCJobArasakaSecurityBoardMember
+  isHumanoid: true

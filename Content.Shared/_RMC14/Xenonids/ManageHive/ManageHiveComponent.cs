@@ -22,7 +22,7 @@ public sealed partial class ManageHiveComponent : Component
     public FixedPoint2 SacrificeBurrowedLarvaForEvolutionCost = 100;
 
     [DataField, AutoNetworkedField]
-    public ProtoId<PlayTimeTrackerPrototype> PlayTime = "CMJobXenoQueen";
+    public ProtoId<PlayTimeTrackerPrototype> PlayTime = "Overall";
 
     [DataField, AutoNetworkedField]
     public TimeSpan JellyRequiredTime = TimeSpan.FromHours(25);

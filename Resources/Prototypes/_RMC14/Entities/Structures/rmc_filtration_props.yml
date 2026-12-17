@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   id: RMCFiltration
   name: water filtration system
   description: A water filter that separates both organic and inorganic matter, hazardous waste, and corrosive acids from water so it may be further processed.

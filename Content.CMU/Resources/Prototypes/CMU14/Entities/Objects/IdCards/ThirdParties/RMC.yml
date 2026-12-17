@@ -5,7 +5,6 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: PresetIdCard
-    job: AU14RMCRRTBreacher
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -17,7 +16,6 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: PresetIdCard
-    job: AU14RMCRRTCommander
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -29,7 +27,6 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: PresetIdCard
-    job: AU14RMCRRTCorpsman
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -41,7 +38,6 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: PresetIdCard
-    job: AU14RMCRRTMarksman
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -53,7 +49,6 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: PresetIdCard
-    job: AU14RMCRRTRifleman
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -65,7 +60,6 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: PresetIdCard
-    job: AU14RMCRRTSmartgunner
   - type: ItemIFF
     factions:
     - FactionTWESOF

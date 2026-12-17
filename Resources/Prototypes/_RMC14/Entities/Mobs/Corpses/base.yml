@@ -20,12 +20,3 @@
     rank: RMCRankCivilian
 #  - type: Loadout # it seems that cm-ss13 doesnt use this loadout
 #    prototypes: [ RMCGearCorpse ]
-
-- type: startingGear
-  id: RMCGearCorpse
-  equipment:
-    jumpsuit: CMJumpsuitColonist
-    back: CMSatchel
-    id: CMIDCardColonist
-
-# TODO RMC14 random equipment and weapon

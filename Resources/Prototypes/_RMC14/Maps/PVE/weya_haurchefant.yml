@@ -12,13 +12,5 @@
         - type: StationNameSetup
           mapNameTemplate: 'UNCSS Haurchefant'
         - type: StationJobs
-          availableJobs:
+          availableJobs: {}
             # Command
-            CMPMCForceCommandPVE: [1, 1]
-
-            # Operatives
-            CMPMCForceLeadPVE: [1, 1]
-            CMPMCTeamLeadPVE: [2, 2]
-            CMPMCGunnerPVE: [2, 2]
-            CMPMCCorpsmanPVE: [2, 2]
-            CMPMCOperatorPVE: [ 14, 14 ]

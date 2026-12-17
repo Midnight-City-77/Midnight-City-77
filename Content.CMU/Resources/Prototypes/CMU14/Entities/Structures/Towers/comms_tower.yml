@@ -43,11 +43,9 @@
     state: On
     channels:
     - Colony
-    - ColonyMedical
     - radioWEYU
     - radioCMB
     - radioCLF
-    - CMUIntelSection
     - radioGovforAlpha
     - radioGovforBravo
     - radioGovforCharlie
@@ -68,7 +66,6 @@
     - radioOpforMILP
     - CMUYautja
 #   - CMUYautjaOverseer
-    - CMUYautjaBadBlood
     - radioVAI
     - CCASOF
     - ICSCSOF
@@ -133,7 +130,6 @@
     - PART
     - CMUYautja
 #   - CMUYautjaOverseer
-    - CMUYautjaBadBlood
 
 # ├──[ COLONY COMMS ]────────────────────────────────────────────────┤
 - type: entity
@@ -145,11 +141,9 @@
     state: Off
     channels:
     - Colony
-    - ColonyMedical
     - radioWEYU
     - radioCMB
     - radioCLF
-    - CMUIntelSection
 
 # ├──[ MAP SPAWNS ]──────────────────────────────────────────────────┤
 - type: entity

@@ -128,7 +128,6 @@
     - SquadLeader
     - FireteamLeader
     - BattleBuddy
-    - SeniorEnlistedAdvisor
     - PrimaryLandingZone
 
 - type: entity

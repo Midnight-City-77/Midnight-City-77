@@ -25,8 +25,6 @@
       description: ghost-role-information-command-description
     - type: Loadout
       prototypes: [ VisitorCaptain, VisitorCaptainAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorCE
   parent: VisitorHead
@@ -36,8 +34,6 @@
       description: ghost-role-information-command-description
     - type: Loadout
       prototypes: [ VisitorCE, VisitorCEAlt ]
-      roleLoadout: [ RoleSurvivalExtended ]
-
 - type: randomHumanoidSettings
   id: VisitorCMO
   parent: VisitorHead
@@ -47,8 +43,6 @@
       description: ghost-role-information-command-description
     - type: Loadout
       prototypes: [ VisitorCMO, VisitorCMOAlt ]
-      roleLoadout: [ RoleSurvivalMedical ]
-
 - type: randomHumanoidSettings
   id: VisitorHOP
   parent: VisitorHead
@@ -58,8 +52,6 @@
       description: ghost-role-information-command-description
     - type: Loadout
       prototypes: [ VisitorHOP, VisitorHOPAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorHOS
   parent: VisitorHead
@@ -69,8 +61,6 @@
       description: ghost-role-information-command-description
     - type: Loadout
       prototypes: [ VisitorHOS, VisitorHOSAlt ]
-      roleLoadout: [ RoleSurvivalSecurity ]
-
 - type: randomHumanoidSettings
   id: VisitorResearchDirector
   parent: VisitorHead
@@ -80,8 +70,6 @@
       description: ghost-role-information-command-description
     - type: Loadout
       prototypes: [ VisitorRD, VisitorRDAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorQM
   parent: VisitorHead
@@ -91,8 +79,6 @@
       description: ghost-role-information-command-description
     - type: Loadout
       prototypes: [ VisitorQM, VisitorQMAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 # Security
 # Following use EventHumanoidMindShielded since they are heads and probably should have mindshields
 
@@ -115,8 +101,6 @@
       name: job-name-cadet
     - type: Loadout
       prototypes: [ VisitorSecurityCadet, VisitorSecurityCadetAlt ]
-      roleLoadout: [ RoleSurvivalSecurity ]
-
 - type: randomHumanoidSettings
   id: VisitorSecurityOfficer
   parent: VisitorSecurity
@@ -125,8 +109,6 @@
       name: job-name-security
     - type: Loadout
       prototypes: [ VisitorSecurityOfficer, VisitorSecurityOfficerAlt ]
-      roleLoadout: [ RoleSurvivalSecurity ]
-
 - type: randomHumanoidSettings
   id: VisitorDetective
   parent: VisitorSecurity
@@ -135,8 +117,6 @@
       name: job-name-detective
     - type: Loadout
       prototypes: [ VisitorDetective, VisitorDetectiveAlt ]
-      roleLoadout: [ RoleSurvivalSecurity ]
-
 - type: randomHumanoidSettings
   id: VisitorWarden
   parent: VisitorSecurity
@@ -145,8 +125,6 @@
       name: job-name-warden
     - type: Loadout
       prototypes: [ VisitorWarden, VisitorWardenAlt ]
-      roleLoadout: [ RoleSurvivalSecurity ]
-
 # Cargo
 
 - type: randomHumanoidSettings
@@ -168,8 +146,6 @@
       name: job-name-cargotech
     - type: Loadout
       prototypes: [ VisitorCargoTech, VisitorCargoTechAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorSalvageSpecialist
   parent: VisitorCargonian
@@ -178,8 +154,6 @@
       name: job-name-salvagespec
     - type: Loadout
       prototypes: [ VisitorSalvageSpecialist, VisitorSalvageSpecialistAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 # Engineering
 
 - type: randomHumanoidSettings
@@ -201,8 +175,6 @@
       name: job-name-atmostech
     - type: Loadout
       prototypes: [ VisitorAtmosTech, VisitorAtmosTechAlt ]
-      roleLoadout: [ RoleSurvivalExtended ]
-
 - type: randomHumanoidSettings
   id: VisitorTechnicalAssistant
   parent: VisitorEngineering
@@ -211,8 +183,6 @@
       name: job-name-technical-assistant
     - type: Loadout
       prototypes: [ VisitorTechnicalAssistant, VisitorTechnicalAssistantAlt ]
-      roleLoadout: [ RoleSurvivalExtended ]
-
 - type: randomHumanoidSettings
   id: VisitorEngineer
   parent: VisitorEngineering
@@ -221,8 +191,6 @@
       name: job-name-engineer
     - type: Loadout
       prototypes: [ VisitorEngineer, VisitorEngineerAlt ]
-      roleLoadout: [ RoleSurvivalExtended ]
-
 # Medical
 
 - type: randomHumanoidSettings
@@ -244,8 +212,6 @@
       name: job-name-intern
     - type: Loadout
       prototypes: [ VisitorMedicalIntern, VisitorMedicalInternAlt ]
-      roleLoadout: [ RoleSurvivalMedical ]
-
 - type: randomHumanoidSettings
   id: VisitorMedicalDoctor
   parent: VisitorMedical
@@ -254,8 +220,6 @@
       name: job-name-doctor
     - type: Loadout
       prototypes: [ VisitorMedicalDoctor, VisitorMedicalDoctorAlt , VisitorScrubsPurple, VisitorScrubsGreen, VisitorScrubsBlue]
-      roleLoadout: [ RoleSurvivalMedical ]
-
 - type: randomHumanoidSettings
   id: VisitorParamedic
   parent: VisitorMedical
@@ -264,8 +228,6 @@
       name: job-name-paramedic
     - type: Loadout
       prototypes: [ VisitorParamedic, VisitorParamedicAlt ]
-      roleLoadout: [ RoleSurvivalMedical ]
-
 - type: randomHumanoidSettings
   id: VisitorVirologist
   parent: VisitorMedical
@@ -274,8 +236,6 @@
       name: ghost-role-information-medical-virologist-name
     - type: Loadout
       prototypes: [ VisitorVirologist, VisitorVirologistAlt ]
-      roleLoadout: [ RoleSurvivalMedical ]
-
 - type: randomHumanoidSettings
   id: VisitorGeneticist
   parent: VisitorMedical
@@ -284,8 +244,6 @@
       name: ghost-role-information-medical-geneticist-name
     - type: Loadout
       prototypes: [ VisitorGeneticist, VisitorGeneticistAlt ]
-      roleLoadout: [ RoleSurvivalMedical ]
-
 - type: randomHumanoidSettings
   id: VisitorPsychologist
   parent: VisitorMedical
@@ -294,8 +252,6 @@
       name: job-name-psychologist
     - type: Loadout
       prototypes: [ VisitorPsychologist, VisitorPsychologistAlt ]
-      roleLoadout: [ RoleSurvivalMedical ]
-
 - type: randomHumanoidSettings
   id: VisitorChemist
   parent: VisitorMedical
@@ -304,8 +260,6 @@
       name: job-name-chemist
     - type: Loadout
       prototypes: [ VisitorChemist, VisitorChemistAlt ]
-      roleLoadout: [ RoleSurvivalMedical ]
-
 - type: randomHumanoidSettings
   id: VisitorDentist
   parent: VisitorMedical
@@ -314,8 +268,6 @@
       name: ghost-role-information-medical-dentist-name
     - type: Loadout
       prototypes: [ VisitorDentist ]
-      roleLoadout: [ RoleSurvivalMedical ]
-
 # Science
 
 - type: randomHumanoidSettings
@@ -337,8 +289,6 @@
       name: job-name-research-assistant
     - type: Loadout
       prototypes: [ VisitorResearchAssistant, VisitorResearchAssistantAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorScientist
   parent: VisitorScience
@@ -347,8 +297,6 @@
       name: job-name-scientist
     - type: Loadout
       prototypes: [ VisitorScientist, VisitorScientistAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 # Civilian
 
 - type: randomHumanoidSettings
@@ -370,8 +318,6 @@
       name: job-name-bartender
     - type: Loadout
       prototypes: [ VisitorBartender, VisitorBartenderAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorBotanist
   parent: VisitorCivilian
@@ -380,8 +326,6 @@
       name: job-name-botanist
     - type: Loadout
       prototypes: [ VisitorBotanist, VisitorBotanistAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorBoxer
   parent: VisitorCivilian
@@ -390,8 +334,6 @@
       name: job-name-boxer
     - type: Loadout
       prototypes: [ VisitorBoxer, VisitorBoxerAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorChaplain
   parent: VisitorCivilian
@@ -401,8 +343,6 @@
       name: job-name-chaplain
     - type: Loadout
       prototypes: [ VisitorChaplain, VisitorChaplainAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorChef
   parent: VisitorCivilian
@@ -411,8 +351,6 @@
       name: job-name-chef
     - type: Loadout
       prototypes: [ VisitorChef, VisitorChefAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorClown
   parent: VisitorCivilian
@@ -422,7 +360,6 @@
       name: job-name-clown
     - type: Loadout
       prototypes: [ VisitorClown ]
-      roleLoadout: [ RoleSurvivalClown ]
     - type: RandomMetadata
       nameSegments:
       - NamesClown
@@ -435,8 +372,6 @@
       name: job-name-janitor
     - type: Loadout
       prototypes: [ VisitorJanitor, VisitorJanitorAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorLawyer
   parent: VisitorCivilian
@@ -445,8 +380,6 @@
       name: job-name-lawyer
     - type: Loadout
       prototypes: [ VisitorLawyerAltA, VisitorLawyerAltB, VisitorLawyerAltC, VisitorLawyerAltD, VisitorLawyerAltE ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorLawyerCentcom
   parent: VisitorCivilian
@@ -456,8 +389,6 @@
       description: ghost-role-information-civilian-centcom-lawyer-description
     - type: Loadout
       prototypes: [ VisitorLawyerCentcom ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorLibrarian
   parent: VisitorCivilian
@@ -466,8 +397,6 @@
       name: job-name-librarian
     - type: Loadout
       prototypes: [ VisitorLibrarian, VisitorLibrarianAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorMusician
   parent: VisitorCivilian
@@ -476,8 +405,6 @@
       name: job-name-musician
     - type: Loadout
       prototypes: [ VisitorMusicianFancyAltA, VisitorMusicianFancyAltB, VisitorMusicianFancyAltC, VisitorMusicianFancyAltD, VisitorMusicianFancyAltE, VisitorMusicianFancyAltF, VisitorMusicianFancyAltG, VisitorMusicianFancyAltH, VisitorMusicianFancyAltI, VisitorMusicianRelaxedAltA, VisitorMusicianRelaxedAltB, VisitorMusicianRelaxedAltC, VisitorMusicianRelaxedAltD, VisitorMusicianRelaxedAltE, VisitorMusicianRelaxedAltF, VisitorMusicianMariachi ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorMusicianFancy
   parent: VisitorCivilian
@@ -486,8 +413,6 @@
       name: job-name-musician
     - type: Loadout
       prototypes: [ VisitorMusicianFancyAltA, VisitorMusicianFancyAltB, VisitorMusicianFancyAltC, VisitorMusicianFancyAltD, VisitorMusicianFancyAltE, VisitorMusicianFancyAltF, VisitorMusicianFancyAltG, VisitorMusicianFancyAltH, VisitorMusicianFancyAltI ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorMusicianRelaxed
   parent: VisitorCivilian
@@ -496,8 +421,6 @@
       name: job-name-musician
     - type: Loadout
       prototypes: [ VisitorMusicianRelaxedAltA, VisitorMusicianRelaxedAltB, VisitorMusicianRelaxedAltC, VisitorMusicianRelaxedAltD, VisitorMusicianRelaxedAltE, VisitorMusicianRelaxedAltF, VisitorMusicianMariachi ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorMime
   parent: VisitorCivilian
@@ -507,8 +430,6 @@
       name: job-name-mime
     - type: Loadout
       prototypes: [ VisitorMime, VisitorMimeAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorReporter
   parent: VisitorCivilian
@@ -517,8 +438,6 @@
       name: job-name-reporter
     - type: Loadout
       prototypes: [ VisitorReporter, VisitorReporterAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorServiceWorker
   parent: VisitorCivilian
@@ -527,8 +446,6 @@
       name: job-name-serviceworker
     - type: Loadout
       prototypes: [ VisitorServiceWorker, VisitorServiceWorkerAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: VisitorZookeeper
   parent: VisitorCivilian
@@ -537,8 +454,6 @@
       name: job-name-zookeeper
     - type: Loadout
       prototypes: [ VisitorZookeeper, VisitorZookeeperAlt ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: ClownTroupeBanana
   parent: VisitorClown
@@ -546,8 +461,6 @@
   components:
     - type: Loadout
       prototypes: [ BananaClown ]
-      roleLoadout: [ RoleSurvivalClown ]
-
 # Misc
 
 ### Visitors missing equipment for challenges
@@ -572,7 +485,6 @@
     - type: GhostTakeoverAvailable
     - type: Loadout
       prototypes: [ ChallengeVictimCaptain, ChallengeVictimCaptainAlt ] #!! This is supposed to be for challenge events. Its intentionally missing QOL gear to make interesting scenarios.
-      roleLoadout: [ RoleSurvivalVoxSupport ]
     - type: RandomMetadata
       nameSegments:
       - NamesFirst
@@ -593,7 +505,6 @@
     - type: GhostTakeoverAvailable
     - type: Loadout
       prototypes: [ ChallengeVictimCE, ChallengeVictimCEAlt ] #!! This is supposed to be for challenge events. Its intentionally missing QOL gear to make interesting scenarios.
-      roleLoadout: [ RoleSurvivalVoxSupport ]
     - type: RandomMetadata
       nameSegments:
       - NamesFirst
@@ -614,7 +525,6 @@
     - type: GhostTakeoverAvailable
     - type: Loadout
       prototypes: [ ChallengeVictimCMO, ChallengeVictimCMOAlt ] #!! This is supposed to be for challenge events. Its intentionally missing QOL gear to make interesting scenarios.
-      roleLoadout: [ RoleSurvivalVoxSupport ]
     - type: RandomMetadata
       nameSegments:
       - NamesFirst
@@ -635,7 +545,6 @@
     - type: GhostTakeoverAvailable
     - type: Loadout
       prototypes: [ ChallengeVictimHOP, ChallengeVictimHOPAlt ] #!! This is supposed to be for challenge events. Its intentionally missing QOL gear to make interesting scenarios.
-      roleLoadout: [ RoleSurvivalVoxSupport ]
     - type: RandomMetadata
       nameSegments:
       - NamesFirst
@@ -656,7 +565,6 @@
     - type: GhostTakeoverAvailable
     - type: Loadout
       prototypes: [ ChallengeVictimHOS, ChallengeVictimHOSAlt ] #!! This is supposed to be for challenge events. Its intentionally missing QOL gear to make interesting scenarios.
-      roleLoadout: [ RoleSurvivalVoxSupport ]
     - type: RandomMetadata
       nameSegments:
       - NamesFirst
@@ -677,7 +585,6 @@
     - type: GhostTakeoverAvailable
     - type: Loadout
       prototypes: [ ChallengeVictimRD, ChallengeVictimRDAlt ] #!! This is supposed to be for challenge events. Its intentionally missing QOL gear to make interesting scenarios.
-      roleLoadout: [ RoleSurvivalVoxSupport ]
     - type: RandomMetadata
       nameSegments:
       - NamesFirst
@@ -698,7 +605,6 @@
     - type: GhostTakeoverAvailable
     - type: Loadout
       prototypes: [ ChallengeVictimQM, ChallengeVictimQMAlt ] #!! This is supposed to be for challenge events. Its intentionally missing QOL gear to make interesting scenarios.
-      roleLoadout: [ RoleSurvivalVoxSupport ]
     - type: RandomMetadata
       nameSegments:
       - NamesFirst
@@ -723,7 +629,6 @@
     - type: GhostTakeoverAvailable
     - type: Loadout
       prototypes: [ ChallengeCargoTechGearSuit, ChallengeCargoTechGearCoat ] #!! This is supposed to be for challenge events. Its intentionally missing QOL gear to make interesting scenarios.
-      roleLoadout: [ RoleSurvivalVoxSupport ]
     - type: RandomMetadata
       nameSegments:
       - NamesFirst
@@ -760,8 +665,6 @@
         settings: default
     - type: Loadout
       prototypes: [ SyndicateFootsoldierTeamLeaderGear ]
-      roleLoadout: [ RoleSurvivalSyndicate ]
-
 - type: randomHumanoidSettings
   id: SyndieSoldier
   parent: EventHumanoid
@@ -780,8 +683,6 @@
         settings: default
     - type: Loadout
       prototypes: [ SyndicateFootsoldierGear ]
-      roleLoadout: [ RoleSurvivalSyndicate ]
-
 - type: randomHumanoidSettings
   id: SyndieVisitor
   parent: EventHumanoid
@@ -799,8 +700,6 @@
         settings: short
     - type: Loadout
       prototypes: [ SyndicateOperativeGearCivilian ]
-      roleLoadout: [ RoleSurvivalSyndicate ]
-
 - type: randomHumanoidSettings
   id: PirateScooner
   parent: EventHumanoid
@@ -818,8 +717,6 @@
         settings: default
     - type: Loadout
       prototypes: [ PirateScoonerAltA, PirateScoonerAltB, PirateScoonerAltC, PirateScoonerAltD ]
-      roleLoadout: [ RoleSurvivalEVA ]
-
 - type: randomHumanoidSettings
   id: PirateCaptainScooner
   parent: EventHumanoid
@@ -837,8 +734,6 @@
         settings: default
     - type: Loadout
       prototypes: [ PirateCaptainScooner ]
-      roleLoadout: [ RoleSurvivalEVA ]
-
 ### Other
 
 - type: randomHumanoidSettings
@@ -855,8 +750,6 @@
         settings: default
     - type: Loadout
       prototypes: [ VisitorBlackmarketeer, VisitorBlackmarketeer ]
-      roleLoadout: [ RoleSurvivalStandard ]
-
 - type: randomHumanoidSettings
   id: Cossack
   parent: EventHumanoid
@@ -875,4 +768,3 @@
         settings: default
     - type: Loadout
       prototypes: [ CossackGear ]
-      roleLoadout: [ RoleSurvivalEVA ]

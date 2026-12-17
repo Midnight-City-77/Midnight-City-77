@@ -28,23 +28,5 @@
   id: CMUBalanceRatingXenos
   table: !type:AllSelector
     children:
-    - id: CMXenoDrone
-    - id: CMXenoRunner
-    - id: CMXenoSentinel
-    - id: CMXenoDefender
-    - id: CMXenoWarrior
-    - id: CMXenoSpitter
-    - id: CMXenoLurker
-    - id: CMXenoCarrier
-    - id: CMXenoReaper
-    - id: CMXenoBurrower
-    - id: CMXenoHivelord
     - id: RMCXenoBoiler
     - id: RMCXenoCrusher
-    - id: CMXenoPraetorian
-    - id: CMXenoRavager
-    - id: CMXenoQueen
-    - id: RMCXenoKing
-    - id: RMCXenoDespoiler
-    - id: CMXenoBull
-    - id: CMXenoWarlock

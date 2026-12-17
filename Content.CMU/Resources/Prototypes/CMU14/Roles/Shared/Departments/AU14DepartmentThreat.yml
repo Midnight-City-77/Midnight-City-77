@@ -5,11 +5,5 @@
   description: au14-department-threat-description
   color: "#e3ce94"
   faction: hunt
-  roles:
-  - AU14JobThreatLeader
-  - AU14JobThreatMember
-  - CMUYautjaHunter
-  - CMUYautjaAncient
-  - CMUYautjaStranded
+  roles: []
   departmentRadio: null
-  headOfDepartment: null

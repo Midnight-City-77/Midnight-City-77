@@ -12,15 +12,12 @@
     camouflage: Urban
     announcement: "An automated distress signal has been received from the colony site of Fort McNeil, on the border world of White Antre. A response team has been dispatched to investigate."
     platoonsGovfor:
-    - USCM
     - WEYU
     - RMC
     - CMBCIU
     - HAZOPS
     - VAIPO
-    platoonsOpfor:
-    - LACN
-    - UPP
+    platoonsOpfor: []
     defaultgovfor: USCM
     defaultopfor: UPP
     govforinship: true
@@ -29,36 +26,6 @@
     thirdpartyinterval: 1800
     roundstartthirdpartiesonground: true # round-start survivors start at the map's third-party markers
     thirdparties:
-    - FreeCompanyRaiders
-    - CLFCellReinforcementsSurv
-    - DiplomaticAttachesSurv
-    - ProdigySurvLarge
-    - ProdigySurvMedium
-    - ProdigySurvSmall
-    - USArmy
-    - USArmyAlt
-    - USArmyAlt2
-    - USArmyTank
-    - WEYUSurvLarge
-    - WEYUSurvMedium
-    - WEYUSurvSmall
-    - CLFSurvsBig
-    - CLFSurvsMedium
-    - CLFSurvsSmall
-    - ICRCReliefParty
-    - TimeSharesSalesman
-    - UACGLostTeam
-    - NSPAInvestigationParty
-    - LACNSniperteam
-    - RMCRRT
-    - USArmyArmored
-    - CMBInvestigationParty
-    - CMBInvestigationPartyAlt
-    - XenoParasiteRunnerParty
-    - ApeThirdParty
-    - ProfessorVonBandolier
-    - WYPMCParty
-    - WYPMCPartyAlt
     - biomorphThirdParty
     threats:
     - XenoThreat

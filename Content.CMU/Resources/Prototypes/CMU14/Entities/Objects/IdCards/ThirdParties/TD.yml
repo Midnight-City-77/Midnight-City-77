@@ -5,7 +5,6 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: PresetIdCard
-    job: AU14UPPTerritorialDefenseRifleman
   - type: ItemIFF
     factions:
     - GOVFOR
@@ -17,7 +16,6 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: PresetIdCard
-    job: AU14UPPTerritorialDefenseLoader
   - type: ItemIFF
     factions:
     - GOVFOR
@@ -29,7 +27,6 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: PresetIdCard
-    job: AU14UPPTerritorialDefenseSquadLeader
   - type: ItemIFF
     factions:
     - GOVFOR

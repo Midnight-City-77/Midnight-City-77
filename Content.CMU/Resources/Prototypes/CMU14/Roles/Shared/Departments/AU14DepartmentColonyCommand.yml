@@ -4,12 +4,6 @@
   name: au14-department-colony-command
   description: au14-department-colony-command-description
   color: "#e3ce94"
-  roles:
-    - AU14JobCivilianColonyAdministrator
-    - AU14JobCivilianColonyAdminAssistant
-    - AU14JobCivilianHeadOfService
-    - AU14JobCivilianHeadOfEngineering
-    - AU14JobLEOLeaderBase
+  roles: []
   departmentRadio: null
-  headOfDepartment: AU14JobCivilianColonyAdministrator
   faction: colonist

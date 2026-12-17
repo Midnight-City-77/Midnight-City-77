@@ -1,4 +1,94 @@
 - type: entity
+  parent: RMCXenoCarrierBase
+  id: CMXenoReaper
+  name: Reaper
+  description: A xeno support beast that harvests fallen flesh into resin.
+  components:
+  - type: Sprite
+    sprite: _CM13/Mobs/Xenos/Reaper/reaper.rsi
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      650: Critical
+      750: Dead
+  - type: Xeno
+    actionIds:
+    - ActionXenoRest
+    - ActionXenoRegurgitate
+    - ActionXenoWatch
+    - ActionXenoTailStab
+    - ActionXenoAcidNormal
+    - ActionXenoPheromones
+    - ActionXenoOrderConstruction
+    - ActionXenoPlantWeeds
+    - ActionXenoChooseStructure
+    - ActionXenoSecreteStructure
+    - CMUActionReaperRevive # CMU14
+    - ActionXenoFleshHarvest
+    - ActionXenoFleshBloom
+    - ActionXenoCarrionMantle
+    - ActionXenoRapture
+    - ActionXenoReaperRedGas
+    - ActionXenoDevolve
+    tier: 2 # CMU14 modified
+    hudOffset: -0.1,0.1
+    unlockAt: 540 # CMU14 modified
+  - type: XenoHeavy # CMU14 modified
+  - type: XenoDevolve
+    devolvesTo: [] # CMU14 modified
+  - type: XenoAcid
+  - type: XenoPlasma # CMU14 modified
+    plasma: 900
+    maxPlasma: 900
+    plasmaRegenOnWeeds: 4
+  - type: XenoPheromones
+    pheromonesMultiplier: 3
+    pheroSuffix: strong
+  - type: CMArmor
+    xenoArmor: 10 # CMU14 modified
+    explosionArmor: 20
+  - type: RMCXenoDamageVisuals
+    prefix: reaper
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 11.66
+        Slash: 11.67
+        Piercing: 11.67
+  - type: XenoTailStab
+    tailDamage:
+      types:
+        Blunt: 10
+        Slash: 10
+        Piercing: 10
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.8
+    baseSprintSpeed: 3.25
+  - type: RemoveComponents
+    components:
+    - type: XenoEggRetriever
+  - type: XenoConstruction
+    buildDelay: 2
+    canBuild:
+    - WallXenoResin
+    - WallXenoMembrane
+    - DoorXenoResin
+    - XenoStickyResin
+    - XenoFastResin
+    canOrderConstruction:
+    - HiveCoreXenoConstructionNode
+    - HiveEggMorpherXenoConstructionNode
+    - HiveClusterXenoConstructionNode
+    - HiveRecoveryNodeXenoConstructionNode
+    - HivePlasmaTreeXenoConstructionNode
+  - type: CMUReaperRevival # CMU14
+  - type: XenoReaper
+    fleshBloomPrototype: CMUFleshBloom # CMU14: muted vascular residue
+    fleshBloomDelay: 2.3 # CMU14: approximately 30% faster than the three-second wind-up.
+  - type: RMCActionOrder
+    id: CMXenoReaper
+
+- type: entity
   parent: CMXenoDefender
   id: CMXenoDefenderHeatshield
   suffix: Heatshield
@@ -74,7 +164,7 @@
         Slash: 7.5
         Piercing: 7.5
   - type: XenoTailStab
-    inject: {}
+    inject:
     tailDamage:
       types:
         Blunt: 12
@@ -168,95 +258,3 @@
   - type: XenoHidden
   - type: RMCActionOrder
     id: CMXenoWarriorBulwark
-
-- type: entity
-  parent: RMCXenoCarrierBase
-  id: CMXenoReaper
-  name: Reaper
-  description: A xeno support beast that harvests fallen flesh into resin.
-  components:
-  - type: Sprite
-    sprite: _CM13/Mobs/Xenos/Reaper/reaper.rsi
-  - type: MobThresholds
-    thresholds:
-      0: Alive
-      650: Critical
-      750: Dead
-  - type: Xeno
-    role: CMXenoReaper # CMU14: its own caste, it logged playtime as Carrier
-    actionIds:
-    - ActionXenoRest
-    - ActionXenoRegurgitate
-    - ActionXenoWatch
-    - ActionXenoTailStab
-    - ActionXenoAcidNormal
-    - ActionXenoPheromones
-    - ActionXenoOrderConstruction
-    - ActionXenoPlantWeeds
-    - ActionXenoChooseStructure
-    - ActionXenoSecreteStructure
-    - CMUActionReaperRevive # CMU14
-    - ActionXenoFleshHarvest
-    - ActionXenoFleshBloom
-    - ActionXenoCarrionMantle
-    - ActionXenoRapture
-    - ActionXenoReaperRedGas
-    - ActionXenoDevolve
-    tier: 2 # CMU14 modified
-    hudOffset: -0.1,0.1
-    unlockAt: 540 # CMU14 modified
-  - type: XenoHeavy # CMU14 modified
-  - type: XenoDevolve
-    devolvesTo: # CMU14 modified
-    - CMXenoDrone
-  - type: XenoAcid
-  - type: XenoPlasma # CMU14 modified
-    plasma: 900
-    maxPlasma: 900
-    plasmaRegenOnWeeds: 4
-  - type: XenoPheromones
-    pheromonesMultiplier: 3
-    pheroSuffix: strong
-  - type: CMArmor
-    xenoArmor: 10 # CMU14 modified
-    explosionArmor: 20
-  - type: RMCXenoDamageVisuals
-    prefix: reaper
-  - type: MeleeWeapon
-    damage:
-      types:
-        Blunt: 11.66
-        Slash: 11.67
-        Piercing: 11.67
-  - type: XenoTailStab
-    tailDamage:
-      types:
-        Blunt: 10
-        Slash: 10
-        Piercing: 10
-  - type: MovementSpeedModifier
-    baseWalkSpeed: 1.8
-    baseSprintSpeed: 3.25
-  - type: RemoveComponents
-    components:
-    - type: XenoEggRetriever
-  - type: XenoConstruction
-    buildDelay: 2
-    canBuild:
-    - WallXenoResin
-    - WallXenoMembrane
-    - DoorXenoResin
-    - XenoStickyResin
-    - XenoFastResin
-    canOrderConstruction:
-    - HiveCoreXenoConstructionNode
-    - HiveEggMorpherXenoConstructionNode
-    - HiveClusterXenoConstructionNode
-    - HiveRecoveryNodeXenoConstructionNode
-    - HivePlasmaTreeXenoConstructionNode
-  - type: CMUReaperRevival # CMU14
-  - type: XenoReaper
-    fleshBloomPrototype: CMUFleshBloom # CMU14: muted vascular residue
-    fleshBloomDelay: 2.3 # CMU14: approximately 30% faster than the three-second wind-up.
-  - type: RMCActionOrder
-    id: CMXenoReaper

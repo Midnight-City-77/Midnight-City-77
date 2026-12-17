@@ -30,7 +30,6 @@
       450: Critical
       550: Dead
   - type: Xeno
-    role: CMXenoLurker
     actionIds:
     - ActionXenoRest
     - ActionXenoRegurgitate
@@ -65,8 +64,7 @@
     restHealMultiplier:  1.5
   - type: XenoLight
   - type: XenoDevolve
-    devolvesTo:
-    - CMXenoRunner
+    devolvesTo: []
   - type: XenoDevour
   - type: XenoPlasma
     plasma: 400
@@ -76,8 +74,7 @@
     explosionArmor: 20
   - type: XenoEvolution
     max: 500
-    evolvesTo:
-    - CMXenoRavager
+    evolvesTo: []
   - type: XenoMeleeSlow
     requiresKnockDown: true
     # CMU14 cmss13 pred slow timing
@@ -182,7 +179,6 @@
   - type: Sprite
     sprite: CMU14/Mobs/Xenos/Lurker/vampire_lurker.rsi # AU14-Edit
   - type: Xeno
-    role: CMXenoLurker
     actionIds:
     - ActionXenoRest
     - ActionXenoRegurgitate
@@ -245,7 +241,6 @@
     baseSprintSpeed: 6
   - type: XenoStrain
     name: rmc-xeno-vampire-name
-    baseCaste: CMXenoLurker # CMU14: allow returning to the unstrained caste.
     description: rmc-xeno-vampire-description
     popup: rmc-xeno-vampire-popup
   - type: CMArmor

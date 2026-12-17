@@ -1,0 +1,127 @@
+# Midnight City: Militech job spawn points.
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMilitechRegionalOperationsManagerSpawn
+  name: Militech Regional Operations Manager Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCMilitechRegionalOperationsManager
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: commanding_officer
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMilitechLieutenantSpawn
+  name: Militech Lieutenant Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCMilitechLieutenant
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: executive_officer
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMilitechSergeantSpawn
+  name: Militech Sergeant Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCMilitechSergeant
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: squad_leader
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMilitechSoldierSpawn
+  name: Militech Soldier Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCMilitechSoldier
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: rifleman
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMilitechMedicSpawn
+  name: Militech Medic Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCMilitechMedic
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: hospital_corpsman
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMilitechRepresentativeSpawn
+  name: Militech Representative Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCMilitechRepresentative
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: corp_liaison
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMilitechCombatWardenSpawn
+  name: Militech Combat Warden Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCMilitechCombatWarden
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: weapons_specialist
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMilitechTechnicalEngineerSpawn
+  name: Militech Technical Engineer Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCMilitechTechnicalEngineer
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: combat_tech
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCMilitechMedicalEngineerSpawn
+  name: Militech Medical Engineer Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCMilitechMedicalEngineer
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: doctor

@@ -21,9 +21,9 @@ namespace Content.IntegrationTests.CMU14.Squads;
 [TestOf(typeof(CMUFoxtrotSquadSystem))]
 public sealed class CMUFoxtrotSquadTest : GameTest
 {
-    private static readonly ProtoId<JobPrototype> GovforCombatTech = "AU14JobGOVFORSquadCombatTech";
+    private static readonly string GovforCombatTech = "AU14JobGOVFORSquadCombatTech";
 
-    private static readonly ProtoId<JobPrototype> GovforAutomaticRifleman = "AU14JobGOVFORSquadAutomaticRifleman";
+    private static readonly string GovforAutomaticRifleman = "AU14JobGOVFORSquadAutomaticRifleman";
 
     [TestPrototypes]
     private const string Prototypes = @"

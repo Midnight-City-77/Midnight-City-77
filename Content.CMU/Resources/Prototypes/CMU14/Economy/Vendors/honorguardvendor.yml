@@ -21,15 +21,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/dress.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORMilitaryPoliceMan
-    - AU14JobOPFORMilitaryPoliceMan
-    - AU14JobGOVFOROfficerMP
-    - AU14JobOPFOROfficerMP
-    - AU14JobGOVFOROfficerMPCMBCIU
-    - AU14JobGOVFOROfficerMPRMC
-    - AU14JobGOVFOROfficerMPUPP
-    - AU14JobGOVFOROfficerMPWYPMC
+    jobs: []
     sections:
     - name: Honor Guard
       choices: { CMUHonorGuardKit: 1 }

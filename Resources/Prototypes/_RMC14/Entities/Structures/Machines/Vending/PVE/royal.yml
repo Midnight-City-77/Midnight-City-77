@@ -11,8 +11,7 @@
     access:
     - [ "CMAccessCombatTechPrep" ]
   - type: CMAutomatedVendor
-    jobs:
-    - CMRoyalMarinesAssaultEngineerPVE
+    jobs: []
     sections:
     - name: Sapper Equipment (Mandatory)
       takeAll: CMStandard
@@ -61,8 +60,7 @@
     access:
     - [ "CMAccessMedPrep" ]
   - type: CMAutomatedVendor
-    jobs:
-    - CMRoyalMarinesMedicPVE
+    jobs: []
     sections:
     - name: Medical Set (Mandatory)
       takeAll: CMStandard
@@ -115,8 +113,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMRoyalMarinesBombSpecPVE
+    jobs: []
     pointsType: Specialist
     sections:
     - name: Fire Support Set (Mandatory)
@@ -195,8 +192,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMRoyalMarinesScoutSniperPVE
+    jobs: []
     pointsType: Specialist
     sections:
     - name: Precision Weapon Set (Mandatory)

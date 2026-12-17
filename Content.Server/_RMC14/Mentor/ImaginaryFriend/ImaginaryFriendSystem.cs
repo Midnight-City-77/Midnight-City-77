@@ -44,8 +44,8 @@ public sealed partial class ImaginaryFriendSystem : SharedImaginaryFriendSystem
     private static readonly EntProtoId ImaginaryFriendPrototype = "RMCImaginaryFriendHumanoid";
     private static readonly EntProtoId XenoImaginaryFriendPrototype = "RMCImaginaryFriendXeno";
 
-    private static readonly ProtoId<JobPrototype> ImaginaryFriendJobPrototype = "AU14JobGOVFORadvisor";
-    private static readonly ProtoId<StartingGearPrototype> ImaginaryFriendGear = "AU14GearImaginaryAdvisor";
+    private static readonly string ImaginaryFriendJobPrototype = "MCCivilian";
+    private static readonly ProtoId<StartingGearPrototype> ImaginaryFriendGear = "MCGearCivilian";
     private static readonly ProtoId<StartingGearPrototype> XenoImaginaryFriendGear = "RMCMobXippyGear";
 
     public override void Initialize()
@@ -267,7 +267,7 @@ public sealed partial class ImaginaryFriendSystem : SharedImaginaryFriendSystem
         bool usedAdvisorGear = _prototypeManager.TryIndex(ImaginaryFriendGear, out var startingGear);
 
         if (!usedAdvisorGear
-            && _prototypeManager.TryIndex(ImaginaryFriendJobPrototype, out var jobProto)
+            && _prototypeManager.TryIndex<JobPrototype>(ImaginaryFriendJobPrototype, out var jobProto)
             && jobProto.StartingGear is { } jobGearId)
             _prototypeManager.TryIndex(jobGearId, out startingGear);
 

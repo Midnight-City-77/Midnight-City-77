@@ -80,8 +80,10 @@ public sealed partial class ThirdPartySystem : EntitySystem
     [Dependency] private PlatoonSpawnRuleSystem _platoons = default!;
     [Dependency] private SurvivorSupplementSystem _survivorSupplement = default!; // CMU14
     [Dependency] private Content.Server.Administration.Logs.IAdminLogManager _adminLogs = default!;
-    private static readonly ProtoId<JobPrototype> ThirdPartyLeaderJobId = new("AU14JobThirdPartyLeader");
-    private static readonly ProtoId<JobPrototype> ThirdPartyMemberJobId = new("AU14JobThirdPartyMember");
+    private static readonly string ThirdPartyLeaderJobIdName = "AU14JobThirdPartyLeader";
+    private static ProtoId<JobPrototype> ThirdPartyLeaderJobId => new(ThirdPartyLeaderJobIdName);
+    private static ProtoId<JobPrototype> ThirdPartyMemberJobId => new(ThirdPartyMemberJobIdName);
+    private static readonly string ThirdPartyMemberJobIdName = "AU14JobThirdPartyMember";
     private static readonly ThreatMarkerType[] ThreatMarkerTypes = Enum.GetValues<ThreatMarkerType>();
 
     // Seats within this range of a flight console are left empty so the group picks its own pilot.
@@ -931,8 +933,8 @@ public sealed partial class ThirdPartySystem : EntitySystem
             }
 
             _sawmill.Debug("[ThirdPartySystem] Assigning minds to third party entities (roundstart)");
-            AssignMinds(leaderPlayers, spawnedLeaders, ThirdPartyLeaderJobId.Id, "leader");
-            AssignMinds(memberPlayers, spawnedGrunts, ThirdPartyMemberJobId.Id, "member");
+            AssignMinds(leaderPlayers, spawnedLeaders, ThirdPartyLeaderJobId, "leader");
+            AssignMinds(memberPlayers, spawnedGrunts, ThirdPartyMemberJobId, "member");
         }
 
         if (!string.IsNullOrWhiteSpace(party.AnnounceArrival) && party.AnnounceArrivalTitle is { } arrivalTitle)

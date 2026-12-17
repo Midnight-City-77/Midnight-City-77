@@ -314,7 +314,7 @@
       Dead:
       - CMActionGhost
   - type: Destructible
-    thresholds: [ ]
+    thresholds: []
   - type: NpcFactionMember
     factions:
     - AUColonist

@@ -195,8 +195,7 @@
   description: A suitcase-sized automated storage and retrieval system. Designed to efficiently store and selectively dispense small items. This one has some occult symbols written on it.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobCultist
+    jobs: []
     sections:
     - name: Weapons & Ammo
       entries:

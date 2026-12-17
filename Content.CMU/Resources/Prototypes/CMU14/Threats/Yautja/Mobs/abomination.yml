@@ -111,7 +111,6 @@
       35: Critical
       70: Dead
   - type: Xeno
-    role: CMUXenoPredalienLarva
     actionIds:
     - ActionXenoRest
     - ActionXenoWatch
@@ -138,8 +137,7 @@
     canEvolveWithoutGranter: true
     requiresGranter: false
     max: 0
-    evolvesToWithoutPoints:
-    - CMUXenoAbomination
+    evolvesToWithoutPoints: []
   - type: XenoHide
   - type: Fixtures
     fixtures:
@@ -221,7 +219,6 @@
       650: Critical
       750: Dead
   - type: Xeno
-    role: CMUXenoAbomination
     actionIds:
     - ActionXenoRest
     - ActionXenoRegurgitate
@@ -333,23 +330,3 @@
     id: CMUXenoAbomination
   - type: RMCSurgeryXenoHeart
     item: RMCOrganXenoHeartT3
-
-- type: job
-  parent: CMJobXenoBase
-  id: CMUXenoPredalienLarva
-  name: cmu-xeno-predalien-larva-name
-  playTimeTracker: CMUJobXenoPredalienLarva
-
-- type: playTimeTracker
-  id: CMUJobXenoPredalienLarva
-  isXeno: true
-
-- type: job
-  parent: CMJobXenoBase
-  id: CMUXenoAbomination
-  name: cmu-xeno-abomination-name
-  playTimeTracker: CMUJobXenoAbomination
-
-- type: playTimeTracker
-  id: CMUJobXenoAbomination
-  isXeno: true

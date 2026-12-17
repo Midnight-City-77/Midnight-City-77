@@ -1,0 +1,57 @@
+# Midnight City: Trauma Team job spawn points.
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCTraumaTeamDispatcherSpawn
+  name: Trauma Team Dispatcher Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCTraumaTeamDispatcher
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: intel_officer
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCTraumaTeamCommanderSpawn
+  name: Trauma Team Commander Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCTraumaTeamCommander
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: chief_medical_officer
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCTraumaTeamSecuritySpawn
+  name: Trauma Team Security Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCTraumaTeamSecurity
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: military_police
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCTraumaTeamMedicSpawn
+  name: Trauma Team Medic Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCTraumaTeamMedic
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: doctor

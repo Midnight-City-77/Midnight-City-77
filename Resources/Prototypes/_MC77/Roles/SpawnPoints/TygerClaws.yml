@@ -1,0 +1,57 @@
+# Midnight City: Tyger Claws job spawn points.
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCTygerClawsBossSpawn
+  name: Tyger Claws Boss Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCTygerBoss
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: squad_leader
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCTygerClawsLieutenantSpawn
+  name: Tyger Claws Lieutenant Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCTygerClawLieutenant
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: fireteam_leader
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCTygerClawsClawSpawn
+  name: Tyger Claws Claw Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCTygerClaw
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: rifleman
+
+- type: entity
+  parent: CMSpawnPointJobBase
+  id: MCTygerClawsRecruitSpawn
+  name: Tyger Claws Recruit Spawn
+  components:
+  - type: SpawnPoint
+    job_id: MCTygerClawsRecruit
+  - type: Sprite
+    layers:
+    - sprite: Markers/jobs.rsi
+      state: green
+    - sprite: _RMC14/Markers/cm_jobs.rsi
+      state: rifleman

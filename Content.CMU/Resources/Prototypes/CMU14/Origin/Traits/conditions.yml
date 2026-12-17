@@ -54,8 +54,7 @@
   category: Disabilities
   cost: 2
   # Only ordinary colonists can be wheelchair-bound.
-  cmuAllowedJobs:
-  - AU14JobCivilianColonist
+  cmuAllowedJobs: []
   cmuExcludes:
   - CMUBadLeg
   - CMUProstheticLeftLeg

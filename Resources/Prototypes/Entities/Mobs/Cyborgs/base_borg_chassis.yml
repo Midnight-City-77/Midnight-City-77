@@ -327,8 +327,7 @@
   - type: Access
     groups:
     - AllAccess
-    tags:
-    - Borg
+    tags: []
   - type: AccessReader
     access: [["Command"], ["Research"]]
   - type: ShowJobIcons

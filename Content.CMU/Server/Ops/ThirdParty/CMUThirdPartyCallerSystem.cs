@@ -25,7 +25,7 @@ public sealed partial class CMUThirdPartyCallerSystem : EntitySystem
     [Dependency] private InventorySystem _inventory = default!;
     [Dependency] private SharedContainerSystem _containers = default!;
 
-    private static readonly ProtoId<AccessLevelPrototype> IntelOffice = "CMUAccessGovforIntelRoom";
+    private static readonly ProtoId<AccessLevelPrototype> IntelOffice = "CMUAccessIntelligenceSection";
     private static readonly EntProtoId GovforIntelKey = "AU14EncryptionKeyGovforIntel";
     private static readonly EntProtoId OpforIntelKey = "AU14EncryptionKeyOpforIntel";
 

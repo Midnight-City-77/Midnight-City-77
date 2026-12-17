@@ -72,8 +72,8 @@ public sealed partial class GhostRoleSystem : EntitySystem
     private readonly Dictionary<ICommonSession, GhostRolesEui> _openUis = new();
     private readonly Dictionary<ICommonSession, MakeGhostRoleEui> _openMakeGhostRoleUis = new();
 
-    private static readonly ProtoId<JobPrototype> XenoLarvaRole = "CMXenoLarva";
-    private static readonly ProtoId<JobPrototype> CmuBloodbursterRole = "CMUJobPathogenBloodburster"; // CMU14
+    private static readonly string XenoLarvaRole = "CMXenoLarva";
+    private static readonly string CmuBloodbursterRole = "CMUJobPathogenBloodburster"; // CMU14
 
     [ViewVariables]
     public IReadOnlyCollection<Entity<GhostRoleComponent>> GhostRoles => _ghostRoles.Values;

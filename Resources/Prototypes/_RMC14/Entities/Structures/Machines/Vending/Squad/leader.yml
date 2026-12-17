@@ -12,8 +12,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/gear.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMSquadLeader
+    jobs: []
     sections:
     # CMU14: shared allowance across all squad leader racks.
     - name: cmu-vendor-section-sl-scopes
@@ -235,8 +234,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMSquadLeader
+    jobs: []
     sections:
     # CMU14: shared allowance across all squad leader racks.
     - name: cmu-vendor-section-sl-scopes

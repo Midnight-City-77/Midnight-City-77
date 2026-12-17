@@ -258,7 +258,6 @@
     description: cmu-yautja-mcaste-soldier-ghost-description
     rules: cmu-yautja-mcaste-ghost-rules
     reregister: false
-    job: CMUYautjaMilitaryCasteSoldier
     raffle:
       settings: short
 
@@ -280,7 +279,6 @@
     description: cmu-yautja-mcaste-enforcer-ghost-description
     rules: cmu-yautja-mcaste-ghost-rules
     reregister: false
-    job: CMUYautjaMilitaryCasteEnforcer
     raffle:
       settings: short
 
@@ -315,8 +313,7 @@
   - type: Yautja
     npcFaction: CMUYautjaBadBlood
   - type: NpcFactionMember
-    factions:
-    - CMUYautjaBadBlood
+    factions: []
   - type: Loadout
     prototypes:
     - CMUYautjaBadBloodSpawnGear

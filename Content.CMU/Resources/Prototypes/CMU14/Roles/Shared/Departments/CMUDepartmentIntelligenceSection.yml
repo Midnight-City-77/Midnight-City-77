@@ -4,13 +4,6 @@
   name: cmu-department-intelligence-section
   description: cmu-department-intelligence-section-description
   color: "#5c6f80"
-  roles:
-  - CMUJobIntelCaseOfficer
-  - CMUJobIntelGRUSpetsnazOfficer
-  - CMUJobIntelCIASADOfficer
-  - CMUJobIntelSASOfficer
-  - CMUJobIntelGRUSpetsnazMember
-  - CMUJobIntelCIASADMember
-  - CMUJobIntelSASMember
+  roles: []
   departmentRadio: null
   faction: colonist

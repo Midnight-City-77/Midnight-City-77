@@ -1,83 +1,8 @@
-- type: antagSpecifier
-  id: DrugDealer
-  prefRoles: [ DrugDealerRole ]
-  jobBlacklistGroup:
-  - AllGovforJobs
-  - AllOpforJobs
-  - AllCLFJobs
-  - AllWeYuJobs
-  - AllSynthJobs
-  briefing:
-    text: dealer-role-greeting
-    color: MediumVioletRed
-    sound: "/Audio/Ambience/Antag/headrev_start.ogg"
-  startingGear: CMUGearDrugDealer
-  startingSkills:
-    RMCSkillMedical: 3
-    RMCSkillSurgery: 1
-  components:
-  - type: DrugDealer
-  - type: ColonyBounty
-    bounty: 1225
-    reason: cmu-bounty-reason-drug-dealer
-    recordName: cmu-bounty-record-drug-dealer
-    includeLanguages: true
-    deadCounts: false
-    capturedFaxPaper: CMUPaperColonyAntagCaptured
-  mindRoles:
-  - MindRoleDrugDealer
-
-- type: entity
-  id: DrugDealer
-  parent: BaseGameRule
-  components:
-  - type: GameRule
-  - type: DrugDealerRule
-  - type: AntagSelection
-    selectionTime: JobsAssigned
-    antags:
-    - !type:RandomAntagCount
-      proto: DrugDealer
-      range:
-        min: 1
-        max: 2
-
-- type: entity
-  parent: BaseMindRoleAntag
-  id: MindRoleDrugDealer
-  name: Drug Dealer Mind Role
-  components:
-  - type: MindRole
-    antagPrototype: DrugDealerRole
-    exclusiveAntag: true
-    roleType: SoloAntagonist
-    subtype: cmu-role-subtype-drug-dealer
-  - type: CMUAdminRoleIcon
-    icon:
-      sprite: /Textures/CMU14/Interface/au14colonyjobicons.rsi
-      state: mob_goon
-
-- type: antag
-  parent: CMUAntagColonyBase
-  id: DrugDealerRole
-  name: roles-antag-dealer-name
-  setPreference: true
-  blacklistedGamemodes:
-  - DistressSignal
-  objective: roles-antag-dealer-objective
-
 - type: startingGear
   id: CMUGearDrugDealer
-  equipment:
-    back: CMUDrugDealerDrugBackpack
   inhand:
-  - CMUDrugDealerChemKit
-  storage:
-    back:
-    - AUPaperDrugs
-    - RMCLighter
-    - CMUDrugCookingKit
-    - PackPaperRolling
+  # The colonist's job may have already filled their back slot.
+  - CMUDrugDealerDrugBackpack
 
 - type: entity
   parent: RMCBoxCardboard
@@ -113,6 +38,11 @@
   components:
   - type: StorageFill
     contents:
+    - id: CMUDrugDealerChemKit
+    - id: CMUDrugCookingKit
+    - id: PackPaperRolling
+    - id: RMCLighter
+    - id: AUPaperDrugs
     - id: Joint
       amount: 7
     - id: AU14DrugDealerDrugBottle

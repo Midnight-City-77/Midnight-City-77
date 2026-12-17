@@ -15,29 +15,18 @@
     announcement: "The colony of Hybrisa Prospera on LV-759 has gone silent. A response force has been dispatched to investigate."
     platoonsGovfor:
     - RMC
-    - LACN
-    - USCM
     platoonsOpfor:
     - VAIPO
     - WEYU
-    - UPP
     defaultgovfor: RMC
     defaultopfor: VAIPO
     govforinship: true
     opforinship: true
     daycycleenabled: false
-    thirdparties:
-    - IASFSurvLarge
-    - IASFSurvMedium
-    - IASFSurvSmall
-    - WEYUSurvLarge
-    - WEYUSurvMedium
-    - WEYUSurvSmall
+    thirdparties: []
     threats:
     - XenoThreat
-    joboverrides:
-      AU14JobLEOLeaderBase: AU14JobCivilianNSPAInspector
-      AU14JobLEOBase: AU14JobCivilianNSPAConstable
+    joboverrides: {}
     jobScalingFof: DefaultGovforOpforScale
     jobScalingIns: DefaultInsurgencyScale
 
@@ -68,50 +57,4 @@
         - type: StationNameSetup
           mapNameTemplate: 'Hybrisa Prospera LV-759'
         - type: StationJobs
-          availableJobs:
-            AU14JobCivilianColonist: [-1, -1]
-            AU14JobCivilianJournalist: [2, 2]
-
-            AU14JobCivilianHeadOfService: [1, 1]
-            AU14JobCivilianFoodServiceWorker: [4, 4]
-            AU14JobCivilianShopkeep: [4, 4]
-            AU14JobCivilianWasteManagementSpecialist: [3, 3]
-
-            AU14JobCivilianColonySynthetic: [4, 4]
-            AU14JobColonyWorkingJoe: [4, 4]
-
-            AU14JobCivilianColonyAdministrator: [1, 1]
-            AU14JobCivilianColonyAdminAssistant: [1, 1]
-
-            AU14JobCivilianAmbassadorUA: [1, 1]
-            AU14JobCivilianAmbassadorTWE: [1, 1]
-            AU14JobCivilianAmbassadorICSC: [1, 1]
-            AU14JobCivilianAmbassadorCCA: [1, 1]
-            AU14JobCivilianAmbassadorUPP: [1, 1]
-
-            AU14JobCivilianCorporateLiaison: [1, 1]
-            AU14JobCivilianCorporateAssistant: [1, 1]
-
-            AU14JobCivilianScientist: [6, 6]
-            AU14JobWYGuard: [5, 5]
-
-            AU14JobCivilianNSPAInspector: [1, 1]
-            AU14JobCivilianNSPAConstable: [5, 5]
-
-            AU14JobCivilianForeman: [1, 1]
-            AU14JobCivilianMiner: [8, 8]
-            AU14JobCivilianFreightSystemsSpecialist: [3, 3]
-
-            AU14JobCivilianHeadOfEngineering: [1, 1]
-            AU14JobCivilianEngineer: [4, 4]
-
-            AU14JobCivilianHeadPhysician: [1, 1]
-            AU14JobCivilianPhysician: [3, 3]
-            AU14JobCivilianNurse: [3, 3]
-            AU14JobCivilianEthicsAndWellnessAdvisor: [1, 1]
-            AU14JobCivilianEmergencyResponseOfficer: [4, 4]
-
-            AU14JobCivilianOrbitalArbiter: [1, 1]
-            AU14JobCivilianOrbitalLawyer: [2, 3]
-
-            AU14JobCivilianPrisoner: [7, 7]
+          availableJobs: {}

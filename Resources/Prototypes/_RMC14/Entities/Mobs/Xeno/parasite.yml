@@ -36,7 +36,6 @@
       0: Alive
       35: Dead # TODO RMC14 gib on death
   - type: Xeno
-    role: CMXenoParasite
     actionIds:
     - ActionXenoRest
     - ActionXenoWatch
@@ -187,7 +186,6 @@
     - ActionXenoZoom
   - type: XenoStrain
     name: rmc-xeno-watcher-name
-    baseCaste: CMXenoParasite # CMU14: allow returning to the unstrained caste.
     description: rmc-xeno-watcher-description
     popup: rmc-xeno-watcher-popup
   - type: XenoZoom

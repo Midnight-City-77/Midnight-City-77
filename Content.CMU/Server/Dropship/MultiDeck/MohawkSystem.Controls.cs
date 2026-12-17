@@ -17,7 +17,7 @@ public sealed partial class MohawkSystem
     [Dependency] private SharedDoAfterSystem _doAfter = default!;
     [Dependency] private SkillsSystem _skills = default!;
 
-    private static readonly ProtoId<JobPrototype> QueenRole = "CMXenoQueen";
+    private static readonly string QueenRole = "CMXenoQueen";
     private static readonly EntProtoId<SkillDefinitionComponent> EngineerSkill = "RMCSkillEngineer";
     private static readonly EntProtoId<SkillDefinitionComponent> PilotSkill = "RMCSkillPilot";
 

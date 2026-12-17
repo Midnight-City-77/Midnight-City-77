@@ -30,15 +30,4 @@ public sealed class CMUDistressSignalThirdPartyTest : GameTest
         });
     }
 
-    [TestCase("MissionariesParty", 50)]
-    [TestCase("MissionariesPartyMedium", 100)]
-    public async Task MissionariesAreIneligibleInDistressSignal(string id, int players)
-    {
-        await Server.WaitAssertion(() =>
-        {
-            var party = SProtoMan.Index<ThirdPartyPrototype>(id);
-            Assert.That(AuRoundSelectionRules.IsThirdPartyAllowed(party, "DistressSignal", null, null, null, players), Is.False);
-            Assert.That(AuRoundSelectionRules.IsThirdPartyAllowed(party, "ColonyFall", null, null, null, players), Is.True);
-        });
-    }
 }

@@ -5,7 +5,6 @@
   name: IASF parachute regiment rifleman ID card
   components:
   - type: PresetIdCard
-    job: CMUJobParamarineRifleman
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -17,7 +16,6 @@
   name: IASF parachute regiment team leader id card
   components:
   - type: PresetIdCard
-    job: CMUJobParamarineTeamLeader
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -29,7 +27,6 @@
   name: IASF parachute regiment commander ID card
   components:
   - type: PresetIdCard
-    job: CMUJobParamarineCommander
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -41,7 +38,6 @@
   name: IASF parachute regiment assault engineer ID card
   components:
   - type: PresetIdCard
-    job: CMUJobParamarineAssaultEngineer
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -53,7 +49,6 @@
   name: IASF parachute regiment medical technician ID card
   components:
   - type: PresetIdCard
-    job: CMUJobParamarineMedicalTechnician
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -65,7 +60,6 @@
   name: IASF parachute regiment pilot ID card
   components:
   - type: PresetIdCard
-    job: CMUJobParamarinePilot
   - type: ItemIFF
     factions:
     - FactionTWESOF
@@ -77,7 +71,6 @@
   name: IASF parachute regiment synthetic ID card
   components:
   - type: PresetIdCard
-    job: CMUJobParamarineSynthetic
   - type: ItemIFF
     factions:
     - FactionTWESOF

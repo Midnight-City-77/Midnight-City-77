@@ -135,35 +135,6 @@ public sealed class NovemberTwentySevenRegressionTest : GameTest
         });
     }
 
-    // BUG-1524: antag gear for a slot the job already filled was deleted, so a WY agent with full pockets had no data link
-    [Test]
-    public async Task AntagGearForAFullSlotEndsUpInTheirBag()
-    {
-        var map = await Pair.CreateTestMap();
-        await Server.WaitAssertion(() =>
-        {
-            var inventory = SEntMan.System<InventorySystem>();
-            var agent = SEntMan.SpawnEntity("CMMobHuman", map.GridCoords);
-            Assert.That(inventory.TryEquip(agent, SEntMan.SpawnEntity("CMJumpsuitColonist", map.GridCoords), "jumpsuit", silent: true, force: true), Is.True);
-            Assert.That(inventory.TryEquip(agent, SEntMan.SpawnEntity("CMBackpackMarine", map.GridCoords), "back", silent: true, force: true), Is.True);
-            Assert.That(inventory.TryEquip(agent, SEntMan.SpawnEntity("RMCLighter", map.GridCoords), "pocket1", silent: true, force: true), Is.True);
-            Assert.That(inventory.TryEquip(agent, SEntMan.SpawnEntity("RMCLighter", map.GridCoords), "pocket2", silent: true, force: true), Is.True);
-
-            var rule = SEntMan.SpawnEntity(null, MapCoordinates.Nullspace);
-            var selection = SEntMan.AddComponent<AntagSelectionComponent>(rule);
-            var def = SProtoMan.Index<AntagSpecifierPrototype>("WeylandYutaniAgent");
-            var ev = new AfterAntagEntitySelectedEvent(null, agent, (rule, selection), def);
-            SEntMan.EventBus.RaiseLocalEvent(rule, ref ev, true);
-
-            var carried = inventory.GetHandOrInventoryEntities(agent)
-                .SelectMany(Contents)
-                .Select(e => SEntMan.GetComponent<MetaDataComponent>(e).EntityPrototype?.ID)
-                .ToList();
-            Assert.That(carried, Does.Contain("CMUCorporateDataLink"));
-            Assert.That(carried, Does.Contain("CMUIDCardWYAgent"));
-        });
-    }
-
     // BUG-1500: synthetic bodies can't metabolize nicotine, so a runaway synth's craving could never be met
     [Test]
     public async Task SynthsLoseNicotineAddiction()
@@ -200,19 +171,4 @@ public sealed class NovemberTwentySevenRegressionTest : GameTest
         await Server.WaitAssertion(() => Assert.That(SEntMan.Deleted(debris), Is.True));
     }
 
-    private IEnumerable<EntityUid> Contents(EntityUid uid)
-    {
-        yield return uid;
-        if (!SEntMan.TryGetComponent(uid, out ContainerManagerComponent? manager))
-            yield break;
-
-        foreach (var container in manager.Containers.Values)
-        {
-            foreach (var contained in container.ContainedEntities)
-            {
-                foreach (var inner in Contents(contained))
-                    yield return inner;
-            }
-        }
-    }
 }

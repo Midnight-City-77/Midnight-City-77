@@ -10,8 +10,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - CMMaintTech
+    jobs: []
     sections:
     - name: Maintenance Set (Mandatory)
       takeAll: CMMaintenanceSet

@@ -8,8 +8,7 @@
   - type: Yautja
     npcFaction: CMUYautjaStranded
   - type: NpcFactionMember
-    factions:
-    - CMUYautjaStranded
+    factions: []
   - type: Loadout
     prototypes:
     - CMUYautjaStrandedSpawnGear

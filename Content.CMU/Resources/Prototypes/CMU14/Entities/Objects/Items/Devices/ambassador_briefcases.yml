@@ -5,8 +5,7 @@
   description: A suitcase-sized automated storage and retrieval system. Designed to efficiently store and selectively dispense small items. This one has the star and stripes of the United Americas embossed on its side.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobCivilianAmbassadorUA # UNIQUIFIED
+    jobs: []
     sections:
     - name: Incentives
       entries:
@@ -88,8 +87,7 @@
   description: A suitcase-sized automated storage and retrieval system. Designed to efficiently store and selectively dispense small items. This one has the emblem of the Three World Empire embossed on its side.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobCivilianAmbassadorTWE # UNIQUIFIED
+    jobs: []
     sections:
     - name: Incentives
       entries:
@@ -167,8 +165,7 @@
   description: A suitcase-sized automated storage and retrieval system. Designed to efficiently store and selectively dispense small items. This one has the stars of the UPP embossed on its side.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobCivilianAmbassadorUPP # UNIQUIFIED
+    jobs: []
     sections:
     - name: Incentives
       entries:
@@ -242,8 +239,7 @@
   description: A suitcase-sized automated storage and retrieval system. Designed to efficiently store and selectively dispense small items. This one has the logo of the ICSC embossed on its side.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobCivilianAmbassadorICSC # UNIQUIFIED
+    jobs: []
     sections:
     - name: Incentives
       entries:
@@ -319,8 +315,7 @@
   description: A suitcase-sized automated storage and retrieval system. Designed to efficiently store and selectively dispense small items. This one has the rising banner of the CCA embossed on its side.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobCivilianAmbassadorCCA # UNIQUIFIED
+    jobs: []
     sections:
     - name: Incentives
       entries:

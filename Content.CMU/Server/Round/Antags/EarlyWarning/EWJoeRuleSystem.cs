@@ -101,7 +101,7 @@ public sealed partial class EWJoeRuleSystem : GameRuleSystem<EWJoeRuleComponent>
     public const string DistressAntagId = "EWJoeDistress";
     public const string DistressHostId = "EWJoeDistressHost";
 
-    private static readonly ProtoId<JobPrototype> HostJob = "AU14JobColonyWorkingJoe";
+    private static readonly string HostJob = "AU14JobColonyWorkingJoe";
 
     /// <summary>The department faction whose jobs' spawn points can host a Distress Signal Joe (FLOW-01 tier 2).</summary>
     private const string ColonistFaction = "colonist";

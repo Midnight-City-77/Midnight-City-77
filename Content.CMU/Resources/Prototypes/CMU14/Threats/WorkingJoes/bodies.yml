@@ -11,7 +11,6 @@
     name: cmu-hijacked-joe-ghost-role-name
     description: cmu-hijacked-joe-ghost-role-description
     rules: cmu-hijacked-joe-ghost-role-rules
-    job: CMUJobHijackedJoe
     # zero gates: no whitelist, playtime or trait requirement; role bans still apply
     requirements: []
     mindRoles:
@@ -57,6 +56,5 @@
     name: cmu-hijacked-joe-ghost-role-leader-name
     description: cmu-hijacked-joe-ghost-role-leader-description
     rules: cmu-hijacked-joe-ghost-role-rules
-    job: CMUJobHijackedJoe
     requirements: []
     mindRoles: []

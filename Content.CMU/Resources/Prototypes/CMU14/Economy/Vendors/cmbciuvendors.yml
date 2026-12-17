@@ -312,13 +312,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/medical_gear.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORPlatoonCorpsman
-    - AU14JobGOVFOROfficerMedical
-    - AU14JobGOVFORAuxSupportSynth
-    - AU14JobOPFORPlatoonCorpsman
-    - AU14JobOPFOROfficerMedical
-    - AU14JobOPFORAuxSupportSynth
+    jobs: []
     sections:
     - name: cmu-vendor-section-pressurized-canisters
       entries:
@@ -751,12 +745,7 @@
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/smart_gun_operator_gear.rsi
   - type: CMAutomatedVendor
     # only the role that uses this vendor
-    jobs:
-    - AU14JobGOVFORSquadAutomaticRifleman
-    - AU14JobGOVFORSquadAutomaticRiflemanRMC
-    - AU14JobGOVFORSquadAutomaticRiflemanUPP
-    - AU14JobGOVFORSquadAutomaticRiflemanWYPMC
-    - AU14JobOPFORSquadAutomaticRifleman
+    jobs: []
     sections:
     - name: Essential Equipment
       takeAll: CMUAREssentialEquipment
@@ -795,13 +784,7 @@
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
     # only the role that uses this vendor
-    jobs:
-    - AU14JobGOVFORSectionSergeant
-    - AU14JobGOVFORSectionSergeantCMBCIU
-    - AU14JobGOVFORSectionSergeantRMC
-    - AU14JobGOVFORSectionSergeantUPP
-    - AU14JobGOVFORSectionSergeantWYPMC
-    - AU14JobOPFORSectionSergeant
+    jobs: []
     sections:
     - name: Equipment
       takeAll: CMStandard
@@ -821,13 +804,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORSquadSergeant
-    - AU14JobOPFORSquadSergeant
-    - AU14JobGOVFORSquadSergeantCMBCIU
-    - AU14JobGOVFORSquadSergeantRMC
-    - AU14JobGOVFORSquadSergeantUPP
-    - AU14JobGOVFORSquadSergeantWYPMC
+    jobs: []
     sections:
     - name: cmu-vendor-section-sl-scopes
       choices: { CMUSquadLeaderScope: 1 }
@@ -993,9 +970,7 @@
     sprite: CMU14/Structures/Vendors/genericweaponrack.rsi
   - type: CMAutomatedVendor
     # only the role that uses this vendor
-    jobs:
-    - AU14JobGOVFORWeaponsSpecialist
-    - AU14JobOPFORWeaponsSpecialist
+    jobs: []
     sections:
     - name: HG 37-12 Pump Shotgun
       entries:
@@ -1532,11 +1507,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORVehicleCommander
-    - AU14JobOPFORVehicleCommander
-    - AU14JobGOVFORVehicleCrewman
-    - AU14JobOPFORVehicleCrewman
+    jobs: []
     sections:
     - name: Essential Equipment
       takeAll: CMUAREssentialEquipment

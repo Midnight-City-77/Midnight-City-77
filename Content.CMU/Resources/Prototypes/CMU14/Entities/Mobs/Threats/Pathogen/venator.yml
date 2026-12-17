@@ -38,7 +38,6 @@
       - ReagentId: CMUPathogenSporoplasmCatecholamine  
         Quantity: 1
   - type: Xeno
-    role: CMU14JobPathogenVenator
     tier: 3
     hudOffset: -0.1, 0.25
     emoteSounds: Pathogen

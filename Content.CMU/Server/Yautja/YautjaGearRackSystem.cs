@@ -26,8 +26,8 @@ public sealed partial class YautjaGearRackSystem : EntitySystem
     private const string RackFixtureId = "fix1";
     private const float RackFixtureHalfSize = 0.45f;
     private static readonly ProtoId<AccessLevelPrototype> YautjaBadBloodAccess = "CMUAccessYautjaBadBlood";
-    private static readonly ProtoId<JobPrototype> HunterJob = "CMUYautjaHunter";
-    private static readonly ProtoId<JobPrototype> YoungbloodJob = "CMUYautjaYoungblood";
+    private static readonly string HunterJob = "CMUYautjaHunter";
+    private static readonly string YoungbloodJob = "CMUYautjaYoungblood";
 
     [Dependency] private AccessReaderSystem _accessReader = default!;
     [Dependency] private SharedAppearanceSystem _appearance = default!;

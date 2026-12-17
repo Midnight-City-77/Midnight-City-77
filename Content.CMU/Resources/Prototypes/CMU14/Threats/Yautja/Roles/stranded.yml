@@ -1,38 +1,4 @@
 # cmss13 /datum/job/antag/pred_surv/stranded and /datum/equipment_preset/yautja/stranded
-- type: job
-  parent: CMUYautjaJobBase
-  id: CMUYautjaStranded
-  name: cmu-yautja-job-name-stranded
-  description: cmu-yautja-job-description-stranded
-  playTimeTracker: CMUYautjaStranded
-  icon: CMUYautjaJobIcon
-  supervisors: cmu-job-supervisors-yautja-stranded
-  joinNotifyCrew: false
-  hidden: false
-  canBeAntag: false
-  whitelisted: true
-  whitelistParent: CMUYautjaHunter
-  jobEntity: CMUMobYautjaStranded
-  jobPreviewEntity: CMUMobYautjaStranded
-  startingGear: CMUYautjaStrandedSpawnGear
-  usePlayerProfile: false
-  applyTraits: false # Human character traits, including accents, do not apply to Yautja roles.
-  special:
-  - !type:AddComponentSpecial
-    components:
-    - type: Yautja
-      npcFaction: CMUYautjaStranded
-    - type: IgnoreXenoWeedsSlowdown
-    - type: Skills
-      preset: CMUSkillPresetYautjaWarrior
-
-# cmss13 only equips the bracer and the damaged communicator, the rest comes from the hut rack
-- type: startingGear
-  id: CMUYautjaStrandedSpawnGear
-  equipment:
-    ears: CMUYautjaStrandedCommunicator
-    gloves: CMUYautjaBracer
-
 - type: playTimeTracker
   id: CMUYautjaStranded
 
@@ -87,3 +53,9 @@
     interfaces:
       enum.DialogUiKey.Key:
         type: DialogBui
+
+- type: startingGear
+  id: CMUYautjaStrandedSpawnGear
+  equipment:
+    ears: CMUYautjaStrandedCommunicator
+    gloves: CMUYautjaBracer

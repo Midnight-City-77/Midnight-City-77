@@ -9,7 +9,7 @@ namespace Content.Server.CMU14.Yautja;
 public sealed partial class YautjaPredatorRoundComponent : Component
 {
     [DataField]
-    public ProtoId<JobPrototype> PredatorJob = "CMUYautjaHunter";
+    public string PredatorJob = "CMUYautjaHunter";
 
     [DataField]
     public ProtoId<GameMapPrototype> HunterShipMap = "CMUYautjaHunterShip";

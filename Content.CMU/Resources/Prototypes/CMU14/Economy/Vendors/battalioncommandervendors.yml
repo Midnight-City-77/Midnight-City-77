@@ -16,13 +16,7 @@
   - type: Sprite
     sprite: _RMC14/Structures/Machines/VendingMachines/ColMarTech/dress.rsi
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORPlatCo
-    - AU14JobOPFORPlatCo
-    - AU14JobGOVFORPlatCoCMBCIU
-    - AU14JobGOVFORPlatCoRMC
-    - AU14JobGOVFORPlatCoUPP
-    - AU14JobGOVFORPlatCoWYPMC
+    jobs: []
     sections:
     - name: Dress Blues
       takeAll: CMUBattalionCommanderDressBlues
@@ -86,9 +80,6 @@
       - id: AU14CoatUPP
       - id: AU14CoatUPPSenior
       - id: RMCBootsSPPFilled
-      - id: RuMCHeadKomisarCap
-      - id: RuMCHeadBeretMarien
-      - id: RuMCUPPNavalInfantryCapUshankaCommander
       - id: CMHeadCapSPPPeaked
       - id: RMCHeadCapSPPPolKomWhite
     - name: LACN Commander Apparel (only use your current faction)
@@ -223,13 +214,7 @@
       RMCSmartGunCO:
         RMCSkillSmartGun: 1
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORPlatCo
-    - AU14JobOPFORPlatCo
-    - AU14JobGOVFORPlatCoCMBCIU
-    - AU14JobGOVFORPlatCoRMC
-    - AU14JobGOVFORPlatCoUPP
-    - AU14JobGOVFORPlatCoWYPMC
+    jobs: []
     sections:
     - name: Armor
       choices: { CMUBattalionCommanderArmor: 1 }
@@ -418,4 +403,3 @@
         name: Combat Technician (engineer set)
       - id: CMUBattalionCommanderBundleCombatSpec
         name: Combat (grenade packets)
-

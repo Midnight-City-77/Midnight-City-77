@@ -4,24 +4,6 @@
   name: au14-department-colony-corporate
   description: au14-department-colony-corporate-description
   color: "#e3ce94"
-  roles:
-    - AU14JobCivilianCorporateAdministrator
-    - AU14JobCivilianCorporateAdminAssistant
-    - AU14JobCivilianCorporateLiaison
-    - AU14JobWYGuard
-    - AU14JobCivilianScientist
-    - AU14JobCivilianKellandWarden
-    - AU14JobCivilianCorporateAssistant
-    - AU14JobColonyWorkingJoe
-    - CMUJobCorporateExecutive
-    - CMUJobCorporateDivisionManager
-    - CMUJobCorporateChiefExecutive
-    - CMUJobCorporateLegalSpecialist
-    - CMUJobCorporateLegalSupervisor
-    - CMUJobCorporateLeadResearcher
-    - CMUJobWYSecuritySergeant
-    - CMUJobWYPersonalProtection
-    - CMUJobWYPersonalProtectionCoordinator
+  roles: []
   departmentRadio: null
-  headOfDepartment: AU14JobCivilianCorporateAdministrator
   faction: colonist

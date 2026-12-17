@@ -62,7 +62,6 @@
       - ReagentId: CMUPathogenSporoplasmMycotoxin
         Quantity: 1
   - type: Xeno
-    role: CMU14JobPathogenOvermind
     tier: 4
     hudOffset: -0.1, 0.25
     emoteSounds: Pathogen

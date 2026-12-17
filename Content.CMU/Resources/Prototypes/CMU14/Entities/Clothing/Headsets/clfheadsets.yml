@@ -56,5 +56,4 @@
     channels:
     - Colony
     - radioCLF
-    - ColonyMedical
     defaultChannel: radioCLF

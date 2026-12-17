@@ -12,13 +12,10 @@
     camouflage: Desert
     announcement: "The Raijin Hydroelectric facility on LV-670, a Three World Empire water treatment plant, has gone silent. A response force has been dispatched to investigate."
     platoonsGovfor:
-    - LACN
-    - USCM
     - RMC
     - WEYU
     - CMBCIU
     platoonsOpfor:
-    - UPP
     - HAZOPS
     - VAIPO
     defaultgovfor: RMC
@@ -29,36 +26,8 @@
     thirdpartyinterval: 1800
     roundstartthirdpartiesonground: true # round-start survivors start at the map's third-party markers
     thirdparties:
-    - FreeCompanyRaiders
-    - TWEParamarinesSurv
-    - ProdigySurvLarge
-    - ProdigySurvMedium
-    - ProdigySurvSmall
-    - IASFSurvLarge
-    - IASFSurvMedium
-    - IASFSurvSmall
-    - WEYUSurvLarge
-    - WEYUSurvMedium
-    - WEYUSurvSmall
-    - CLFSurvsBig
-    - CLFSurvsMedium
-    - CLFSurvsSmall
-    - ICRCReliefParty
     - cultistThirdParty
     - cultistThirdPartyNoQueen
-    - UPPGROM
-    - UPPGROMAlt
-    - UPPGROMAlt2
-    - FORECON
-    - FORECONAlt
-    - FORECONAlt2
-    - LACNSniperteam
-    - UPPTDLostTeam
-    - PAPInvestigationPartyAlt
-    - PAPInvestigationParty
-    - FORECONFirstRecon
-    - WYPMCParty
-    - WYPMCPartyAlt
     - biomorphThirdParty
     threats:
     - XenoThreat

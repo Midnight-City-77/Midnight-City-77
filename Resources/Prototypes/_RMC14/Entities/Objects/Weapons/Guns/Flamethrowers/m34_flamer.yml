@@ -213,7 +213,7 @@
     solutions:
       rmc_flamer_tank:
         maxVol: 100
-        reagents: [ ]
+        reagents: []
   - type: PhysicalComposition
     materialComposition:
       CMSteel: 3750
@@ -249,7 +249,7 @@
     solutions:
       rmc_flamer_tank:
         maxVol: 200
-        reagents: [ ]
+        reagents: []
 
 - type: Tag
   id: RMCTankFlamer

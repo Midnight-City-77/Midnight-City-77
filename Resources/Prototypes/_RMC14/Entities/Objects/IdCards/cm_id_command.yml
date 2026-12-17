@@ -1,10 +1,9 @@
-﻿- type: entity
+- type: entity
   parent: CMIDCardSilver
   id: CMIDCardStaffOfficer
   name: staff officer ID card
   components:
   - type: PresetIdCard
-    job: CMStaffOfficer
 
 - type: entity
   parent: CMIDCardSilver
@@ -12,7 +11,6 @@
   name: platoon commander ID card
   components:
   - type: PresetIdCard
-    job: CMPVEPlatoonCommander
 
 - type: entity
   parent: CMIDCardGold
@@ -20,7 +18,6 @@
   name: commanding officer ID card
   components:
   - type: PresetIdCard
-    job: CMCommandingOfficer
 
 - type: entity
   parent: CMIDCardGold
@@ -36,7 +33,6 @@
     - idcard
     sprite: _RMC14/Objects/CMIDs/general.rsi
   - type: PresetIdCard
-    job: CMCommandingOfficer
 
 - type: entity
   parent: CMIDCardSilver
@@ -44,7 +40,6 @@
   name: executive officer ID card
   components:
   - type: PresetIdCard
-    job: CMExecutiveOfficer
 
 - type: entity
   parent: IDCardStandard # Deliberately parenting off of upstream ID card cause it needs to work with admin access configurator.

@@ -57,7 +57,6 @@
       - ReagentId: CMUXenoPlasmaPurple
         Quantity: 1
   - type: Xeno
-    role: CMXenoBurrower
     actionIds:
     - ActionXenoRest
     - ActionXenoRegurgitate
@@ -77,8 +76,7 @@
     unlockAt: 420 # 7 minutes
   - type: XenoLight
   - type: XenoDevolve
-    devolvesTo:
-    - CMXenoDrone
+    devolvesTo: []
   - type: XenoPlasma
     plasma: 600
     maxPlasma: 600

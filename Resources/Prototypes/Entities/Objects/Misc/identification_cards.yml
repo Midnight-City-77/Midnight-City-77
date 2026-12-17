@@ -40,7 +40,6 @@
       offset: &icon-offset -0.09375, 0.0625 #3 pixels left, 2 pixels up
       state: Passenger
   - type: PresetIdCard
-    job: Passenger
 
 #Command
 
@@ -62,7 +61,6 @@
   - type: Item
     heldPrefix: gold
   - type: PresetIdCard
-    job: Captain
   - type: Tag
     tags:
     - DoorBumpOpener
@@ -90,7 +88,6 @@
   - type: Item
     heldPrefix: silver
   - type: PresetIdCard
-    job: HeadOfPersonnel
 
 - type: entity
   parent: IDCardStandard
@@ -110,7 +107,6 @@
   - type: Item
     heldPrefix: silver
   - type: PresetIdCard
-    job: ChiefEngineer
 
 - type: entity
   parent: IDCardStandard
@@ -130,7 +126,6 @@
   - type: Item
     heldPrefix: silver
   - type: PresetIdCard
-    job: ChiefMedicalOfficer
 
 - type: entity
   parent: IDCardStandard
@@ -150,7 +145,6 @@
   - type: Item
     heldPrefix: silver
   - type: PresetIdCard
-    job: ResearchDirector
 
 - type: entity
   parent: IDCardStandard
@@ -170,7 +164,6 @@
   - type: Item
     heldPrefix: silver
   - type: PresetIdCard
-    job: HeadOfSecurity
 
 - type: entity
   parent: IDCardStandard
@@ -190,7 +183,6 @@
   - type: Item
     heldPrefix: silver
   - type: PresetIdCard
-    job: Quartermaster
 
 #Engineering
 
@@ -210,7 +202,6 @@
       offset: *icon-offset
       state: TechnicalAssistant
   - type: PresetIdCard
-    job: TechnicalAssistant
 
 - type: entity
   parent: IDCardStandard
@@ -228,7 +219,6 @@
       offset: *icon-offset
       state: StationEngineer
   - type: PresetIdCard
-    job: StationEngineer
 
 - type: entity
   parent: IDCardStandard
@@ -246,7 +236,6 @@
       offset: *icon-offset
       state: AtmosphericTechnician
   - type: PresetIdCard
-    job: AtmosphericTechnician
 
 - type: entity
   parent: EngineeringIDCard
@@ -282,7 +271,6 @@
       offset: *icon-offset
       state: MedicalIntern
   - type: PresetIdCard
-    job: MedicalIntern
 
 - type: entity
   parent: IDCardStandard
@@ -300,7 +288,6 @@
       offset: *icon-offset
       state: MedicalDoctor
   - type: PresetIdCard
-    job: MedicalDoctor
 
 - type: entity
   parent: IDCardStandard
@@ -318,7 +305,6 @@
       offset: *icon-offset
       state: Paramedic
   - type: PresetIdCard
-    job: Paramedic
 
 - type: entity
   parent: IDCardStandard
@@ -336,7 +322,6 @@
       offset: *icon-offset
       state: Chemist
   - type: PresetIdCard
-    job: Chemist
 
 - type: entity
   parent: IDCardStandard
@@ -354,7 +339,6 @@
       offset: *icon-offset
       state: Psychologist
   - type: PresetIdCard
-    job: Psychologist
 
 - type: entity
   parent: MedicalIDCard
@@ -390,7 +374,6 @@
       offset: *icon-offset
       state: ResearchAssistant
   - type: PresetIdCard
-    job: ResearchAssistant
 
 - type: entity
   parent: IDCardStandard
@@ -408,7 +391,6 @@
       offset: *icon-offset
       state: Scientist
   - type: PresetIdCard
-    job: Scientist
 
 - type: entity
   parent: ResearchIDCard
@@ -444,7 +426,6 @@
       offset: *icon-offset
       state: SecurityCadet
   - type: PresetIdCard
-    job: SecurityCadet
 
 - type: entity
   parent: IDCardStandard
@@ -462,7 +443,6 @@
       offset: *icon-offset
       state: SecurityOfficer
   - type: PresetIdCard
-    job: SecurityOfficer
 
 - type: entity
   parent: IDCardStandard
@@ -480,7 +460,6 @@
       offset: *icon-offset
       state: Warden
   - type: PresetIdCard
-    job: Warden
 
 - type: entity
   parent: IDCardStandard
@@ -498,7 +477,6 @@
       offset: *icon-offset
       state: Detective
   - type: PresetIdCard
-    job: Detective
 
 - type: entity
   parent: IDCardStandard
@@ -550,7 +528,6 @@
       offset: *icon-offset
       state: ServiceWorker
   - type: PresetIdCard
-    job: ServiceWorker
 
 - type: entity
   parent: IDCardStandard
@@ -565,7 +542,6 @@
       offset: *icon-offset
       state: Clown
   - type: PresetIdCard
-    job: Clown
 
 - type: entity
   parent: IDCardStandard
@@ -583,7 +559,6 @@
       offset: *icon-offset
       state: Mime
   - type: PresetIdCard
-    job: Mime
 
 - type: entity
   parent: IDCardStandard
@@ -601,7 +576,6 @@
       offset: *icon-offset
       state: Musician
   - type: PresetIdCard
-    job: Musician
 
 - type: entity
   parent: IDCardStandard
@@ -619,7 +593,6 @@
       offset: *icon-offset
       state: Chaplain
   - type: PresetIdCard
-    job: Chaplain
 
 - type: entity
   parent: IDCardStandard
@@ -637,7 +610,6 @@
       offset: *icon-offset
       state: Janitor
   - type: PresetIdCard
-    job: Janitor
 
 - type: entity
   parent: IDCardStandard
@@ -655,7 +627,6 @@
       offset: *icon-offset
       state: Bartender
   - type: PresetIdCard
-    job: Bartender
 
 - type: entity
   parent: IDCardStandard
@@ -673,7 +644,6 @@
       offset: *icon-offset
       state: Bartender
   - type: PresetIdCard
-    job: Bartender
     name: Pun Pun
   - type: Tag #  Ignore Chameleon tags
     tags:
@@ -695,7 +665,6 @@
       offset: *icon-offset
       state: Chef
   - type: PresetIdCard
-    job: Chef
 
 - type: entity
   parent: IDCardStandard
@@ -713,7 +682,6 @@
       offset: *icon-offset
       state: Botanist
   - type: PresetIdCard
-    job: Botanist
 
 - type: entity
   parent: IDCardStandard
@@ -731,7 +699,6 @@
       offset: *icon-offset
       state: Librarian
   - type: PresetIdCard
-    job: Librarian
 
 - type: entity
   parent: IDCardStandard
@@ -749,7 +716,6 @@
       offset: *icon-offset
       state: Lawyer
   - type: PresetIdCard
-    job: Lawyer
 
 - type: entity
   parent: IDCardStandard
@@ -767,7 +733,6 @@
       offset: *icon-offset
       state: Reporter
   - type: PresetIdCard
-    job: Reporter
 
 - type: entity
   parent: IDCardStandard
@@ -817,7 +782,6 @@
       offset: *icon-offset
       state: TramDriver
   - type: PresetIdCard
-    job: TramDriver
 
 #Supply
 
@@ -837,7 +801,6 @@
       offset: *icon-offset
       state: CargoTechnician
   - type: PresetIdCard
-    job: CargoTechnician
 
 - type: entity
   parent: CargoIDCard
@@ -871,7 +834,6 @@
       offset: *icon-offset
       state: ShaftMiner
   - type: PresetIdCard
-    job: SalvageSpecialist
 
 #Misc.
 
@@ -948,7 +910,6 @@
     jobTitle: job-title-visitor
     jobIcon: JobIconVisitor
   - type: PresetIdCard
-    job: Visitor
 
 #Antags
 
@@ -1185,7 +1146,6 @@
   - type: Item
     heldPrefix: blue
   - type: PresetIdCard
-    job: CentralCommandOfficial
 
 - type: entity
   parent: IDCardStandard
@@ -1205,7 +1165,6 @@
   - type: Item
     heldPrefix: gold
   - type: PresetIdCard
-    job: ERTLeader
 
 - type: entity
   parent: IDCardStandard
@@ -1225,7 +1184,6 @@
   - type: Item
     heldPrefix: blue
   - type: PresetIdCard
-    job: ERTChaplain
 
 - type: entity
   parent: IDCardStandard
@@ -1245,7 +1203,6 @@
   - type: Item
     heldPrefix: blue
   - type: PresetIdCard
-    job: ERTEngineer
 
 - type: entity
   parent: IDCardStandard
@@ -1265,7 +1222,6 @@
   - type: Item
     heldPrefix: blue
   - type: PresetIdCard
-    job: ERTJanitor
 
 - type: entity
   parent: IDCardStandard
@@ -1285,7 +1241,6 @@
   - type: Item
     heldPrefix: blue
   - type: PresetIdCard
-    job: ERTMedical
 
 - type: entity
   parent: IDCardStandard
@@ -1305,7 +1260,6 @@
   - type: Item
     heldPrefix: blue
   - type: PresetIdCard
-    job: ERTSecurity
 
 - type: entity
   parent: IDCardStandard
@@ -1323,7 +1277,6 @@
       offset: *icon-offset
       state: DeathSquad
   - type: PresetIdCard
-    job: DeathSquad
 
 - type: entity
   parent: IDCardStandard
@@ -1344,7 +1297,6 @@
   - type: Item
     heldPrefix: blue
   - type: PresetIdCard
-    job: CBURN
 
 - type: entity
   parent: IDCardStandard

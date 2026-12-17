@@ -1,26 +1,5 @@
 # LV-376 Charon's Crucible, ported from cmss13-devs/cmss13#12741.
 
-- type: startingGear
-  id: CMUGearCorpseLasalleHIG
-  equipment:
-    jumpsuit: CMUJumpsuitHIGPatch
-    outerClothing: CMUArmorHIG
-    back: RMCSatchelLightpackBlack5Slot
-    shoes: CMUBootsHIG
-    gloves: CMUGlovesHIG
-    mask: CMUMaskGasLasalle
-    ears: CMUHeadsetDistressLasalleHIG
-    pocket1: CMUPouchSurvivalLasalle
-    pocket2: CMUPouchFirstAidWeYu
-    belt: CMUBeltHolsterPistolLasalleB92FSNearEmpty
-    id: CMUIDCardLasalleLiaison
-  storage:
-    back:
-    - CMSheetMetal20
-    - CMUMagazineSMGAM36
-    outerClothing:
-    - CMUMREFSR
-
 - type: randomHumanoidSettings
   parent: RMCCorpse
   id: CMUCorpseLasalleHIG
@@ -55,36 +34,6 @@
   - type: CorpseSpawner
     spawn: CMUCorpseLasalleHIGBurst
 
-- type: startingGear
-  id: CMUGearCorpseWorkingJoe1
-  equipment:
-    jumpsuit: CMJumpsuitAverageJoe
-    back: RMCSatchelLightpack5Slot
-    shoes: CMBootsBlack
-    id: AU14IDCardColonyWorkingJoe
-  storage:
-    back:
-    - RMCSynthResetKeySeegson
-
-- type: startingGear
-  id: CMUGearCorpseWorkingJoe2
-  equipment:
-    jumpsuit: CMJumpsuitAverageJoe
-    back: RMCSatchelLightpack5Slot
-    shoes: CMBootsBlack
-    id: AU14IDCardColonyWorkingJoe
-  storage:
-    back:
-    - RMCSynthRepairKitFilled
-
-- type: startingGear
-  id: CMUGearCorpseWorkingJoe3
-  equipment:
-    jumpsuit: CMJumpsuitAverageJoe
-    back: RMCSatchelLightpack5Slot
-    shoes: CMBootsBlack
-    id: AU14IDCardColonyWorkingJoe
-
 - type: randomHumanoidSettings
   parent: RMCCorpse
   id: CMUCorpseWorkingJoe
@@ -107,30 +56,6 @@
   components:
   - type: CorpseSpawner
     spawn: CMUCorpseWorkingJoe
-
-- type: startingGear
-  id: CMUGearCorpseWorkingJoeFireproof1
-  equipment:
-    jumpsuit: CMUJoeHazmatFire
-    back: RMCSatchelLightpack5Slot
-    shoes: CMUBootsProximityHZP12
-    gloves: CMUGlovesProximityHZP12
-    id: AU14IDCardColonyWorkingJoe
-  storage:
-    back:
-    - CMFireExtinguisherPortable
-
-- type: startingGear
-  id: CMUGearCorpseWorkingJoeFireproof2
-  equipment:
-    jumpsuit: CMUJoeHazmatFireOveralls
-    back: RMCSatchelLightpack5Slot
-    shoes: CMUBootsProximityHZP12
-    gloves: CMUGlovesProximityHZP12
-    id: AU14IDCardColonyWorkingJoe
-  storage:
-    back:
-    - CMFireExtinguisherPortable
 
 - type: randomHumanoidSettings
   parent: RMCCorpse
@@ -155,25 +80,6 @@
   - type: CorpseSpawner
     spawn: CMUCorpseWorkingJoeFireproof
 
-- type: startingGear
-  id: CMUGearCorpseUPPSpy
-  equipment:
-    jumpsuit: CMUJumpsuitLasalleWebbingWaistcoat
-    back: RMCSatchelNorm
-    shoes: RMCBootsSPPBlackFilled
-    gloves: RMCHandsBlack
-    eyes: CMUSunglassesChrome
-    ears: RUMCHeadsetUnitUPP
-    pocket1: RMCPouchFirstAidPMCFill
-    pocket2: RMCPouchDocumentSmall
-    id: AU14IDCardColonyColonist
-  storage:
-    back:
-    - RMCWeaponPistolNP92
-    - RMCExplosiveBreachingCharge
-    - RMCMagazinePistolNP92
-    - RMCMagazinePistolNP92
-
 - type: randomHumanoidSettings
   parent: RMCCorpse
   id: CMUCorpseUPPSpy
@@ -193,27 +99,6 @@
 # Lasalle Bionational colony staff, dressed like the Lasalle survivor roles (CMUJobLasalleSurv*). Corpses carry
 # their work gear but not the survivors' rifles.
 
-- type: startingGear
-  id: CMUGearCorpseLasalleColonist1
-  equipment:
-    jumpsuit: CMUJumpsuitLasallePatch
-    shoes: RMCShoesJackboots
-    gloves: RMCHandsBlack
-    back: RMCSatchelNorm
-    ears: CMHeadsetColony
-    pocket1: CMUPouchSurvivalLasalle
-    id: AU14IDCardColonyColonist
-
-- type: startingGear
-  id: CMUGearCorpseLasalleColonist2
-  equipment:
-    jumpsuit: CMUJumpsuitLasalleGreyDrysuitPatch
-    shoes: RMCShoesJackboots
-    gloves: RMCHandsBlack
-    back: RMCSatchelNorm
-    ears: CMHeadsetColony
-    id: AU14IDCardColonyColonist
-
 - type: randomHumanoidSettings
   parent: RMCCorpse
   id: CMUCorpseLasalleColonist
@@ -231,20 +116,6 @@
   components:
   - type: CorpseSpawner
     spawn: CMUCorpseLasalleColonist
-
-- type: startingGear
-  id: CMUGearCorpseLasalleMedicalTechnician
-  equipment:
-    jumpsuit: CMUJumpsuitLasalleScientist
-    outerClothing: CMULabcoatLasalle
-    back: CMUSatchelLeatherWhite
-    shoes: CMUShoesSterile
-    gloves: CMUGlovesChemical
-    head: CMUHatScienceCoif
-    mask: CMMaskSterile
-    eyes: RMCGlassesMedicalHUDGlasses
-    ears: CMHeadsetColony
-    id: CMUIDCardLasalleLiaison
 
 - type: randomHumanoidSettings
   parent: RMCCorpse
@@ -264,16 +135,6 @@
   - type: CorpseSpawner
     spawn: CMUCorpseLasalleMedicalTechnician
 
-- type: startingGear
-  id: CMUGearCorpseLasalleXenoarchaeologist
-  equipment:
-    jumpsuit: CMUJumpsuitLasalleScientistPurple
-    back: RMCSatchelLightpackBlack5Slot
-    shoes: CMUShoesSterile
-    eyes: RMCGlassesReagentHUDGlasses
-    ears: CMHeadsetColony
-    id: CMUIDCardLasalleLiaison
-
 - type: randomHumanoidSettings
   parent: RMCCorpse
   id: CMUCorpseLasalleXenoarchaeologist
@@ -291,18 +152,6 @@
   components:
   - type: CorpseSpawner
     spawn: CMUCorpseLasalleXenoarchaeologist
-
-- type: startingGear
-  id: CMUGearCorpseLasalleXenobiologist
-  equipment:
-    jumpsuit: CMUJumpsuitLasalleScientistBlue
-    outerClothing: CMULabcoatLasalleBlue
-    back: CMUSatchelLeatherWhite
-    shoes: CMUShoesSterile
-    gloves: CMUGlovesChemical
-    eyes: CMUGlassesReagentHUDBlue
-    ears: CMHeadsetColony
-    id: CMUIDCardLasalleLiaison
 
 - type: randomHumanoidSettings
   parent: RMCCorpse
@@ -322,18 +171,6 @@
   - type: CorpseSpawner
     spawn: CMUCorpseLasalleXenobiologist
 
-- type: startingGear
-  id: CMUGearCorpseLasalleXenofloraSpecialist
-  equipment:
-    jumpsuit: CMUJumpsuitLasalleScientistGreen
-    outerClothing: CMULabcoatLasalleGreen
-    back: CMUSatchelHydroponics
-    shoes: CMUShoesSterile
-    gloves: CMUGlovesChemicalYellow
-    head: CMUHatScienceCoifGreen
-    ears: CMHeadsetColony
-    id: CMUIDCardLasalleLiaison
-
 - type: randomHumanoidSettings
   parent: RMCCorpse
   id: CMUCorpseLasalleXenofloraSpecialist
@@ -351,30 +188,6 @@
   components:
   - type: CorpseSpawner
     spawn: CMUCorpseLasalleXenofloraSpecialist
-
-- type: startingGear
-  id: CMUGearCorpseLasalleIndustrialTechnician1
-  equipment:
-    jumpsuit: CMUJumpsuitLasalleYellowPatch
-    outerClothing: RMCHazardVestBlue
-    back: CMSatchelEngineer
-    shoes: RMCShoesJackboots
-    gloves: CMHandsInsulated
-    head: RMCHardhatBlue
-    ears: CMHeadsetColony
-    belt: CMBeltUtilityFilled
-    id: AU14IDCardColonyColonist
-
-- type: startingGear
-  id: CMUGearCorpseLasalleIndustrialTechnician2
-  equipment:
-    jumpsuit: CMUJumpsuitLasalleYellowDrysuitPatch
-    outerClothing: CMUSuitProximityHZP12
-    back: CMSatchelEngineer
-    shoes: CMUBootsProximityHZP12
-    gloves: CMUGlovesProximityHZP12
-    ears: CMHeadsetColony
-    id: AU14IDCardColonyColonist
 
 - type: randomHumanoidSettings
   parent: RMCCorpse
@@ -394,18 +207,6 @@
   - type: CorpseSpawner
     spawn: CMUCorpseLasalleIndustrialTechnician
 
-- type: startingGear
-  id: CMUGearCorpseLasalleLiaison
-  equipment:
-    jumpsuit: RMCJumpsuitLiaisonExpensiveSuit
-    outerClothing: CMUCoatTrenchWhite
-    back: CMUSatchelLeatherWhiteSecure
-    shoes: RMCShoesLaceup
-    eyes: CMUSunglassesChrome
-    ears: CMUHeadsetDistressLasalle
-    pocket1: CMPenClicky
-    id: CMUIDCardLasalleLiaison
-
 - type: randomHumanoidSettings
   parent: RMCCorpse
   id: CMUCorpseLasalleLiaison
@@ -424,24 +225,6 @@
   - type: CorpseSpawner
     spawn: CMUCorpseLasalleLiaison
 
-- type: startingGear
-  id: CMUGearCorpseLasalleSecurity
-  equipment:
-    jumpsuit: CMUJumpsuitLasalleSecurityPatch
-    outerClothing: CMUArmorLasalleSecurity
-    back: RMCSatchelLightpackBlack5Slot
-    shoes: CMUBootsLasalleSecurity
-    gloves: CMUGlovesLasalleSecurity
-    head: CMUHelmetLasalleSecurity
-    mask: CMUMaskGasLasalle
-    ears: CMUHeadsetDistressLasalle
-    pocket1: CMUPouchSurvivalLasalle
-    belt: CMUBeltMarineTM401
-    id: CMUIDCardLasalleLiaison
-  storage:
-    back:
-    - CMUMagazineRifleWEK17
-
 - type: randomHumanoidSettings
   parent: RMCCorpse
   id: CMUCorpseLasalleSecurity
@@ -459,3 +242,197 @@
   components:
   - type: CorpseSpawner
     spawn: CMUCorpseLasalleSecurity
+
+- type: startingGear
+  id: CMUGearCorpseLasalleColonist1
+  equipment:
+    shoes: RMCShoesJackboots
+    gloves: RMCHandsBlack
+    back: RMCSatchelNorm
+    ears: CMHeadsetColony
+    pocket1: CMUPouchSurvivalLasalle
+    id: AU14IDCardColonyColonist
+- type: startingGear
+  id: CMUGearCorpseLasalleIndustrialTechnician1
+  equipment:
+    outerClothing: RMCHazardVestBlue
+    back: CMSatchelEngineer
+    shoes: RMCShoesJackboots
+    gloves: CMHandsInsulated
+    head: RMCHardhatBlue
+    ears: CMHeadsetColony
+    belt: CMBeltUtilityFilled
+    id: AU14IDCardColonyColonist
+- type: startingGear
+  id: CMUGearCorpseLasalleXenobiologist
+  equipment:
+    jumpsuit: CMUJumpsuitLasalleScientistBlue
+    outerClothing: CMULabcoatLasalleBlue
+    back: CMUSatchelLeatherWhite
+    shoes: CMUShoesSterile
+    gloves: CMUGlovesChemical
+    eyes: CMUGlassesReagentHUDBlue
+    ears: CMHeadsetColony
+    id: CMUIDCardLasalleLiaison
+- type: startingGear
+  id: CMUGearCorpseLasalleMedicalTechnician
+  equipment:
+    jumpsuit: CMUJumpsuitLasalleScientist
+    outerClothing: CMULabcoatLasalle
+    back: CMUSatchelLeatherWhite
+    shoes: CMUShoesSterile
+    gloves: CMUGlovesChemical
+    head: CMUHatScienceCoif
+    mask: CMMaskSterile
+    eyes: RMCGlassesMedicalHUDGlasses
+    ears: CMHeadsetColony
+    id: CMUIDCardLasalleLiaison
+- type: startingGear
+  id: CMUGearCorpseUPPSpy
+  equipment:
+    back: RMCSatchelNorm
+    shoes: RMCBootsSPPBlackFilled
+    gloves: RMCHandsBlack
+    eyes: CMUSunglassesChrome
+    ears: RUMCHeadsetUnitUPP
+    pocket1: RMCPouchFirstAidPMCFill
+    pocket2: RMCPouchDocumentSmall
+    id: AU14IDCardColonyColonist
+  storage:
+    back:
+    - RMCWeaponPistolNP92
+    - RMCExplosiveBreachingCharge
+    - RMCMagazinePistolNP92
+    - RMCMagazinePistolNP92
+- type: startingGear
+  id: CMUGearCorpseLasalleSecurity
+  equipment:
+    outerClothing: CMUArmorLasalleSecurity
+    back: RMCSatchelLightpackBlack5Slot
+    shoes: CMUBootsLasalleSecurity
+    gloves: CMUGlovesLasalleSecurity
+    head: CMUHelmetLasalleSecurity
+    mask: CMUMaskGasLasalle
+    ears: CMUHeadsetDistressLasalle
+    pocket1: CMUPouchSurvivalLasalle
+    belt: CMUBeltMarineTM401
+    id: CMUIDCardLasalleLiaison
+  storage:
+    back:
+    - CMUMagazineRifleWEK17
+- type: startingGear
+  id: CMUGearCorpseLasalleXenoarchaeologist
+  equipment:
+    jumpsuit: CMUJumpsuitLasalleScientistPurple
+    back: RMCSatchelLightpackBlack5Slot
+    shoes: CMUShoesSterile
+    eyes: RMCGlassesReagentHUDGlasses
+    ears: CMHeadsetColony
+    id: CMUIDCardLasalleLiaison
+- type: startingGear
+  id: CMUGearCorpseWorkingJoe1
+  equipment:
+    jumpsuit: CMJumpsuitAverageJoe
+    back: RMCSatchelLightpack5Slot
+    shoes: CMBootsBlack
+    id: AU14IDCardColonyWorkingJoe
+  storage:
+    back:
+    - RMCSynthResetKeySeegson
+- type: startingGear
+  id: CMUGearCorpseWorkingJoe3
+  equipment:
+    jumpsuit: CMJumpsuitAverageJoe
+    back: RMCSatchelLightpack5Slot
+    shoes: CMBootsBlack
+    id: AU14IDCardColonyWorkingJoe
+- type: startingGear
+  id: CMUGearCorpseWorkingJoe2
+  equipment:
+    jumpsuit: CMJumpsuitAverageJoe
+    back: RMCSatchelLightpack5Slot
+    shoes: CMBootsBlack
+    id: AU14IDCardColonyWorkingJoe
+  storage:
+    back:
+    - RMCSynthRepairKitFilled
+- type: startingGear
+  id: CMUGearCorpseWorkingJoeFireproof2
+  equipment:
+    jumpsuit: CMUJoeHazmatFireOveralls
+    back: RMCSatchelLightpack5Slot
+    shoes: CMUBootsProximityHZP12
+    gloves: CMUGlovesProximityHZP12
+    id: AU14IDCardColonyWorkingJoe
+  storage:
+    back:
+    - CMFireExtinguisherPortable
+- type: startingGear
+  id: CMUGearCorpseLasalleXenofloraSpecialist
+  equipment:
+    jumpsuit: CMUJumpsuitLasalleScientistGreen
+    outerClothing: CMULabcoatLasalleGreen
+    back: CMUSatchelHydroponics
+    shoes: CMUShoesSterile
+    gloves: CMUGlovesChemicalYellow
+    head: CMUHatScienceCoifGreen
+    ears: CMHeadsetColony
+    id: CMUIDCardLasalleLiaison
+- type: startingGear
+  id: CMUGearCorpseLasalleColonist2
+  equipment:
+    shoes: RMCShoesJackboots
+    gloves: RMCHandsBlack
+    back: RMCSatchelNorm
+    ears: CMHeadsetColony
+    id: AU14IDCardColonyColonist
+- type: startingGear
+  id: CMUGearCorpseLasalleLiaison
+  equipment:
+    jumpsuit: RMCJumpsuitLiaisonExpensiveSuit
+    outerClothing: CMUCoatTrenchWhite
+    back: CMUSatchelLeatherWhiteSecure
+    shoes: RMCShoesLaceup
+    eyes: CMUSunglassesChrome
+    ears: CMUHeadsetDistressLasalle
+    pocket1: CMPenClicky
+    id: CMUIDCardLasalleLiaison
+- type: startingGear
+  id: CMUGearCorpseWorkingJoeFireproof1
+  equipment:
+    jumpsuit: CMUJoeHazmatFire
+    back: RMCSatchelLightpack5Slot
+    shoes: CMUBootsProximityHZP12
+    gloves: CMUGlovesProximityHZP12
+    id: AU14IDCardColonyWorkingJoe
+  storage:
+    back:
+    - CMFireExtinguisherPortable
+- type: startingGear
+  id: CMUGearCorpseLasalleHIG
+  equipment:
+    outerClothing: CMUArmorHIG
+    back: RMCSatchelLightpackBlack5Slot
+    shoes: CMUBootsHIG
+    gloves: CMUGlovesHIG
+    mask: CMUMaskGasLasalle
+    ears: CMUHeadsetDistressLasalleHIG
+    pocket1: CMUPouchSurvivalLasalle
+    pocket2: CMUPouchFirstAidWeYu
+    belt: CMUBeltHolsterPistolLasalleB92FSNearEmpty
+    id: CMUIDCardLasalleLiaison
+  storage:
+    back:
+    - CMSheetMetal20
+    - CMUMagazineSMGAM36
+    outerClothing:
+    - CMUMREFSR
+- type: startingGear
+  id: CMUGearCorpseLasalleIndustrialTechnician2
+  equipment:
+    outerClothing: CMUSuitProximityHZP12
+    back: CMSatchelEngineer
+    shoes: CMUBootsProximityHZP12
+    gloves: CMUGlovesProximityHZP12
+    ears: CMHeadsetColony
+    id: AU14IDCardColonyColonist

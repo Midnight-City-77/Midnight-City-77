@@ -11,7 +11,6 @@
   description: rumc-mother-pmc-upbearstorm-desc
   group: Pmc
   faction: rumc-mother-faction-upp
-  party: CHTORM_PMC_BEAR
   cost: 2
   order: 0
 
@@ -22,7 +21,6 @@
   description: rumc-mother-pmc-upbearescort-desc
   group: Pmc
   faction: rumc-mother-faction-upp
-  party: SKALA_PMC_BEAR
   cost: 1
   order: 1
 
@@ -33,7 +31,6 @@
   description: rumc-mother-pmc-upgrom-desc
   group: Pmc
   faction: rumc-mother-faction-upp
-  party: UPPGROMAlt2
   cost: 1
   order: 2
 
@@ -44,7 +41,6 @@
   description: rumc-mother-pmc-upliquidators-desc
   group: Pmc
   faction: rumc-mother-faction-upp
-  party: Liquidators
   cost: 1
   order: 3
 
@@ -55,7 +51,6 @@
   description: rumc-mother-pmc-vaisp-desc
   group: Pmc
   faction: rumc-mother-faction-vai
-  party: VAISP
   cost: 1
   order: 7
 
@@ -66,7 +61,6 @@
   description: rumc-mother-pmc-vaipo-desc
   group: Pmc
   faction: rumc-mother-faction-vai
-  party: VAIPO
   cost: 2
   order: 8
 
@@ -77,7 +71,6 @@
   description: rumc-mother-pmc-vaiso-desc
   group: Pmc
   faction: rumc-mother-faction-vai
-  party: VAISO
   cost: 2
   order: 9
 
@@ -87,7 +80,6 @@
   description: rumc-mother-pmc-prodigyparty-desc
   group: Pmc
   faction: rumc-mother-faction-prodigy
-  party: ProdigyPARTY
   cost: 2
   order: 10
 
@@ -97,7 +89,6 @@
   description: rumc-mother-pmc-prodigytars-desc
   group: Pmc
   faction: rumc-mother-faction-prodigy
-  party: ProdigyTARSParty
   cost: 2
   order: 11
 
@@ -108,7 +99,6 @@
   description: rumc-mother-pmc-twerrt-desc
   group: Pmc
   faction: rumc-mother-faction-twe
-  party: RMCRRT
   cost: 3
   order: 12
 
@@ -119,7 +109,6 @@
   description: rumc-mother-pmc-twesas-desc
   group: Pmc
   faction: rumc-mother-faction-twe
-  party: SAS
   cost: 2
   order: 13
 
@@ -130,7 +119,6 @@
   description: rumc-mother-pmc-twenspa-desc
   group: Pmc
   faction: rumc-mother-faction-twe
-  party: NSPAInvestigationParty
   cost: 1
   order: 14
 
@@ -141,7 +129,6 @@
   description: rumc-mother-pmc-uaguard-desc
   group: Pmc
   faction: rumc-mother-faction-ua
-  party: MarineSecurityGuard
   cost: 1
   order: 15
 
@@ -216,7 +203,6 @@
   name: rumc-mother-workers-small-name
   description: rumc-mother-workers-small-desc
   group: Workers
-  party: MigratingCivs
   cost: 1
   order: 0
 
@@ -225,7 +211,6 @@
   name: rumc-mother-workers-medium-name
   description: rumc-mother-workers-medium-desc
   group: Workers
-  party: MigratingCivsMedium
   cost: 2
   order: 1
 
@@ -234,7 +219,6 @@
   name: rumc-mother-workers-large-name
   description: rumc-mother-workers-large-desc
   group: Workers
-  party: MigratingCivsLarge
   cost: 3
   order: 2
 
@@ -304,7 +288,6 @@
   group: Transport
   crate: RMCCrateMedicalFirstAid
   amount: 4
-  party: ICRCReliefParty
   cost: 2
   delaySeconds: 90
   order: 1
@@ -408,7 +391,6 @@
   description: rumc-mother-support-redcross-desc
   group: Support
   faction: rumc-mother-faction-orgs
-  party: ICRCReliefParty
   cost: 2
   order: 20
 
@@ -418,6 +400,5 @@
   description: rumc-mother-support-un-desc
   group: Support
   faction: rumc-mother-faction-orgs
-  party: UNISCTeamParty
   cost: 3
   order: 21

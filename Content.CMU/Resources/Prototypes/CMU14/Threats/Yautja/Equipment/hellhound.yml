@@ -79,7 +79,6 @@
   - type: Input
     context: "xenonid"
   - type: Xeno
-    role: CMUYautjaHellhound
     accessLevels: []
     tier: 0
     contributesToVictory: false

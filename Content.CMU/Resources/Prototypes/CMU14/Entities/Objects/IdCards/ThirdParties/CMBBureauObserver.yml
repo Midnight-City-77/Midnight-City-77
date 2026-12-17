@@ -5,7 +5,6 @@
   name: CMB Bureau Observer ID card
   components:
   - type: PresetIdCard
-    job: CMUJobCMBBureauObserver
   - type: ItemIFF
     factions:
     - AUBureau

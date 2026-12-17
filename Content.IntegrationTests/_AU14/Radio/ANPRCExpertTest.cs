@@ -22,7 +22,7 @@ namespace Content.IntegrationTests.CMU14.Radio;
 public sealed class ANPRCExpertTest
 {
     private static readonly EntProtoId FilledPack = "ANPRC117GRadioFilled";
-    private static readonly ProtoId<JobPrototype> Rifleman = "AU14JobGOVFORSquadRifleman";
+    private static readonly string Rifleman = "AU14JobGOVFORSquadRifleman";
 
     private static readonly ProtoId<RadioChannelPrototype> Alpha = "radioGovforAlpha";
     private static readonly ProtoId<RadioChannelPrototype> Command = "radioGovforCommand";

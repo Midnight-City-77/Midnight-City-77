@@ -64,15 +64,13 @@
         Slash: 10
         Piercing: 10
   - type: Xeno
-    role: CMXenoDrone
     hudOffset: -0.1,0.15
     tier: 1
     bypassTierCount: true
     unlockAt: 60 # 1 minute
   - type: XenoLight
   - type: XenoDevolve
-    devolvesTo:
-    - CMXenoLarva
+    devolvesTo: []
     canBeDevolvedByOther: false
   - type: XenoDevour
   - type: XenoPheromones
@@ -117,18 +115,9 @@
   - type: XenoEvolution
     canEvolveWithoutGranter: true
     max: 200
-    evolvesTo:
-    - CMXenoReaper # CMU14
-    - CMXenoCarrier
-    - CMXenoBurrower
-    - CMXenoHivelord
+    evolvesTo: []
     # earlyEvolvesTo: # CMU14: combat tier 2 evolutions remain available after marines land
-    - CMXenoLurker
-    - CMXenoSpitter
-    - CMXenoWarrior
-    - CMXenoBull # CMU14
-    evolvesToWithoutPoints:
-    - CMXenoQueen
+    evolvesToWithoutPoints: []
   - type: Evasion
     evasion: 15
   - type: XenoInhands
@@ -232,7 +221,6 @@
     restHealMultiplier: 1.05
   - type: XenoStrain
     name: rmc-xeno-gardener-name
-    baseCaste: CMXenoDrone # CMU14: allow returning to the unstrained caste.
     description: rmc-xeno-gardener-description
     popup: rmc-xeno-gardener-popup
   - type: XenoFruitPlanter
@@ -312,7 +300,6 @@
     pheroSuffix: strong
   - type: XenoStrain
     name: rmc-xeno-healer-name
-    baseCaste: CMXenoDrone # CMU14: allow returning to the unstrained caste.
     description: rmc-xeno-healer-description
     popup: rmc-xeno-healer-popup
   - type: XenoFruitPlanter

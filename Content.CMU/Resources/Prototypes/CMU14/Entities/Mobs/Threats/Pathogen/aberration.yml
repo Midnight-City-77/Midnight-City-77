@@ -21,7 +21,6 @@
     displayDamageInAlert: true
   - type: XenoHeavy
   - type: Xeno
-    role: CMU14JobPathogenAberration
     tier: 1
     hudOffset: -0.1, 0.25
     emoteSounds: PathogenAberration

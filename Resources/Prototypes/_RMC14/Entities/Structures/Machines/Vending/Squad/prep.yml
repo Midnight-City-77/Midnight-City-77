@@ -85,9 +85,7 @@
         recommended: true
     - name: Magazine Boxes
       hasBoxes: true
-      jobs:
-      - CMQuartermaster
-      - CMCargoTech
+      jobs: []
       entries:
       - id: RMCBoxShellsFlechette
         box: RMCBoxShotgunFlechette
@@ -114,9 +112,7 @@
         box: RMCMagazinePistolM13
     - name: Ammunition Boxes
       hasBoxes: true
-      jobs:
-      - CMQuartermaster
-      - CMCargoTech
+      jobs: []
       entries:
       - id: RMCBoxBulletsRifle
         name: rifle ammunition box (10x24mm) (M4SPR)
@@ -132,9 +128,7 @@
         boxSlots: 15 # 600 / 40
     - name: Other Boxes
       hasBoxes: true
-      jobs:
-      - CMQuartermaster
-      - CMCargoTech
+      jobs: []
       entries:
       - id: RMCBoxPackFlare
         box: CMPackFlare

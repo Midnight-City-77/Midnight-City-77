@@ -27,7 +27,7 @@ public sealed class ANPRCNetLogLeakTest
 {
     private static readonly EntProtoId Pack = "ANPRC117GRadioFilled";
     private static readonly EntProtoId Headset = "AU14HeadsetGovforCommand";
-    private static readonly ProtoId<JobPrototype> Rifleman = "AU14JobGOVFORSquadRifleman";
+    private static readonly string Rifleman = "AU14JobGOVFORSquadRifleman";
 
     private static readonly ProtoId<RadioChannelPrototype> HeldChannel = "radioGovforCommand";
     private static readonly ProtoId<RadioChannelPrototype> UnheldChannel = "radioOpforCommand";

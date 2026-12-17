@@ -115,7 +115,6 @@
         - name: Food
           entries:
           - id: RMCMRECLF
-          - id: RuMCDrinkUPPwaterBottle
         - name: Medical
           entries:
           - id: AU14HemostaticGauzePacket
@@ -269,9 +268,6 @@
           - id: RMCScabbardKatanaFilled
             amount: 1
             points: 2
-          - id: RuMCUTES-CCase
-            amount: 1
-            points: 30
         - name: Ammunition
           entries:
           - id: RMCMagazineRifleM16
@@ -317,12 +313,6 @@
           - id: RMCMagazineLMGM60
             amount: 5
             points: 5
-          - id: RuMCMagazineUTES-C
-            amount: 5
-            points: 5
-          - id: RuMCMagazineUTES-CTracter
-            amount: 2
-            points: 10
           - id: RMCMagazineMar50LMG
             amount: 5
             points: 4

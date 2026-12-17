@@ -7,7 +7,6 @@
     trackerModes:
     - SquadLeader
     - FireteamLeader
-    - SeniorEnlistedAdvisor
     - PrimaryLandingZone
   - type: HeadsetAutoSquad
 
@@ -44,7 +43,6 @@
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
     trackerModes:
-    - ExecutiveOfficer
     - SquadLeader
     - FireteamLeader
     - PrimaryLandingZone
@@ -120,7 +118,6 @@
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
     trackerModes:
-    - ExecutiveOfficer
     - SquadLeader
     - FireteamLeader
     - PrimaryLandingZone
@@ -196,7 +193,6 @@
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
     trackerModes:
-    - ExecutiveOfficer
     - SquadLeader
     - FireteamLeader
     - PrimaryLandingZone
@@ -272,7 +268,6 @@
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
     trackerModes:
-    - ExecutiveOfficer
     - SquadLeader
     - FireteamLeader
     - PrimaryLandingZone
@@ -362,7 +357,6 @@
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
     trackerModes:
-    - ExecutiveOfficer
     - SquadLeader
     - FireteamLeader
     - PrimaryLandingZone
@@ -438,7 +432,6 @@
   - type: GrantSquadLeaderTracker
     defaultMode: SquadLeader
     trackerModes:
-    - ExecutiveOfficer
     - SquadLeader
     - FireteamLeader
     - PrimaryLandingZone

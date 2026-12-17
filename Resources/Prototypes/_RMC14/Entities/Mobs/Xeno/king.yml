@@ -28,7 +28,6 @@
     - DoorBumpOpener
     - FootstepSound
   - type: Xeno
-    role: RMCXenoKing
     actionIds:
     - ActionXenoRest
     - ActionXenoRegurgitate

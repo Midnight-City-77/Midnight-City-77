@@ -5,7 +5,6 @@
   name: WY whiteout operative ID card
   components:
   - type: PresetIdCard
-    job: CMUJobPMCWhiteout
   - type: ItemIFF
     factions:
     - FactionWEYU
@@ -17,7 +16,6 @@
   name: WY whiteout smartgunner ID card
   components:
   - type: PresetIdCard
-    job: CMUJobPMCWhiteoutGunner
   - type: ItemIFF
     factions:
     - FactionWEYU
@@ -29,7 +27,6 @@
   name: WY PMC synthetic ID card
   components:
   - type: PresetIdCard
-    job: CMUJobPMCSynthetic
   - type: ItemIFF
     factions:
     - FactionWEYU
@@ -41,7 +38,6 @@
   name: WY whiteout commando leader ID card
   components:
   - type: PresetIdCard
-    job: CMUJobPMCWhiteoutLeader
   - type: ItemIFF
     factions:
     - FactionWEYU
@@ -53,7 +49,6 @@
   name: WY whiteout dog catcher ID card
   components:
   - type: PresetIdCard
-    job: CMUJobPMCWhiteoutDogCatcher
   - type: ItemIFF
     factions:
     - FactionWEYU

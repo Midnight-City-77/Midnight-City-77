@@ -132,36 +132,6 @@
   - type: YautjaSleepingHellhound
 
 - type: entity
-  parent: CMSpawnPointJobBase
-  id: CMUHunterShipMarkerClanSpawn
-  name: Hunter ship clan spawn
-  description: Spawn marker for Hunter Ship clan/admin testing.
-  suffix: Hunter Ship admin/test spawn
-  components:
-  # a LateJoin marker takes any late joiner, which once put a colony administrator on the ship.
-  # the hunt finds this one by its kind instead
-  - type: SpawnPoint
-    job_id: CMUYautjaHunter
-  - type: YautjaPredatorSpawnPoint
-    kind: HunterShipClan
-  - type: YautjaRelayDestination
-
-- type: entity
-  parent: CMSpawnPointJobBase
-  id: CMUHunterShipMarkerPredatorSpawn
-  name: Hunter ship predator spawn
-  description: Job spawn marker for Hunter Ship predators.
-  suffix: Hunter Ship admin/test spawn
-  components:
-  - type: SpawnPoint
-    job_id: CMUYautjaHunter
-  - type: YautjaRelayDestination
-  - type: YautjaPredatorSpawnPoint
-    kind: HuntingGroundsYoungblood
-  # CMU14: no YautjaHuntSpawnPoint here any more - the youngblood blooding markers live on the hunter ship's
-  # lower-deck bedrolls, and this untagged point would compete with them for the spawn.
-
-- type: entity
   parent: MarkerBase
   id: CMUHunterShipMarkerDockingPort
   name: Hunter ship docking marker

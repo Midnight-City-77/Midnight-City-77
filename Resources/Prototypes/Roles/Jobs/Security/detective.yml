@@ -1,25 +1,3 @@
-- type: job
-  id: Detective
-  name: job-name-detective
-  description: job-description-detective
-  playTimeTracker: JobDetective
-  requirements:
-  - !type:RoleTimeRequirement
-    role: JobSecurityOfficer
-    time: 5h
-  startingGear: DetectiveGear
-  icon: "JobIconDetective"
-  supervisors: job-supervisors-hos
-  access:
-  - Security
-  - Brig
-  - Maintenance
-  - Detective
-  - Cryogenics
-  - External
-  special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
 
 - type: startingGear
   id: DetectiveGear
@@ -33,13 +11,3 @@
     - Flash
     - ForensicPad
     - ForensicScanner
-
-- type: chameleonOutfit
-  id: DetectiveChameleonOutfit
-  job: Detective
-  hasMindShield: true
-  equipment:
-    head: ClothingHeadHatFedoraBrown
-    mask: ClothingMaskGasSecurity
-    neck: ClothingNeckTieDet
-    gloves: ClothingHandsGlovesForensic

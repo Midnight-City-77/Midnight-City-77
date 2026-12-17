@@ -4,9 +4,7 @@
   text: "/ServerInfo/Guidebook/Service/Service.xml"
   filterEnabled: True
   children:
-  - Bartender
   - Botany
-  - Chef
   - Janitorial
   
 - type: guideEntry

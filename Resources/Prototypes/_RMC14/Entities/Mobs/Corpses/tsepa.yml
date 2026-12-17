@@ -34,6 +34,24 @@
   - type: VictimBurst
 
 - type: startingGear
+  parent: RMCGearCorpseTSEPAConstableBase
+  id: RMCGearCorpseTSEPAConstableOne
+  equipment:
+    head: RMCHeadCapTSEPAPeaked
+    outerClothing: RMCCoatTSEPA
+- type: startingGear
+  parent: RMCGearCorpseTSEPAConstableOne
+  id: RMCGearCorpseTSEPAConstableFive
+  equipment:
+    head: RMCHeadCapTSEPAPeakedGoldSilver
+    outerClothing: RMCCoatTSEPAHighVisVest
+    gloves: RMCHandsCombat
+- type: startingGear
+  parent: RMCGearCorpseTSEPAConstableOne
+  id: RMCGearCorpseTSEPAConstableTwo
+  equipment:
+    outerClothing: RMCCoatTSEPAFormal
+- type: startingGear
   id: RMCGearCorpseTSEPAConstableBase
   equipment:
     eyes: RMCGlassesSecurityBlue
@@ -46,20 +64,12 @@
   storage:
     back:
     - RMCHandcuffs
-
 - type: startingGear
-  parent: RMCGearCorpseTSEPAConstableBase
-  id: RMCGearCorpseTSEPAConstableOne
+  parent: RMCGearCorpseTSEPAConstableTwo
+  id: RMCGearCorpseTSEPAConstableSix
   equipment:
-    head: RMCHeadCapTSEPAPeaked
-    outerClothing: RMCCoatTSEPA
-
-- type: startingGear
-  parent: RMCGearCorpseTSEPAConstableOne
-  id: RMCGearCorpseTSEPAConstableTwo
-  equipment:
-    outerClothing: RMCCoatTSEPAFormal
-
+    head: RMCHeadCapTSEPAPeakedGold
+    gloves: RMCHandsCombat
 - type: startingGear
   parent: RMCGearCorpseTSEPAConstableOne
   id: RMCGearCorpseTSEPAConstableThree
@@ -71,25 +81,9 @@
     back:
     - RMCHandcuffs
     - RMCExplosiveBreachingChargeRubberTSEPA
-
 - type: startingGear
   parent: RMCGearCorpseTSEPAConstableOne
   id: RMCGearCorpseTSEPAConstableFour
   equipment:
     outerClothing: RMCCoatTSEPAHighVis
-    gloves: RMCHandsCombat
-
-- type: startingGear
-  parent: RMCGearCorpseTSEPAConstableOne
-  id: RMCGearCorpseTSEPAConstableFive
-  equipment:
-    head: RMCHeadCapTSEPAPeakedGoldSilver
-    outerClothing: RMCCoatTSEPAHighVisVest
-    gloves: RMCHandsCombat
-
-- type: startingGear
-  parent: RMCGearCorpseTSEPAConstableTwo
-  id: RMCGearCorpseTSEPAConstableSix
-  equipment:
-    head: RMCHeadCapTSEPAPeakedGold
     gloves: RMCHandsCombat

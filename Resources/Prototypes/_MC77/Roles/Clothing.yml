@@ -1,0 +1,11 @@
+# Midnight City: clothing copied from the deleted CLF job content.
+# Sixth Street gear uses this jumpsuit, so it stays here with an MC id.
+
+- type: entity
+  parent: CMJumpsuitColonist
+  id: MCJumpsuitColonistArmband
+  suffix: Armband
+  components:
+  - type: UniformAccessoryHolder
+    startingAccessories:
+    - RMCCLFArmband

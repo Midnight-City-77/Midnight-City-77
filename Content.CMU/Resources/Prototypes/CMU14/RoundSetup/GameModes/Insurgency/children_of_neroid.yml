@@ -146,9 +146,6 @@
             amount: 5
             points: 15
             max: 5
-          - id: RuMCKitUPPHATRPG32
-            amount: 1
-            points: 5
         - name: Improvised Explosive Devices.
           entries:
           - id: CMMultitool

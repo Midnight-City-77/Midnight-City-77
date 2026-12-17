@@ -166,12 +166,7 @@
     weight: 3
     duration: 1
   - type: BureaucraticErrorRule
-    ignoredJobs:
-    - StationAi
-    - ResearchAssistant
-    - MedicalIntern
-    - SecurityCadet
-    - TechnicalAssistant
+    ignoredJobs: []
 
 - type: entity
   id: ClericalError

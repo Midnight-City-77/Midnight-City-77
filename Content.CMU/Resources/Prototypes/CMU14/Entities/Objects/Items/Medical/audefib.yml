@@ -94,7 +94,6 @@
   - type: GuideHelp
     guides:
     - CMUGuideDefibrillators
-    - MedicalDoctor
   - type: RequiresSkill
     skills:
       RMCSkillMedical: 2

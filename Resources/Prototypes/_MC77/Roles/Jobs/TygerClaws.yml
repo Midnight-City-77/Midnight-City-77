@@ -1,0 +1,167 @@
+# Midnight City: Tyger Claws
+# Tier: Minor
+
+# Tyger Boss
+- type: job
+  parent: CMJobBase
+  id: MCTygerBoss
+  name: mc-job-name-tyger-claws-boss
+  description: mc-job-description-tyger-claws-boss
+  setPreference: true
+  playTimeTracker: MCJobTygerClawsBoss
+  weight: 4
+  startingGear: MCGearTygerClawsBoss
+  icon: "CMJobIconSquadLeader"
+  joinNotifyCrew: true
+  supervisors: cm-job-supervisors-mc-tyger-claws
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillCqc: 3
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 2
+        RMCSkillIntel: 2
+        RMCSkillLeadership: 3
+        RMCSkillMedical: 1
+        RMCSkillMeleeWeapons: 3
+        RMCSkillPolice: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-tyger-claws-boss
+
+# Tyger Claw Lieutenant
+- type: job
+  parent: CMJobBase
+  id: MCTygerClawLieutenant
+  name: mc-job-name-tyger-claws-lieutenant
+  description: mc-job-description-tyger-claws-lieutenant
+  setPreference: true
+  playTimeTracker: MCJobTygerClawsLieutenant
+  weight: 3
+  startingGear: MCGearTygerClawsLieutenant
+  icon: "CMJobIconFireteamLeader"
+  supervisors: cm-job-supervisors-mc-tyger-claws
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 1
+        RMCSkillCqc: 2
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 2
+        RMCSkillIntel: 1
+        RMCSkillLeadership: 2
+        RMCSkillMeleeWeapons: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-tyger-claws-lieutenant
+
+# Tyger Claw
+- type: job
+  parent: CMJobBase
+  id: MCTygerClaw
+  name: mc-job-name-tyger-claws-claw
+  description: mc-job-description-tyger-claws-claw
+  setPreference: true
+  playTimeTracker: MCJobTygerClawsClaw
+  weight: 2
+  startingGear: MCGearTygerClawsClaw
+  icon: "RMCJobIconRifleman"
+  supervisors: cm-job-supervisors-mc-tyger-claws
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 1
+        RMCSkillCqc: 2
+        RMCSkillEndurance: 2
+        RMCSkillFirearms: 2
+        RMCSkillMeleeWeapons: 2
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-tyger-claws-claw
+
+# Tyger Claws Recruit
+- type: job
+  parent: CMJobBase
+  id: MCTygerClawsRecruit
+  name: mc-job-name-tyger-claws-recruit
+  description: mc-job-description-tyger-claws-recruit
+  setPreference: true
+  playTimeTracker: MCJobTygerClawsRecruit
+  weight: 1
+  startingGear: MCGearTygerClawsRecruit
+  icon: "RMCJobIconRifleman"
+  supervisors: cm-job-supervisors-mc-tyger-claws
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: Skills
+      skills:
+        RMCSkillConstruction: 1
+        RMCSkillCqc: 1
+        RMCSkillEndurance: 1
+        RMCSkillFirearms: 1
+        RMCSkillMeleeWeapons: 1
+    - type: RMCPointing
+    - type: JobPrefix
+      prefix: mc-job-prefix-tyger-claws-recruit
+
+- type: startingGear
+  id: MCGearTygerClawsBoss
+  equipment:
+    jumpsuit: CMJumpsuitLiaisonOutingRed
+    outerClothing: RMCArmorVestFlak
+    gloves: CMHandsBrown
+    shoes: CMBootsBrown
+    ears: CMHeadset
+    id: CMIDCardColonist
+    pocket1: RMCPouchGeneralLarge
+
+- type: startingGear
+  id: MCGearTygerClawsLieutenant
+  equipment:
+    jumpsuit: CMJumpsuitLiaisonOutingRed
+    outerClothing: RMCArmorVestCivilian
+    gloves: CMHandsBrown
+    shoes: CMBootsBrown
+    ears: CMHeadset
+    id: CMIDCardColonist
+
+- type: startingGear
+  id: MCGearTygerClawsClaw
+  equipment:
+    jumpsuit: CMJumpsuitLiaisonOuting
+    outerClothing: RMCArmorVestCivilian
+    gloves: CMHandsBrown
+    shoes: CMBootsBrown
+    ears: CMHeadset
+    id: CMIDCardColonist
+
+- type: startingGear
+  id: MCGearTygerClawsRecruit
+  equipment:
+    jumpsuit: CMJumpsuitLiaisonOuting
+    gloves: CMHandsBrown
+    shoes: CMBootsBrown
+    id: CMIDCardColonist
+
+- type: playTimeTracker
+  id: MCJobTygerClawsBoss
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobTygerClawsLieutenant
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobTygerClawsClaw
+  isHumanoid: true
+
+- type: playTimeTracker
+  id: MCJobTygerClawsRecruit
+  isHumanoid: true

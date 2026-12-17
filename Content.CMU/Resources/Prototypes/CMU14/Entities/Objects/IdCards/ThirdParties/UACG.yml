@@ -5,7 +5,6 @@
   name: UACG Ammo Bearer ID card
   components:
   - type: PresetIdCard
-    job: AU14UACGAmmobearer
   - type: ItemIFF
     factions:
     - GOVFOR
@@ -17,7 +16,6 @@
   name: UACG Rifleman ID card
   components:
   - type: PresetIdCard
-    job: AU14UACGRifleman
   - type: ItemIFF
     factions:
     - GOVFOR
@@ -29,7 +27,6 @@
   name: UACG Squad Leader ID card
   components:
   - type: PresetIdCard
-    job: AU14UACGSquadleader
   - type: ItemIFF
     factions:
     - GOVFOR

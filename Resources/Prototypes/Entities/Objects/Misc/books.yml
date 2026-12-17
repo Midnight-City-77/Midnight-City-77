@@ -128,7 +128,6 @@
     - state: icon_bar
   - type: GuideHelp
     guides:
-    - Bartender
     - Drinks
 
 - type: entity
@@ -146,7 +145,6 @@
     - state: icon_apple
   - type: GuideHelp
     guides:
-    - Chef
     - FoodRecipes
 
 - type: entity
@@ -327,7 +325,6 @@
   - type: GuideHelp
     guides:
     - Chemicals
-    - Chemist
 
 - type: entity
   id: BookAILawCompendium

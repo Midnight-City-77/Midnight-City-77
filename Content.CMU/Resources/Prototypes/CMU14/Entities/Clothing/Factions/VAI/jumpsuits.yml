@@ -4,7 +4,6 @@
   suffix: VAIPO, MAR40
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingMagazineFilledMAR40
 
 - type: entity
   parent: AU14CivilianWorkwearGreen
@@ -12,7 +11,6 @@
   suffix: VAIPO, L42A
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingMagazineFilledL42AAP
 
 - type: entity
   parent: AU14CivilianWorkwearPink
@@ -20,7 +18,6 @@
   suffix: VAIPO, M41
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingMagazineFilledM41A
 
 - type: entity
   parent: CMJumpsuitTShirtGray
@@ -28,7 +25,6 @@
   suffix: VAIPO, MAR50
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingMagazineFilledMAR50
 
 - type: entity
   parent: RMCJumpsuitKhakiWorkwearJacketless
@@ -36,7 +32,6 @@
   suffix: VAIPO, M41AE2
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingMagazineFilledM41AE2
 
 - type: entity
   parent: RMCJumpsuitKhakiWorkwearJacketless
@@ -44,7 +39,6 @@
   suffix: VAIPO, HEDP
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingBlackHEDP
 
 - type: entity
   parent: CMJumpsuitTShirtRed
@@ -68,7 +62,6 @@
   suffix: VAIPO, HEDP
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingBlackHEDP
 
 # VAISO
 
@@ -78,7 +71,6 @@
   suffix: VAIPO, MAR40
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingMagazineFilledMAR40
 
 - type: entity
   parent: RMCJumpsuitCivilianYellow
@@ -86,7 +78,6 @@
   suffix: VAIPO, L42A
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingMagazineFilledL42AAP
 
 - type: entity
   parent: RMCJumpsuitCivilianBrown
@@ -94,7 +85,6 @@
   suffix: VAIPO, M41
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingMagazineFilledM41A
 
 - type: entity
   parent: RMCJumpsuitCivilian
@@ -102,7 +92,6 @@
   suffix: VAIPO, MAR50
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingMagazineFilledMAR50
 
 - type: entity
   parent: RMCJumpsuitCivilianYellow
@@ -110,7 +99,6 @@
   suffix: VAIPO, M41AE2
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingMagazineFilledM41AE2
 
 - type: entity
   parent: RMCJumpsuitCivilianBrown
@@ -118,7 +106,6 @@
   suffix: VAIPO, HEDP
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingBlackHEDP
 
 - type: entity
   parent: RMCJumpsuitCivilianYellow
@@ -142,4 +129,3 @@
   suffix: VAIPO, HEDP
   components:
   - type: WebbingClothing
-    startingWebbing: AU14WebbingBlackHEDP

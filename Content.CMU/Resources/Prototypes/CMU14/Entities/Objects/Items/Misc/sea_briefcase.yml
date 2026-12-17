@@ -6,11 +6,7 @@
   description: A suitcase-sized automated storage and retrieval system. Designed to efficiently store and selectively dispense small items.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORadvisor
-    - AU14JobGOVFORPlatCo
-    - AU14JobOPFORadvisor
-    - AU14JobOPFORPlatCo
+    jobs: []
     sections:
     - name: Enlisted
       entries:
@@ -67,11 +63,7 @@
   description: A compact RMC-issued rank storage case. Holds standardized chevrons for field replacement and ceremonial use.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORadvisor
-    - AU14JobGOVFORPlatCo
-    - AU14JobOPFORadvisor
-    - AU14JobOPFORPlatCo
+    jobs: []
     sections:
     - name: Enlisted
       entries:
@@ -116,11 +108,7 @@
   description: A compact UPP-issue rank case. Heavy, red-stamped, and politically overcorrect in every way imaginable.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORadvisor
-    - AU14JobGOVFORPlatCo
-    - AU14JobOPFORadvisor
-    - AU14JobOPFORPlatCo
+    jobs: []
     sections:
     - name: Enlisted
       entries:
@@ -171,11 +159,7 @@
   description: A corporate-issued rank storage unit. Everything is color-coded, optimized, and slightly threatening.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORadvisor
-    - AU14JobGOVFORPlatCo
-    - AU14JobOPFORadvisor
-    - AU14JobOPFORPlatCo
+    jobs: []
     sections:
     - name: Operators
       entries:
@@ -220,11 +204,7 @@
   description: A cheaply manufactured contractor briefcase filled with laminated rank chevrons and corporate optimism.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORadvisor
-    - AU14JobGOVFORPlatCo
-    - AU14JobOPFORadvisor
-    - AU14JobOPFORPlatCo
+    jobs: []
     sections:
     - name: Response Units
       entries:
@@ -285,11 +265,7 @@
   description: A suitcase-sized automated storage and retrieval system. Designed to efficiently store and selectively dispense naval rank insignia.
   components:
   - type: CMAutomatedVendor
-    jobs:
-    - AU14JobGOVFORadvisor
-    - AU14JobGOVFORPlatCo
-    - AU14JobOPFORadvisor
-    - AU14JobOPFORPlatCo
+    jobs: []
     sections:
     - name: Enlisted
       entries:

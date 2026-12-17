@@ -32,22 +32,8 @@ public sealed partial class ColonyAntagVerbSystem : EntitySystem
     // Fitting placeholder icons for the Colony Antag submenu (iconsOnly). hudCLF fallback.
     private static readonly Dictionary<string, SpriteSpecifier> PlaceholderIcons = new()
     {
-        ["Arsonist"] = new SpriteSpecifier.Rsi(new("/Textures/_RMC14/Interface/cm_job_icons.rsi"), "hudsquad_spec_pyro"),
-        ["BountyHunter"] = new SpriteSpecifier.Rsi(new("/Textures/_RMC14/Interface/cm_job_icons.rsi"), "cmb_mar"),
-        ["Cannibal"] = new SpriteSpecifier.Rsi(new("/Textures/Objects/Weapons/Melee/cleaver.rsi"), "butch"),
-        ["CLFSaboteur"] = new SpriteSpecifier.Rsi(new("/Textures/_RMC14/Interface/cm_job_icons.rsi"), "clf_engi"),
-        ["CLFVeteran"] = new SpriteSpecifier.Rsi(new("/Textures/_RMC14/Interface/cm_job_icons.rsi"), "clf_mil"),
-        ["CorporateSpy"] = new SpriteSpecifier.Rsi(new("/Textures/_RMC14/Interface/cm_job_icons.rsi"), "weya_execspec"),
-        ["DrugDealer"] = new SpriteSpecifier.Rsi(new("/Textures/Objects/Specific/Chemistry/pills.rsi"), "pill"),
         // COUPLING-04: its own glyph instead of the CLF fallback
         ["EWJoe"] = new SpriteSpecifier.Rsi(new("/Textures/CMU14/Interface/au14colonyjobicons.rsi"), "working_joe"),
-        ["Fugitive"] = new SpriteSpecifier.Rsi(new("/Textures/Objects/Misc/handcuffs.rsi"), "handcuff"),
-        ["Replicant"] = new SpriteSpecifier.Rsi(new("/Textures/_RMC14/Interface/cm_job_icons.rsi"), "hudsquad_syn"),
-        ["RunawaySynth"] = new SpriteSpecifier.Rsi(new("/Textures/_RMC14/Interface/cm_job_icons.rsi"), "hudsquad_original"),
-        ["SerialKiller"] = new SpriteSpecifier.Rsi(new("/Textures/Objects/Weapons/Melee/kitchen_knife.rsi"), "icon"),
-        ["StrikeOrganizer"] = new SpriteSpecifier.Rsi(new("/Textures/_RMC14/Objects/Tools/megaphone.rsi"), "megaphone"),
-        ["Vigilante"] = new SpriteSpecifier.Rsi(new("/Textures/_RMC14/Interface/cm_job_icons.rsi"), "tse_paconstable"),
-        ["WeylandYutaniAgent"] = new SpriteSpecifier.Rsi(new("/Textures/_RMC14/Interface/cm_job_icons.rsi"), "hudWE-YA"),
     };
 
     [Dependency] private IAdminManager _admin = default!;
@@ -93,9 +79,7 @@ public sealed partial class ColonyAntagVerbSystem : EntitySystem
 
             var ruleId = specifier.ID;
             var specId = specifier.ID;
-            var antagName = specId == "CLFSleeperAgentCommand"
-                ? Loc.GetString("cmu-antag-clf-sleeper-agent-command-name")
-                : Loc.GetString(role.Name);
+            var antagName = Loc.GetString(role.Name);
 
             args.Verbs.Add(new Verb
             {

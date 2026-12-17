@@ -23,7 +23,7 @@
       - AU14VendorBlood
       vendorDefinitions:
       - name: Gear Vendor
-        baseModel: RuMCBEARSpecialWeaponsVendor
+        baseModel: AU14ShopkeeperVendor
         sections:
         - name: Pre-paid
           entries:
@@ -113,9 +113,6 @@
           - id: WeaponShotgunM890
             amount: 2
             points: 0
-          - id: RuMCWeaponShotgunMR35
-            amount: 2
-            points: 0
           - id: AU14KitWeaponType64
             amount: 3
             points: 0
@@ -146,10 +143,6 @@
           - id: AU14Mk86Case
             amount: 1
             points: 10
-            max: 1
-          - id: RuMCWeaponLauncherRPG32
-            amount: 1
-            points: 30
             max: 1
           - id: CMUFighterManpadOpfor
             amount: 1
